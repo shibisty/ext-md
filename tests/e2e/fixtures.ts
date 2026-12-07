@@ -1,12 +1,50 @@
 import { test as base, chromium, type BrowserContext, type Page, type Worker } from '@playwright/test';
 import { createServer, type Server } from 'node:http';
 import type { AddressInfo } from 'node:net';
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const EXT_DIR = process.env.MG_EXT_DIR || resolve(fileURLToPath(new URL('.', import.meta.url)), '../../dist/chrome');
+
+const MEDIA_DIR = resolve(fileURLToPath(new URL('.', import.meta.url)), '../fixtures');
+
+/**
+ * A minimal MSE player, the way YouTube/Instagram play video: the <video>
+ * gets a blob: URL of a MediaSource, and the media arrives through
+ * appendBuffer() in arbitrary slices, video and audio in separate buffers.
+ *   /mse.html?v=<file>&vm=<mime>&a=<file>&am=<mime>[&part=0.5]
+ */
+const MSE_PAGE = `<!doctype html><html><head><title>MSE fixture</title></head><body>
+<video id="v" width="320" height="180" muted></video>
+<script>
+  const q = new URLSearchParams(location.search);
+  const part = Number(q.get('part') || 1);
+  const ms = new MediaSource();
+  const video = document.getElementById('v');
+  video.src = URL.createObjectURL(ms);
+  ms.addEventListener('sourceopen', async () => {
+    const feed = async (file, mime) => {
+      if (!file) return;
+      const sb = ms.addSourceBuffer(mime);
+      const all = new Uint8Array(await (await fetch('/seg/' + file.replace('.', '~'))).arrayBuffer());
+      const end = Math.floor(all.length * part);
+      for (let o = 0; o < end; o += 17000) {
+        sb.appendBuffer(all.subarray(o, Math.min(end, o + 17000)));
+        await new Promise((r) => sb.addEventListener('updateend', r, { once: true }));
+      }
+    };
+    try {
+      await Promise.all([feed(q.get('v'), q.get('vm')), feed(q.get('a'), q.get('am'))]);
+      if (part === 1) ms.endOfStream();
+      window.mseDone = true;
+    } catch (e) {
+      window.mseError = String(e);
+    }
+  }, { once: true });
+</script>
+</body></html>`;
 
 // 1×1 PNG
 export const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64');
@@ -64,6 +102,21 @@ export async function startServers(): Promise<Servers> {
   document.getElementById('blobvid').src = URL.createObjectURL(new Blob([bytes], { type: 'video/mp4' }));
 </script>
 </body></html>`);
+    } else if (url.startsWith('/mse.html')) {
+      res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' });
+      res.end(MSE_PAGE);
+    } else if (url.startsWith('/seg/')) {
+      // Real encoded media (tests/fixtures), fed to a MediaSource by /mse.html.
+      // Served without a file extension, like real segment URLs — so the
+      // network scanner doesn't list the raw tracks as separate videos.
+      const name = url.slice('/seg/'.length).replace('~', '.').replace(/[^a-z0-9.-]/gi, '');
+      try {
+        const body = readFileSync(join(MEDIA_DIR, name));
+        res.writeHead(200, { 'content-type': 'application/octet-stream' });
+        res.end(body);
+      } catch {
+        res.writeHead(404).end();
+      }
     } else if (url.startsWith('/img/')) {
       res.writeHead(200, { 'content-type': 'image/png' });
       res.end(PNG);

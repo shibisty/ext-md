@@ -15,12 +15,14 @@ describe('normalizeSettings', () => {
     expect(normalizeSettings({ mg_download_mode: 'ftp', mg_lang: 'de', mg_theme: 'pink', mg_subfolder: '  ' })).toEqual(DEFAULT_SETTINGS);
   });
   it('keeps valid values and trims the subfolder', () => {
-    expect(normalizeSettings({ mg_download_mode: 'zip', mg_lang: 'uk', mg_theme: 'light', mg_subfolder: ' Pics ' })).toEqual({
+    expect(normalizeSettings({ mg_download_mode: 'zip', mg_lang: 'uk', mg_theme: 'light', mg_subfolder: ' Pics ', mg_capture: false })).toEqual({
       mg_download_mode: 'zip',
       mg_lang: 'uk',
       mg_theme: 'light',
       mg_subfolder: 'Pics',
+      mg_capture: false,
     });
+    expect(normalizeSettings({ mg_capture: 'no' }).mg_capture).toBe(true);
   });
   it('loadSettings reads chrome.storage.local', async () => {
     await chrome.storage.local.set({ mg_download_mode: 'directory' });

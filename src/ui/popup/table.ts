@@ -3,7 +3,7 @@
 // first row is switching to; checkbox → toggle; double click → lightbox.
 
 import { t } from '../../shared/i18n';
-import { sizeLabel, type PopupItem } from './state';
+import { sizeLabel, streamHint, type PopupItem } from './state';
 
 const VIDEO_PLACEHOLDER_SVG =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><polygon points="10 9 16 12 10 15" fill="currentColor" stroke="none"></polygon></svg>';
@@ -170,7 +170,11 @@ export class MediaTable {
     const tdFormat = document.createElement('td');
     tdFormat.className = 'col-format';
     tdFormat.textContent = item.format;
-    if (item.format === 'STREAM') tdFormat.title = t('streamFormatHint');
+    const hint = streamHint(item);
+    if (hint) {
+      tdFormat.title = t(hint.key, hint.subs);
+      tdSize.title = tdFormat.title;
+    }
 
     tr.append(tdCheck, tdThumb, tdSize, tdFormat);
 

@@ -65,6 +65,9 @@ const MIME_EXT: Record<string, string> = {
   'video/ogg': 'ogv',
   'video/quicktime': 'mov',
   'video/x-matroska': 'mkv',
+  'audio/mp4': 'm4a',
+  'audio/webm': 'webm',
+  'audio/x-matroska': 'mka',
 };
 
 export function extFromMime(mime: string | null | undefined): string | null {

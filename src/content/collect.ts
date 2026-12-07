@@ -148,6 +148,7 @@ export function collectMedia({ doc = document, win = window, network = [] }: Col
         isBlob: url.startsWith('blob:'),
         source: 'video',
         mgId,
+        ...(video.mediaKeys ? { drm: true } : {}),
       });
     }
   });

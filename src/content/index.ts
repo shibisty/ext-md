@@ -4,6 +4,7 @@
 
 import { createRouter, type ContentRequests } from '../shared/messages';
 import { blobUrlToDataUrl, nextBlobChunk, openBlobStream, triggerNativeDownload } from './blob-stream';
+import { captureInfo } from './capture';
 import { collectMedia } from './collect';
 import { clearHighlight, highlightByMgId, highlightByUrl } from './highlight';
 import { startNetworkTracking } from './network';
@@ -26,10 +27,17 @@ function install(): void {
   chrome.runtime.onMessage.addListener(
     createRouter<ContentRequests>({
       MG_PING: () => ({ ok: true }),
-      MG_SCAN: () => ({
-        ok: true,
-        data: collectMedia({ network: network.snapshot(location.href, performance.now()) }),
-      }),
+      MG_SCAN: async () => {
+        const data = collectMedia({ network: network.snapshot(location.href, performance.now()) });
+        // Stream videos: ask the page-world recorder what it has for each.
+        const streams = data.videos.filter((v) => v.isBlob);
+        const info = await captureInfo(streams.map((v) => v.url));
+        streams.forEach((v, i) => {
+          v.capture = info[i] ?? null;
+          if (v.capture) v.mime = v.capture.mime;
+        });
+        return { ok: true, data };
+      },
       MG_RESOLVE_BLOB: async ({ url }) => ({ ok: true, ...(await blobUrlToDataUrl(url)) }),
       MG_NATIVE_DOWNLOAD: ({ url, filename }) => triggerNativeDownload(url, filename),
       MG_STREAM_OPEN: async ({ url }) => ({ ok: true, ...(await openBlobStream(url)) }),

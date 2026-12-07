@@ -5,6 +5,7 @@ export const DEFAULT_SETTINGS: Settings = {
   mg_subfolder: 'MediaGrabber',
   mg_lang: 'auto',
   mg_theme: 'system',
+  mg_capture: true,
 };
 
 const MODES: DownloadMode[] = ['downloads', 'zip', 'directory'];
@@ -18,6 +19,7 @@ export function normalizeSettings(stored: Record<string, unknown>): Settings {
   if (typeof stored.mg_subfolder === 'string' && stored.mg_subfolder.trim()) s.mg_subfolder = stored.mg_subfolder.trim();
   if (LANGS.includes(stored.mg_lang as LangSetting)) s.mg_lang = stored.mg_lang as LangSetting;
   if (THEMES.includes(stored.mg_theme as ThemeSetting)) s.mg_theme = stored.mg_theme as ThemeSetting;
+  if (typeof stored.mg_capture === 'boolean') s.mg_capture = stored.mg_capture;
   return s;
 }
 

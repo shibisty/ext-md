@@ -53,7 +53,7 @@ export function buildManifest(target: Target, version: string): Record<string, u
   base.browser_specific_settings = {
     gecko: {
       id: 'media-grabber@example.local',
-      strict_min_version: '115.0',
+      strict_min_version: '128.0',
       data_collection_permissions: { required: ['none'] },
     },
   };

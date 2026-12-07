@@ -12,7 +12,7 @@ export const TRIGGER_FLAG = 'mg_trigger_download_all';
 export function itemsForHotkey(data: ScanData, selection: SelectionMap | null): DownloadItem[] {
   const all: DownloadItem[] = [
     ...data.images.map((i) => ({ url: i.url, type: 'image' as const })),
-    ...data.videos.map((v) => ({ url: v.url, type: 'video' as const })),
+    ...data.videos.map((v) => ({ url: v.url, type: 'video' as const, mime: v.mime ?? null })),
   ];
   return all.filter((it) => !selection || selection[it.url] !== false);
 }

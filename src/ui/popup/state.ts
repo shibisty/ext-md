@@ -4,7 +4,7 @@
 import { guessFormat } from '../../shared/media';
 import type { SelectionMap } from '../../shared/selection-cache';
 import type { ViewState } from '../../shared/settings';
-import type { MediaType, MediaSource, ScanData } from '../../shared/types';
+import type { CaptureInfo, MediaType, MediaSource, ScanData } from '../../shared/types';
 
 export interface PopupItem {
   id: string;
@@ -16,6 +16,9 @@ export interface PopupItem {
   approxSize?: boolean;
   poster?: string | null;
   duration?: number | null;
+  /** Stream video: what has been recorded (null = nothing yet). */
+  capture?: CaptureInfo | null;
+  drm?: boolean;
   alt?: string;
   mgId?: string;
   mime?: string | null;
@@ -37,17 +40,37 @@ export function buildItems(data: ScanData, cache: SelectionMap | null): PopupIte
       ...vid,
       id: `video-${i}`,
       type: 'video',
-      format: guessFormat(vid.url, 'video'),
-      selected: restore(vid.url),
+      format: vid.drm ? 'DRM' : guessFormat(vid.url, 'video', vid.capture ? vid.mime : null),
+      // DRM video can't be saved — don't offer it by default.
+      selected: vid.drm ? false : restore(vid.url),
     })),
   ];
 }
 
-export function sizeLabel(item: Pick<PopupItem, 'width' | 'height' | 'approxSize' | 'type' | 'duration'>): string {
+export function sizeLabel(item: Pick<PopupItem, 'width' | 'height' | 'approxSize' | 'type' | 'duration' | 'capture'>): string {
   const parts: string[] = [];
   if (item.width && item.height) parts.push(`${item.approxSize ? '≈' : ''}${item.width}×${item.height}`);
-  if (item.type === 'video' && item.duration) parts.push(formatDuration(item.duration));
+  if (item.capture) parts.push(`⏺ ${recordedLabel(item.capture)}`);
+  else if (item.type === 'video' && item.duration) parts.push(formatDuration(item.duration));
   return parts.length ? parts.join(' · ') : '—';
+}
+
+/** "1:05 / 3:20" — recorded part of a stream out of its full length (if known). */
+export function recordedLabel(capture: CaptureInfo): string {
+  const done = formatDuration(Math.min(capture.coveredSec, capture.durationSec ?? Infinity));
+  return capture.durationSec ? `${done} / ${formatDuration(capture.durationSec)}` : done;
+}
+
+/** Which tooltip explains a stream row, with its substitutions. */
+export function streamHint(item: Pick<PopupItem, 'capture' | 'drm' | 'format'>): { key: string; subs?: string[] } | null {
+  if (item.drm) return { key: 'drmHint' };
+  const c = item.capture;
+  if (c) {
+    if (c.truncated) return { key: 'captureTruncatedHint' };
+    const done = formatDuration(Math.min(c.coveredSec, c.durationSec ?? Infinity));
+    return c.durationSec ? { key: 'captureHint', subs: [done, formatDuration(c.durationSec)] } : { key: 'captureHintLive', subs: [done] };
+  }
+  return item.format === 'STREAM' ? { key: 'streamFormatHint' } : null;
 }
 
 export function formatDuration(seconds: number): string {

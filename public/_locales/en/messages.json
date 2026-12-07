@@ -240,7 +240,7 @@
     "message": "Link copied"
   },
   "statusStreamWarning": {
-    "message": "Saved $OK$, stream(s) not downloadable: $STREAMFAILED$ — this is an HLS/DASH stream and the browser won't hand over the raw bytes directly.",
+    "message": "Saved $OK$, streams with nothing recorded: $STREAMFAILED$. Stream video is recorded while it plays — reload the page, play the video, then download again.",
     "placeholders": {
       "ok": {
         "content": "$1"
@@ -251,10 +251,10 @@
     }
   },
   "streamFormatHint": {
-    "message": "Streaming video (HLS/DASH) — may fail to download, the browser doesn't always hand over the raw bytes"
+    "message": "Stream video with nothing recorded yet. Reload the page and play the video — what the player loads is what gets saved."
   },
   "streamPreviewUnavailable": {
-    "message": "This is a live stream — the browser won't hand over the file directly, so it can't be shown in full or downloaded. Showing the last captured frame."
+    "message": "No preview: the stream hasn't been recorded, or the file is too large to show here. Showing the last captured frame."
   },
   "ctrlHint": {
     "message": "Click — select/deselect, Shift+click — range, drag — several"
@@ -273,5 +273,42 @@
   },
   "permGrant": {
     "message": "Allow"
+  },
+  "captureHint": {
+    "message": "Recorded $DONE$ of $TOTAL$. Only the part the player has loaded is saved — play or skip through to the end, then press ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Recorded $DONE$ so far (live stream or unknown length). Press ⟳ to update.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Recording stopped: the memory limit for one tab (2 GB) was reached."
+  },
+  "drmHint": {
+    "message": "DRM-protected video — it can't be saved."
+  },
+  "settingsCapture": {
+    "message": "Stream video"
+  },
+  "captureToggleLabel": {
+    "message": "Record stream video"
+  },
+  "captureNote": {
+    "message": "Some sites never give the video as a file (its address starts with blob:) — the player receives it in pieces. Media Grabber keeps those pieces while the video plays and joins them, with sound, when you download. For that a small script is added to every page as it loads, and the recording is kept in the tab's memory. Takes effect after the page is reloaded."
+  },
+  "captureNoteShort": {
+    "message": "For videos without a file (blob:). Applies after page reload."
   }
 }

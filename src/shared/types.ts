@@ -24,6 +24,25 @@ export interface FoundVideo {
   duration: number | null;
   isBlob: boolean;
   mgId?: string;
+  /** Stream (MediaSource) videos: what has been recorded so far; null = nothing. */
+  capture?: CaptureInfo | null;
+  /** MIME of the file a download will produce, when known ahead of time. */
+  mime?: string;
+  /** Encrypted media (EME) is attached to the element — cannot be saved. */
+  drm?: boolean;
+}
+
+/** State of a stream recording, as shown in the table. */
+export interface CaptureInfo {
+  bytes: number;
+  /** Seconds of the video recorded so far. */
+  coveredSec: number;
+  /** Full length of the video; null for live streams. */
+  durationSec: number | null;
+  /** MIME of the file that will be produced. */
+  mime: string;
+  /** Recording stopped: the per-page memory budget was reached. */
+  truncated: boolean;
 }
 
 export interface ScanData {
@@ -59,10 +78,16 @@ export interface Settings {
   mg_subfolder: string;
   mg_lang: LangSetting;
   mg_theme: ThemeSetting;
+  /** Record stream videos (MediaSource) on pages as they play. */
+  mg_capture: boolean;
 }
 
 /** Error code used across content/background/UI for blobs the browser won't hand over (MSE streams). */
 export const STREAM_UNAVAILABLE = 'stream-unavailable';
+/** The video is DRM-protected; nothing can be saved. */
+export const DRM_PROTECTED = 'drm-protected';
+/** A file too large to preview inline. */
+export const TOO_LARGE = 'too-large';
 
 export function errorMessage(e: unknown): string {
   if (e instanceof Error) return e.message;

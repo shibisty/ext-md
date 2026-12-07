@@ -95,9 +95,13 @@ function zip(files, base, outFile) {
   console.log(`${relative(root, outFile)}  (${files.length} files)`);
 }
 
-for (const target of ['chrome', 'firefox']) {
+// chrome-store: the Chrome Web Store build (stream recording off on YouTube) — packed when it has been built.
+for (const target of ['chrome', 'firefox', 'chrome-store']) {
   const dir = join(root, 'dist', target);
-  if (!existsSync(join(dir, 'manifest.json'))) throw new Error(`dist/${target} is missing — run npm run build first`);
+  if (!existsSync(join(dir, 'manifest.json'))) {
+    if (target === 'chrome-store') continue;
+    throw new Error(`dist/${target} is missing — run npm run build first`);
+  }
   zip(walk(dir), dir, join(root, 'dist', `media-grabber-${version}-${target}.zip`));
 }
 

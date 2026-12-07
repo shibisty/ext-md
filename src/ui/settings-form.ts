@@ -45,6 +45,7 @@ export function initSettingsForm(root: ParentNode, initial: Settings, hooks: Set
   const hotkeyValue = byId<HTMLElement>(root, 'hotkeyValue');
   const changeHotkeyBtn = byId<HTMLButtonElement>(root, 'changeHotkeyBtn');
   const clearCacheBtn = byId<HTMLButtonElement>(root, 'clearCacheBtn');
+  const captureToggle = byId<HTMLInputElement>(root, 'captureToggle');
   const savedNote = byId<HTMLElement>(root, 'savedNote');
   const radios = () => Array.from(root.querySelectorAll<HTMLInputElement>('input[name="dlmode"]'));
 
@@ -112,6 +113,11 @@ export function initSettingsForm(root: ParentNode, initial: Settings, hooks: Set
     void chrome.tabs.create({ url: shortcutsPageUrl() });
   });
 
+  captureToggle.addEventListener('change', async () => {
+    // The background listens for this key and (un)registers the page recorder.
+    await save('mg_capture', captureToggle.checked);
+  });
+
   clearCacheBtn.addEventListener('click', async () => {
     await clearAllSelections();
     flashSaved();
@@ -151,6 +157,7 @@ export function initSettingsForm(root: ParentNode, initial: Settings, hooks: Set
       langSelect.value = settings.mg_lang;
       themeSelect.value = settings.mg_theme;
       subfolderInput.value = settings.mg_subfolder;
+      captureToggle.checked = settings.mg_capture;
       for (const r of radios()) r.checked = r.value === settings.mg_download_mode;
       // Best effort: these must never block the view from showing.
       await Promise.allSettled([refreshDirStatus(), refreshHotkey()]);

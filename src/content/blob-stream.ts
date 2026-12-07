@@ -3,7 +3,8 @@
 // chosen-folder modes). Peak memory stays bounded by the chunk size.
 
 import { bytesToBase64 } from '../shared/base64';
-import { STREAM_UNAVAILABLE } from '../shared/types';
+import { STREAM_UNAVAILABLE, TOO_LARGE } from '../shared/types';
+import { materialize } from './capture';
 
 export const STREAM_CHUNK_BYTES = 3 * 1024 * 1024;
 export const STREAM_EXPIRED = 'stream-expired';
@@ -25,15 +26,18 @@ function sweepIdle(now: number): void {
   }
 }
 
-export async function openBlobStream(url: string): Promise<{ id: string; mime: string }> {
+export async function openBlobStream(sourceUrl: string): Promise<{ id: string; mime: string }> {
   sweepIdle(Date.now());
+  // A recorded stream is first turned into a real file; anything else is read as is.
+  const recorded = await materialize(sourceUrl);
+  const url = recorded?.url ?? sourceUrl;
   let response: Response;
   try {
     response = await fetch(url);
   } catch {
     throw new Error(STREAM_UNAVAILABLE);
   }
-  const mime = response.headers.get('content-type') || '';
+  const mime = recorded?.mime ?? (response.headers.get('content-type') || '');
   const id = `strm_${Date.now()}_${Math.random().toString(36).slice(2)}`;
   if (response.body && typeof response.body.getReader === 'function') {
     streams.set(id, { kind: 'reader', reader: response.body.getReader(), pending: null, lastUsed: Date.now() });
@@ -99,16 +103,22 @@ export async function nextBlobChunk(id: string): Promise<{ done: true } | { done
   return { done: false, base64: bytesToBase64(chunk) };
 }
 
-export async function blobUrlToDataUrl(blobUrl: string): Promise<{ dataUrl: string; mime: string }> {
+/** A data: URL travels through extension messaging in one piece — keep previews small. */
+export const MAX_PREVIEW_BYTES = 48 << 20;
+
+export async function blobUrlToDataUrl(sourceUrl: string): Promise<{ dataUrl: string; mime: string }> {
+  const recorded = await materialize(sourceUrl);
+  if (recorded && recorded.size > MAX_PREVIEW_BYTES) throw new Error(TOO_LARGE);
   let response: Response;
   try {
-    response = await fetch(blobUrl);
+    response = await fetch(recorded?.url ?? sourceUrl);
   } catch {
     throw new Error(STREAM_UNAVAILABLE);
   }
   const blob = await response.blob();
-  // A MediaSource-backed blob: URL (HLS/DASH via MSE) has no byte stream.
+  // A MediaSource URL with no recording has no byte stream behind it.
   if (!blob || blob.size === 0) throw new Error(STREAM_UNAVAILABLE);
+  if (blob.size > MAX_PREVIEW_BYTES) throw new Error(TOO_LARGE);
   const dataUrl = await new Promise<string>((resolve, reject) => {
     const reader = new FileReader();
     reader.onload = () => resolve(String(reader.result));
@@ -122,7 +132,22 @@ export async function blobUrlToDataUrl(blobUrl: string): Promise<{ dataUrl: stri
  * Native <a download> click for a blob: URL — the browser streams it to disk
  * itself, so size is unlimited and the popup can close meanwhile.
  */
-export async function triggerNativeDownload(url: string, filename?: string): Promise<{ ok: true } | { ok: false; error: string }> {
+export async function triggerNativeDownload(
+  sourceUrl: string,
+  requestedName?: string,
+): Promise<{ ok: true } | { ok: false; error: string }> {
+  let url = sourceUrl;
+  let filename = requestedName;
+  try {
+    const recorded = await materialize(sourceUrl);
+    if (recorded) {
+      url = recorded.url;
+      // The name was chosen before the container was known.
+      if (filename) filename = filename.replace(/\.[a-z0-9]{2,5}$/i, '') + '.' + recorded.ext;
+    }
+  } catch (e) {
+    return { ok: false, error: e instanceof Error ? e.message : STREAM_UNAVAILABLE };
+  }
   try {
     // Headers only, the body is never read.
     const probe = await fetch(url);

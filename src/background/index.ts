@@ -4,6 +4,7 @@
 
 import { createRouter, type BackgroundRequests } from '../shared/messages';
 import { loadSettings } from '../shared/settings';
+import { syncCaptureScript } from './capture-script';
 import { downloadItems } from './download';
 import { onHotkey } from './hotkey';
 import { scanTab } from './scan';
@@ -21,4 +22,16 @@ chrome.runtime.onMessage.addListener(
 
 chrome.commands.onCommand.addListener((command) => {
   void onHotkey(command);
+});
+
+// Stream recorder: (re)register on install/update and browser start, and
+// whenever the setting is flipped.
+chrome.runtime.onInstalled.addListener(() => {
+  void syncCaptureScript(true);
+});
+chrome.runtime.onStartup.addListener(() => {
+  void syncCaptureScript();
+});
+chrome.storage.onChanged.addListener((changes, area) => {
+  if (area === 'local' && 'mg_capture' in changes) void syncCaptureScript();
 });

@@ -19,6 +19,8 @@ describe('buildManifest', () => {
     expect(m).not.toHaveProperty('side_panel');
     expect(m).toHaveProperty('sidebar_action.default_panel', 'sidepanel.html');
     expect(m).toHaveProperty('browser_specific_settings.gecko.data_collection_permissions.required', ['none']);
+    // Page-world scripts (the stream recorder) need Firefox 128.
+    expect(m).toHaveProperty('browser_specific_settings.gecko.strict_min_version', '128.0');
   });
 
   it('does not share mutable arrays between targets', () => {
