@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — 保存图片和视频"
+  },
+  "appDesc": {
+    "message": "查找网页上的所有图片和视频，并下载您选中的内容。"
+  },
+  "tabAll": {
+    "message": "全部"
+  },
+  "tabImages": {
+    "message": "图片"
+  },
+  "tabVideos": {
+    "message": "视频"
+  },
+  "refreshTitle": {
+    "message": "重新扫描网页"
+  },
+  "themeToggleTitle": {
+    "message": "切换主题"
+  },
+  "selectAllTitle": {
+    "message": "全选/取消全选"
+  },
+  "shiftHint": {
+    "message": "按住 Shift/Ctrl 点击或拖动可选择多项"
+  },
+  "colPicture": {
+    "message": "图片"
+  },
+  "colSize": {
+    "message": "尺寸"
+  },
+  "colFormat": {
+    "message": "格式"
+  },
+  "selectedLabel": {
+    "message": "已选择：$SELECTED$ / $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "正在扫描网页…"
+  },
+  "emptyDefault": {
+    "message": "未在此网页上找到图片或视频。"
+  },
+  "emptyUnavailable": {
+    "message": "此网页不支持扫描。"
+  },
+  "scanFailed": {
+    "message": "无法扫描网页。"
+  },
+  "scanErrorPrefix": {
+    "message": "扫描出错："
+  },
+  "noActiveTab": {
+    "message": "无法检测到当前标签页。"
+  },
+  "askSaveLocation": {
+    "message": "询问每个文件的保存位置"
+  },
+  "downloadButton": {
+    "message": "下载所选项（$COUNT$）",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "正在下载 $COUNT$ 个文件…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "无法开始下载。"
+  },
+  "statusSuccess": {
+    "message": "完成：已将 $COUNT$ 个文件保存到 Downloads/MediaGrabber。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "已保存 $OK$ 个，失败 $FAIL$ 个。",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "错误：$MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "在侧边栏中打开"
+  },
+  "openSettingsTitle": {
+    "message": "设置"
+  },
+  "sizeFrom": {
+    "message": "最小（px）"
+  },
+  "sizeTo": {
+    "message": "最大（px）"
+  },
+  "sizeFilterClear": {
+    "message": "重置"
+  },
+  "expandTitle": {
+    "message": "放大查看"
+  },
+  "commandDownloadAllDesc": {
+    "message": "立即下载所有找到/选中的文件"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — 设置"
+  },
+  "settingsLanguage": {
+    "message": "语言"
+  },
+  "langAuto": {
+    "message": "跟随系统（浏览器语言）"
+  },
+  "settingsTheme": {
+    "message": "主题"
+  },
+  "themeSystem": {
+    "message": "跟随系统（默认）"
+  },
+  "themeLight": {
+    "message": "浅色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "settingsDownload": {
+    "message": "文件保存位置"
+  },
+  "modeDownloadsTitle": {
+    "message": "下载文件夹"
+  },
+  "modeDownloadsDesc": {
+    "message": "所有文件都保存到 Downloads/<文件夹>/<网站>/…，不会显示任何对话框。"
+  },
+  "subfolderLabel": {
+    "message": "子文件夹名称："
+  },
+  "modeZipTitle": {
+    "message": "单个 .zip 压缩包"
+  },
+  "modeZipDesc": {
+    "message": "所有选中的文件会打包成一个 .zip，一次下载完成。"
+  },
+  "modeDirTitle": {
+    "message": "我选择的文件夹（只询问一次）"
+  },
+  "modeDirDesc": {
+    "message": "只需选择一次文件夹，之后的每次下载都会直接写入该文件夹，不再重复弹出对话框。"
+  },
+  "pickDirButton": {
+    "message": "选择文件夹…"
+  },
+  "clearDirButton": {
+    "message": "清除文件夹"
+  },
+  "dirUnsupportedNote": {
+    "message": "此模式需要基于 Chromium 的浏览器（Chrome/Edge），当前浏览器不支持。"
+  },
+  "noFolderChosen": {
+    "message": "尚未选择文件夹"
+  },
+  "settingsHotkey": {
+    "message": "键盘快捷键"
+  },
+  "changeHotkeyButton": {
+    "message": "更改…"
+  },
+  "hotkeyNotSet": {
+    "message": "未设置"
+  },
+  "hotkeyNote": {
+    "message": "无需打开弹出窗口，即可下载当前选中的所有内容（首次扫描时为找到的全部项目）；启用文件夹选择模式时除外。"
+  },
+  "settingsCache": {
+    "message": "按网页记住选择"
+  },
+  "clearCacheButton": {
+    "message": "清除已保存的选择"
+  },
+  "cacheNote": {
+    "message": "Media Grabber 会按每个网页的完整网址记住您勾选和取消勾选的复选框，并在您下次打开该网页时恢复。"
+  },
+  "savedText": {
+    "message": "已保存"
+  },
+  "ctxSaveThis": {
+    "message": "保存此项"
+  },
+  "ctxSelectOnly": {
+    "message": "仅选择此项"
+  },
+  "ctxOpenLarge": {
+    "message": "放大查看"
+  },
+  "ctxOpenTab": {
+    "message": "在新标签页中打开"
+  },
+  "ctxCopyLink": {
+    "message": "复制链接"
+  },
+  "ctxLinkCopied": {
+    "message": "链接已复制"
+  },
+  "statusStreamWarning": {
+    "message": "已保存 $OK$ 个，未录到内容的流：$STREAMFAILED$ 个。流媒体视频在播放时才会录制，请重新加载网页、播放视频，然后再次下载。",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "流媒体视频，尚未录到任何内容。请重新加载网页并播放视频，播放器加载了多少就保存多少。"
+  },
+  "streamPreviewUnavailable": {
+    "message": "无法预览：该流尚未录制，或文件过大无法在此显示。当前显示的是最后捕获的一帧。"
+  },
+  "ctrlHint": {
+    "message": "点击：选择/取消选择，Shift+点击：选择范围，拖动：选择多项"
+  },
+  "modeDownloadsDescShort": {
+    "message": "完全没有对话框。"
+  },
+  "modeZipDescShort": {
+    "message": "一个压缩包，一次下载。"
+  },
+  "modeDirDescShort": {
+    "message": "只询问一次，之后不再打扰。"
+  },
+  "permNeeded": {
+    "message": "Firefox 尚未授予 Media Grabber 访问网站的权限。没有该权限，就无法读取外部 CSS 文件和跨网站的媒体。"
+  },
+  "permGrant": {
+    "message": "允许"
+  },
+  "captureHint": {
+    "message": "已录制 $DONE$，共 $TOTAL$。只会保存播放器已加载的部分，请播放或快进到结尾，然后按 ⟳。",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "目前已录制 $DONE$（直播或时长未知）。按 ⟳ 更新。",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "录制已停止：已达到单个标签页的内存上限（2 GB）。"
+  },
+  "drmHint": {
+    "message": "受 DRM 保护的视频，无法保存。"
+  },
+  "settingsCapture": {
+    "message": "流媒体视频"
+  },
+  "captureToggleLabel": {
+    "message": "录制流媒体视频"
+  },
+  "captureNote": {
+    "message": "有些网站不会以文件形式提供视频（其地址以 blob: 开头），播放器是分片接收的。Media Grabber 会在视频播放时保留这些分片，并在您下载时将它们连同声音合并起来。为此，每个网页加载时都会添加一小段脚本，录制内容保存在标签页的内存中。重新加载网页后生效。"
+  },
+  "captureNoteShort": {
+    "message": "适用于没有文件的视频（blob:）。重新加载网页后生效。"
+  },
+  "settingsA11y": {
+    "message": "无障碍"
+  },
+  "a11yScaleLabel": {
+    "message": "界面大小"
+  },
+  "a11yContrastLabel": {
+    "message": "高对比度"
+  },
+  "a11yContrastDesc": {
+    "message": "文字和边框更醒目。"
+  },
+  "a11yMotionLabel": {
+    "message": "减少动态效果"
+  },
+  "a11yMotionDesc": {
+    "message": "不使用动画和平滑滚动。"
+  },
+  "a11yTargetsLabel": {
+    "message": "更大的按钮和行"
+  },
+  "a11yTargetsDesc": {
+    "message": "用鼠标或手指更容易点中。"
+  },
+  "tourAgainButton": {
+    "message": "再次显示欢迎导览"
+  },
+  "closeTitle": {
+    "message": "关闭"
+  },
+  "welcomeTitle": {
+    "message": "欢迎使用 Media Grabber"
+  },
+  "welcomeText": {
+    "message": "首先，调整到您用着舒服的状态。您随时可以在“设置”中更改这些选项。"
+  },
+  "tourFiltersTitle": {
+    "message": "筛选显示内容"
+  },
+  "tourFiltersText": {
+    "message": "在全部媒体、图片和视频之间切换。在下方可按尺寸隐藏过小或过大的项目。"
+  },
+  "tourTableTitle": {
+    "message": "选择要保存的内容"
+  },
+  "tourTableText": {
+    "message": "点击某一行可勾选或取消勾选，Shift+点击可选择一个范围，在多行上拖动可选择多项。双击可打开预览，右键点击可显示更多操作。将鼠标悬停在某一行上，网页中的对应内容会被框出。"
+  },
+  "tourDownloadTitle": {
+    "message": "下载"
+  },
+  "tourDownloadText": {
+    "message": "保存所有已勾选的内容。使用键盘快捷键无需打开此窗口即可执行同样的操作。"
+  },
+  "tourToolbarTitle": {
+    "message": "工具栏"
+  },
+  "tourToolbarText": {
+    "message": "在侧边栏中打开、切换主题、打开“设置”（文件保存位置、流媒体视频录制、无障碍）以及重新扫描网页。"
+  },
+  "tourNext": {
+    "message": "下一步"
+  },
+  "tourBack": {
+    "message": "上一步"
+  },
+  "tourDone": {
+    "message": "完成"
+  },
+  "tourSkip": {
+    "message": "跳过导览"
+  },
+  "tourStart": {
+    "message": "继续"
+  },
+  "tourStep": {
+    "message": "第 $N$ 步，共 $TOTAL$ 步",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

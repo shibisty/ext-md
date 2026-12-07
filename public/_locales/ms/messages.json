@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — simpan imej dan video"
+  },
+  "appDesc": {
+    "message": "Mencari semua imej dan video pada halaman dan membolehkan anda memuat turun yang anda pilih."
+  },
+  "tabAll": {
+    "message": "Semua"
+  },
+  "tabImages": {
+    "message": "Imej"
+  },
+  "tabVideos": {
+    "message": "Video"
+  },
+  "refreshTitle": {
+    "message": "Imbas semula halaman"
+  },
+  "themeToggleTitle": {
+    "message": "Tukar tema"
+  },
+  "selectAllTitle": {
+    "message": "Pilih/nyahpilih semua"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+klik atau seret untuk memilih beberapa"
+  },
+  "colPicture": {
+    "message": "Gambar"
+  },
+  "colSize": {
+    "message": "Saiz"
+  },
+  "colFormat": {
+    "message": "Format"
+  },
+  "selectedLabel": {
+    "message": "Dipilih: $SELECTED$ daripada $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Mengimbas halaman…"
+  },
+  "emptyDefault": {
+    "message": "Tiada imej atau video ditemukan pada halaman ini."
+  },
+  "emptyUnavailable": {
+    "message": "Halaman ini tidak boleh diimbas."
+  },
+  "scanFailed": {
+    "message": "Tidak dapat mengimbas halaman."
+  },
+  "scanErrorPrefix": {
+    "message": "Ralat imbasan: "
+  },
+  "noActiveTab": {
+    "message": "Tidak dapat mengesan tab aktif."
+  },
+  "askSaveLocation": {
+    "message": "Tanya tempat untuk menyimpan setiap fail"
+  },
+  "downloadButton": {
+    "message": "Muat turun pilihan ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Memuat turun $COUNT$ fail…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Tidak dapat memulakan muat turun."
+  },
+  "statusSuccess": {
+    "message": "Selesai: $COUNT$ fail disimpan ke Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Disimpan: $OK$, gagal: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Ralat: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Buka dalam panel sisi"
+  },
+  "openSettingsTitle": {
+    "message": "Tetapan"
+  },
+  "sizeFrom": {
+    "message": "Dari, px"
+  },
+  "sizeTo": {
+    "message": "Hingga, px"
+  },
+  "sizeFilterClear": {
+    "message": "Tetapkan semula"
+  },
+  "expandTitle": {
+    "message": "Buka lebih besar"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Muat turun semua fail yang ditemukan/dipilih dengan segera"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — Tetapan"
+  },
+  "settingsLanguage": {
+    "message": "Bahasa"
+  },
+  "langAuto": {
+    "message": "Sistem (bahasa penyemak imbas)"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Sistem (lalai)"
+  },
+  "themeLight": {
+    "message": "Cerah"
+  },
+  "themeDark": {
+    "message": "Gelap"
+  },
+  "settingsDownload": {
+    "message": "Tempat fail disimpan"
+  },
+  "modeDownloadsTitle": {
+    "message": "Folder muat turun"
+  },
+  "modeDownloadsDesc": {
+    "message": "Setiap fail disimpan ke Downloads/<folder>/<tapak>/… Tiada dialog dipaparkan sama sekali."
+  },
+  "subfolderLabel": {
+    "message": "Nama subfolder:"
+  },
+  "modeZipTitle": {
+    "message": "Satu arkib .zip"
+  },
+  "modeZipDesc": {
+    "message": "Semua fail yang dipilih digabungkan ke dalam satu .zip dan dimuat turun sekali sahaja."
+  },
+  "modeDirTitle": {
+    "message": "Folder pilihan saya (ditanya sekali)"
+  },
+  "modeDirDesc": {
+    "message": "Pilih folder sekali sahaja — setiap muat turun selepas itu disimpan terus ke sana, tanpa dialog berulang."
+  },
+  "pickDirButton": {
+    "message": "Pilih folder…"
+  },
+  "clearDirButton": {
+    "message": "Lupakan folder"
+  },
+  "dirUnsupportedNote": {
+    "message": "Mod ini memerlukan penyemak imbas berasaskan Chromium (Chrome/Edge) — tidak tersedia di sini."
+  },
+  "noFolderChosen": {
+    "message": "Belum ada folder dipilih"
+  },
+  "settingsHotkey": {
+    "message": "Pintasan papan kekunci"
+  },
+  "changeHotkeyButton": {
+    "message": "Tukar…"
+  },
+  "hotkeyNotSet": {
+    "message": "belum ditetapkan"
+  },
+  "hotkeyNote": {
+    "message": "Memuat turun semua yang sedang dipilih (atau semua item yang ditemukan pada imbasan pertama) tanpa membuka tetingkap timbul, kecuali mod pemilih folder aktif."
+  },
+  "settingsCache": {
+    "message": "Ingatan pilihan bagi setiap halaman"
+  },
+  "clearCacheButton": {
+    "message": "Kosongkan pilihan yang disimpan"
+  },
+  "cacheNote": {
+    "message": "Media Grabber mengingati kotak semak yang anda biarkan bertanda atau tidak bagi setiap URL halaman yang tepat, dan memulihkannya apabila anda membuka halaman itu lagi."
+  },
+  "savedText": {
+    "message": "Disimpan"
+  },
+  "ctxSaveThis": {
+    "message": "Simpan item ini"
+  },
+  "ctxSelectOnly": {
+    "message": "Pilih item ini sahaja"
+  },
+  "ctxOpenLarge": {
+    "message": "Buka lebih besar"
+  },
+  "ctxOpenTab": {
+    "message": "Buka dalam tab baharu"
+  },
+  "ctxCopyLink": {
+    "message": "Salin pautan"
+  },
+  "ctxLinkCopied": {
+    "message": "Pautan disalin"
+  },
+  "statusStreamWarning": {
+    "message": "Disimpan: $OK$, strim tanpa rakaman: $STREAMFAILED$. Video strim dirakam semasa dimainkan — muat semula halaman, mainkan video, kemudian muat turun sekali lagi.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Video strim yang belum ada rakaman. Muat semula halaman dan mainkan video — apa yang dimuatkan oleh pemain itulah yang disimpan."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Tiada pratonton: strim belum dirakam, atau fail terlalu besar untuk dipaparkan di sini. Memaparkan bingkai terakhir yang ditangkap."
+  },
+  "ctrlHint": {
+    "message": "Klik — pilih/nyahpilih, Shift+klik — julat, seret — beberapa"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Tiada dialog langsung."
+  },
+  "modeZipDescShort": {
+    "message": "Satu arkib, satu muat turun."
+  },
+  "modeDirDescShort": {
+    "message": "Tanya sekali, kemudian senyap."
+  },
+  "permNeeded": {
+    "message": "Firefox belum memberi Media Grabber akses kepada tapak web — tanpanya, fail CSS luaran dan media dari tapak lain tidak dapat dibaca."
+  },
+  "permGrant": {
+    "message": "Benarkan"
+  },
+  "captureHint": {
+    "message": "Dirakam $DONE$ daripada $TOTAL$. Hanya bahagian yang telah dimuatkan oleh pemain disimpan — mainkan atau langkau hingga ke penghujung, kemudian tekan ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Dirakam $DONE$ setakat ini (strim langsung atau tempoh tidak diketahui). Tekan ⟳ untuk mengemas kini.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Rakaman dihentikan: had memori untuk satu tab (2 GB) telah dicapai."
+  },
+  "drmHint": {
+    "message": "Video dilindungi DRM — tidak boleh disimpan."
+  },
+  "settingsCapture": {
+    "message": "Video strim"
+  },
+  "captureToggleLabel": {
+    "message": "Rakam video strim"
+  },
+  "captureNote": {
+    "message": "Sesetengah tapak tidak pernah memberikan video sebagai fail (alamatnya bermula dengan blob:) — pemain menerimanya secara berkeping-keping. Media Grabber menyimpan kepingan itu semasa video dimainkan dan mencantumkannya, bersama bunyi, apabila anda memuat turun. Untuk itu, satu skrip kecil ditambahkan pada setiap halaman semasa halaman dimuatkan, dan rakaman disimpan dalam memori tab. Berkuat kuasa selepas halaman dimuat semula."
+  },
+  "captureNoteShort": {
+    "message": "Untuk video tanpa fail (blob:). Berkuat kuasa selepas halaman dimuat semula."
+  },
+  "settingsA11y": {
+    "message": "Kebolehaksesan"
+  },
+  "a11yScaleLabel": {
+    "message": "Saiz antara muka"
+  },
+  "a11yContrastLabel": {
+    "message": "Kontras tinggi"
+  },
+  "a11yContrastDesc": {
+    "message": "Teks dan sempadan lebih jelas."
+  },
+  "a11yMotionLabel": {
+    "message": "Kurangkan gerakan"
+  },
+  "a11yMotionDesc": {
+    "message": "Tiada animasi atau tatal lancar."
+  },
+  "a11yTargetsLabel": {
+    "message": "Butang dan baris lebih besar"
+  },
+  "a11yTargetsDesc": {
+    "message": "Lebih mudah ditekan dengan tetikus atau jari."
+  },
+  "tourAgainButton": {
+    "message": "Tunjukkan lawatan alu-aluan sekali lagi"
+  },
+  "closeTitle": {
+    "message": "Tutup"
+  },
+  "welcomeTitle": {
+    "message": "Selamat datang ke Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Mula-mula, laraskan supaya selesa digunakan. Anda boleh menukarnya pada bila-bila masa dalam Tetapan."
+  },
+  "tourFiltersTitle": {
+    "message": "Tapis apa yang anda lihat"
+  },
+  "tourFiltersText": {
+    "message": "Tukar antara semua media, imej dan video. Di bawah, sembunyikan item yang terlalu kecil atau terlalu besar mengikut saiz."
+  },
+  "tourTableTitle": {
+    "message": "Pilih apa yang hendak disimpan"
+  },
+  "tourTableText": {
+    "message": "Klik baris untuk menanda atau menyahtandanya, Shift+klik untuk julat, seret merentasi baris untuk beberapa. Klik dua kali membuka pratonton, klik kanan memaparkan tindakan lain. Menuding pada baris akan menyerlahkan itemnya pada halaman."
+  },
+  "tourDownloadTitle": {
+    "message": "Muat turun"
+  },
+  "tourDownloadText": {
+    "message": "Menyimpan semua yang bertanda. Pintasan papan kekunci melakukan perkara yang sama tanpa membuka tetingkap ini."
+  },
+  "tourToolbarTitle": {
+    "message": "Bar alat"
+  },
+  "tourToolbarText": {
+    "message": "Buka dalam panel sisi, tukar tema, buka Tetapan (tempat fail disimpan, rakaman video strim, kebolehaksesan) dan imbas semula halaman."
+  },
+  "tourNext": {
+    "message": "Seterusnya"
+  },
+  "tourBack": {
+    "message": "Kembali"
+  },
+  "tourDone": {
+    "message": "Selesai"
+  },
+  "tourSkip": {
+    "message": "Langkau lawatan"
+  },
+  "tourStart": {
+    "message": "Teruskan"
+  },
+  "tourStep": {
+    "message": "$N$ daripada $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

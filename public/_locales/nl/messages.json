@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – afbeeldingen en video's opslaan"
+  },
+  "appDesc": {
+    "message": "Vindt alle afbeeldingen en video's op de pagina en laat je de geselecteerde downloaden."
+  },
+  "tabAll": {
+    "message": "Alles"
+  },
+  "tabImages": {
+    "message": "Afbeeldingen"
+  },
+  "tabVideos": {
+    "message": "Video's"
+  },
+  "refreshTitle": {
+    "message": "Pagina opnieuw scannen"
+  },
+  "themeToggleTitle": {
+    "message": "Thema wisselen"
+  },
+  "selectAllTitle": {
+    "message": "Alles selecteren/deselecteren"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+klik of sleep om er meerdere te selecteren"
+  },
+  "colPicture": {
+    "message": "Afbeelding"
+  },
+  "colSize": {
+    "message": "Grootte"
+  },
+  "colFormat": {
+    "message": "Indeling"
+  },
+  "selectedLabel": {
+    "message": "Geselecteerd: $SELECTED$ van $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Pagina scannen…"
+  },
+  "emptyDefault": {
+    "message": "Geen afbeeldingen of video's gevonden op deze pagina."
+  },
+  "emptyUnavailable": {
+    "message": "Deze pagina kan niet worden gescand."
+  },
+  "scanFailed": {
+    "message": "De pagina kon niet worden gescand."
+  },
+  "scanErrorPrefix": {
+    "message": "Scanfout: "
+  },
+  "noActiveTab": {
+    "message": "Het actieve tabblad kon niet worden bepaald."
+  },
+  "askSaveLocation": {
+    "message": "Voor elk bestand vragen waar het moet worden opgeslagen"
+  },
+  "downloadButton": {
+    "message": "Selectie downloaden ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "$COUNT$ bestand(en) downloaden…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "De download kon niet worden gestart."
+  },
+  "statusSuccess": {
+    "message": "Klaar: $COUNT$ bestand(en) opgeslagen in Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Opgeslagen: $OK$, mislukt: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Fout: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Openen in zijpaneel"
+  },
+  "openSettingsTitle": {
+    "message": "Instellingen"
+  },
+  "sizeFrom": {
+    "message": "Van, px"
+  },
+  "sizeTo": {
+    "message": "Tot, px"
+  },
+  "sizeFilterClear": {
+    "message": "Resetten"
+  },
+  "expandTitle": {
+    "message": "Groter openen"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Alle gevonden/geselecteerde bestanden direct downloaden"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – Instellingen"
+  },
+  "settingsLanguage": {
+    "message": "Taal"
+  },
+  "langAuto": {
+    "message": "Systeem (browsertaal)"
+  },
+  "settingsTheme": {
+    "message": "Thema"
+  },
+  "themeSystem": {
+    "message": "Systeem (standaard)"
+  },
+  "themeLight": {
+    "message": "Licht"
+  },
+  "themeDark": {
+    "message": "Donker"
+  },
+  "settingsDownload": {
+    "message": "Waar bestanden worden opgeslagen"
+  },
+  "modeDownloadsTitle": {
+    "message": "Map Downloads"
+  },
+  "modeDownloadsDesc": {
+    "message": "Elk bestand gaat naar Downloads/<map>/<site>/… Er wordt nooit een dialoogvenster getoond."
+  },
+  "subfolderLabel": {
+    "message": "Naam van submap:"
+  },
+  "modeZipTitle": {
+    "message": "Eén .zip-archief"
+  },
+  "modeZipDesc": {
+    "message": "Alle geselecteerde bestanden worden in één .zip gebundeld en in één keer gedownload."
+  },
+  "modeDirTitle": {
+    "message": "Een map die ik kies (eenmalig gevraagd)"
+  },
+  "modeDirDesc": {
+    "message": "Kies één keer een map – daarna wordt elke download direct daar opgeslagen, zonder nieuwe dialoogvensters."
+  },
+  "pickDirButton": {
+    "message": "Map kiezen…"
+  },
+  "clearDirButton": {
+    "message": "Map vergeten"
+  },
+  "dirUnsupportedNote": {
+    "message": "Deze modus vereist een Chromium-browser (Chrome/Edge) – hier niet beschikbaar."
+  },
+  "noFolderChosen": {
+    "message": "Nog geen map gekozen"
+  },
+  "settingsHotkey": {
+    "message": "Sneltoets"
+  },
+  "changeHotkeyButton": {
+    "message": "Wijzigen…"
+  },
+  "hotkeyNotSet": {
+    "message": "niet ingesteld"
+  },
+  "hotkeyNote": {
+    "message": "Downloadt alles wat nu is geselecteerd (of alle gevonden items bij de eerste scan) zonder de pop-up te openen, tenzij de modus met zelfgekozen map actief is."
+  },
+  "settingsCache": {
+    "message": "Selectie per pagina onthouden"
+  },
+  "clearCacheButton": {
+    "message": "Opgeslagen selecties wissen"
+  },
+  "cacheNote": {
+    "message": "Media Grabber onthoudt per exacte pagina-URL welke selectievakjes je aan of uit hebt gezet en herstelt ze de volgende keer dat je die pagina opent."
+  },
+  "savedText": {
+    "message": "Opgeslagen"
+  },
+  "ctxSaveThis": {
+    "message": "Dit opslaan"
+  },
+  "ctxSelectOnly": {
+    "message": "Alleen dit selecteren"
+  },
+  "ctxOpenLarge": {
+    "message": "Groter openen"
+  },
+  "ctxOpenTab": {
+    "message": "Openen in nieuw tabblad"
+  },
+  "ctxCopyLink": {
+    "message": "Link kopiëren"
+  },
+  "ctxLinkCopied": {
+    "message": "Link gekopieerd"
+  },
+  "statusStreamWarning": {
+    "message": "Opgeslagen: $OK$, streams zonder opname: $STREAMFAILED$. Streamingvideo wordt opgenomen terwijl deze wordt afgespeeld – laad de pagina opnieuw, speel de video af en download daarna opnieuw.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Streamingvideo waarvan nog niets is opgenomen. Laad de pagina opnieuw en speel de video af – wat de speler laadt, wordt opgeslagen."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Geen voorbeeld: de stream is niet opgenomen of het bestand is te groot om hier te tonen. Het laatst vastgelegde beeld wordt getoond."
+  },
+  "ctrlHint": {
+    "message": "Klik – selecteren/deselecteren, Shift+klik – bereik, slepen – meerdere"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Helemaal geen dialoogvensters."
+  },
+  "modeZipDescShort": {
+    "message": "Eén archief, één download."
+  },
+  "modeDirDescShort": {
+    "message": "Vraagt één keer, daarna niet meer."
+  },
+  "permNeeded": {
+    "message": "Firefox heeft Media Grabber nog geen toegang tot websites gegeven – zonder die toegang kunnen externe CSS-bestanden en media van andere sites niet worden gelezen."
+  },
+  "permGrant": {
+    "message": "Toestaan"
+  },
+  "captureHint": {
+    "message": "$DONE$ van $TOTAL$ opgenomen. Alleen het deel dat de speler heeft geladen wordt opgeslagen – speel af of spoel door tot het einde en druk dan op ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Tot nu toe $DONE$ opgenomen (livestream of onbekende lengte). Druk op ⟳ om bij te werken.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Opname gestopt: de geheugenlimiet voor één tabblad (2 GB) is bereikt."
+  },
+  "drmHint": {
+    "message": "Video met DRM-beveiliging – kan niet worden opgeslagen."
+  },
+  "settingsCapture": {
+    "message": "Streamingvideo"
+  },
+  "captureToggleLabel": {
+    "message": "Streamingvideo opnemen"
+  },
+  "captureNote": {
+    "message": "Sommige sites leveren de video nooit als bestand (het adres begint met blob:) – de speler ontvangt hem in stukjes. Media Grabber bewaart die stukjes terwijl de video speelt en voegt ze, met geluid, samen wanneer je downloadt. Daarvoor wordt aan elke pagina tijdens het laden een klein script toegevoegd en wordt de opname in het geheugen van het tabblad bewaard. Wordt actief nadat de pagina opnieuw is geladen."
+  },
+  "captureNoteShort": {
+    "message": "Voor video's zonder bestand (blob:). Geldt na opnieuw laden van de pagina."
+  },
+  "settingsA11y": {
+    "message": "Toegankelijkheid"
+  },
+  "a11yScaleLabel": {
+    "message": "Grootte van de interface"
+  },
+  "a11yContrastLabel": {
+    "message": "Hoog contrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Duidelijkere tekst en randen."
+  },
+  "a11yMotionLabel": {
+    "message": "Minder beweging"
+  },
+  "a11yMotionDesc": {
+    "message": "Geen animaties of vloeiend scrollen."
+  },
+  "a11yTargetsLabel": {
+    "message": "Grotere knoppen en rijen"
+  },
+  "a11yTargetsDesc": {
+    "message": "Makkelijker te raken met muis of vinger."
+  },
+  "tourAgainButton": {
+    "message": "Welkomstrondleiding opnieuw tonen"
+  },
+  "closeTitle": {
+    "message": "Sluiten"
+  },
+  "welcomeTitle": {
+    "message": "Welkom bij Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Stel het eerst zo in dat het prettig werkt. Je kunt dit altijd wijzigen in Instellingen."
+  },
+  "tourFiltersTitle": {
+    "message": "Filter wat je ziet"
+  },
+  "tourFiltersText": {
+    "message": "Wissel tussen alle media, afbeeldingen en video's. Daaronder verberg je op grootte wat te klein of te groot is."
+  },
+  "tourTableTitle": {
+    "message": "Kies wat je wilt opslaan"
+  },
+  "tourTableText": {
+    "message": "Klik op een rij om deze aan of uit te vinken, Shift+klik voor een bereik, sleep over rijen voor meerdere. Dubbelklikken opent een voorbeeld, rechtsklikken toont meer acties. Als je een rij aanwijst, wordt het item op de pagina omlijnd."
+  },
+  "tourDownloadTitle": {
+    "message": "Downloaden"
+  },
+  "tourDownloadText": {
+    "message": "Slaat alles op wat is aangevinkt. De sneltoets doet hetzelfde zonder dit venster te openen."
+  },
+  "tourToolbarTitle": {
+    "message": "Werkbalk"
+  },
+  "tourToolbarText": {
+    "message": "Open in het zijpaneel, wissel van thema, open Instellingen (waar bestanden terechtkomen, opname van streamingvideo, toegankelijkheid) en scan de pagina opnieuw."
+  },
+  "tourNext": {
+    "message": "Volgende"
+  },
+  "tourBack": {
+    "message": "Terug"
+  },
+  "tourDone": {
+    "message": "Klaar"
+  },
+  "tourSkip": {
+    "message": "Rondleiding overslaan"
+  },
+  "tourStart": {
+    "message": "Doorgaan"
+  },
+  "tourStep": {
+    "message": "$N$ van $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

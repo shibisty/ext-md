@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – attēlu un video saglabāšana"
+  },
+  "appDesc": {
+    "message": "Atrod visus lapas attēlus un video un ļauj lejupielādēt atlasītos."
+  },
+  "tabAll": {
+    "message": "Visi"
+  },
+  "tabImages": {
+    "message": "Attēli"
+  },
+  "tabVideos": {
+    "message": "Video"
+  },
+  "refreshTitle": {
+    "message": "Skenēt lapu vēlreiz"
+  },
+  "themeToggleTitle": {
+    "message": "Pārslēgt motīvu"
+  },
+  "selectAllTitle": {
+    "message": "Atlasīt visus/noņemt atlasi"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+klikšķis vai vilkšana – atlasīt vairākus"
+  },
+  "colPicture": {
+    "message": "Attēls"
+  },
+  "colSize": {
+    "message": "Izmērs"
+  },
+  "colFormat": {
+    "message": "Formāts"
+  },
+  "selectedLabel": {
+    "message": "Atlasīti: $SELECTED$ no $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Notiek lapas skenēšana…"
+  },
+  "emptyDefault": {
+    "message": "Šajā lapā nav atrasts neviens attēls vai video."
+  },
+  "emptyUnavailable": {
+    "message": "Šo lapu nevar skenēt."
+  },
+  "scanFailed": {
+    "message": "Neizdevās skenēt lapu."
+  },
+  "scanErrorPrefix": {
+    "message": "Skenēšanas kļūda: "
+  },
+  "noActiveTab": {
+    "message": "Neizdevās noteikt aktīvo cilni."
+  },
+  "askSaveLocation": {
+    "message": "Jautāt, kur saglabāt katru failu"
+  },
+  "downloadButton": {
+    "message": "Lejupielādēt atlasītos ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Notiek lejupielāde, faili: $COUNT$…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Neizdevās sākt lejupielādi."
+  },
+  "statusSuccess": {
+    "message": "Gatavs: mapē Downloads/MediaGrabber saglabāti faili: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Saglabāti: $OK$, neizdevās: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Kļūda: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Atvērt sānu panelī"
+  },
+  "openSettingsTitle": {
+    "message": "Iestatījumi"
+  },
+  "sizeFrom": {
+    "message": "No, px"
+  },
+  "sizeTo": {
+    "message": "Līdz, px"
+  },
+  "sizeFilterClear": {
+    "message": "Atiestatīt"
+  },
+  "expandTitle": {
+    "message": "Atvērt lielāku"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Uzreiz lejupielādēt visus atrastos/atlasītos failus"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – iestatījumi"
+  },
+  "settingsLanguage": {
+    "message": "Valoda"
+  },
+  "langAuto": {
+    "message": "Sistēmas (pārlūka valoda)"
+  },
+  "settingsTheme": {
+    "message": "Motīvs"
+  },
+  "themeSystem": {
+    "message": "Sistēmas (noklusējums)"
+  },
+  "themeLight": {
+    "message": "Gaišs"
+  },
+  "themeDark": {
+    "message": "Tumšs"
+  },
+  "settingsDownload": {
+    "message": "Kur tiek saglabāti faili"
+  },
+  "modeDownloadsTitle": {
+    "message": "Lejupielāžu mape"
+  },
+  "modeDownloadsDesc": {
+    "message": "Katrs fails nonāk mapē Downloads/<mape>/<vietne>/… Dialoglodziņš netiek rādīts nekad."
+  },
+  "subfolderLabel": {
+    "message": "Apakšmapes nosaukums:"
+  },
+  "modeZipTitle": {
+    "message": "Viens .zip arhīvs"
+  },
+  "modeZipDesc": {
+    "message": "Visi atlasītie faili tiek iepakoti vienā .zip un lejupielādēti vienā reizē."
+  },
+  "modeDirTitle": {
+    "message": "Manis izvēlēta mape (jautā vienreiz)"
+  },
+  "modeDirDesc": {
+    "message": "Izvēlieties mapi vienu reizi – visas turpmākās lejupielādes tiek saglabātas tieši tajā, bez atkārtotiem dialoglodziņiem."
+  },
+  "pickDirButton": {
+    "message": "Izvēlēties mapi…"
+  },
+  "clearDirButton": {
+    "message": "Aizmirst mapi"
+  },
+  "dirUnsupportedNote": {
+    "message": "Šim režīmam nepieciešams uz Chromium balstīts pārlūks (Chrome/Edge) – šeit tas nav pieejams."
+  },
+  "noFolderChosen": {
+    "message": "Mape vēl nav izvēlēta"
+  },
+  "settingsHotkey": {
+    "message": "Īsinājumtaustiņš"
+  },
+  "changeHotkeyButton": {
+    "message": "Mainīt…"
+  },
+  "hotkeyNotSet": {
+    "message": "nav iestatīts"
+  },
+  "hotkeyNote": {
+    "message": "Lejupielādē visu pašlaik atlasīto (vai visus atrastos vienumus pirmajā skenēšanā), neatverot uznirstošo logu, ja vien nav aktīvs mapes izvēles režīms."
+  },
+  "settingsCache": {
+    "message": "Atlases iegaumēšana katrai lapai"
+  },
+  "clearCacheButton": {
+    "message": "Notīrīt saglabātās atlases"
+  },
+  "cacheNote": {
+    "message": "Media Grabber iegaumē, kuras izvēles rūtiņas atstājāt atzīmētas vai neatzīmētas katram precīzam lapas URL, un atjauno tās, kad nākamreiz atverat šo lapu."
+  },
+  "savedText": {
+    "message": "Saglabāts"
+  },
+  "ctxSaveThis": {
+    "message": "Saglabāt šo"
+  },
+  "ctxSelectOnly": {
+    "message": "Atlasīt tikai šo"
+  },
+  "ctxOpenLarge": {
+    "message": "Atvērt lielāku"
+  },
+  "ctxOpenTab": {
+    "message": "Atvērt jaunā cilnē"
+  },
+  "ctxCopyLink": {
+    "message": "Kopēt saiti"
+  },
+  "ctxLinkCopied": {
+    "message": "Saite nokopēta"
+  },
+  "statusStreamWarning": {
+    "message": "Saglabāti: $OK$, straumes bez ieraksta: $STREAMFAILED$. Straumes video tiek ierakstīts atskaņošanas laikā – atkārtoti ielādējiet lapu, atskaņojiet video un lejupielādējiet vēlreiz.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Straumes video, no kura vēl nekas nav ierakstīts. Atkārtoti ielādējiet lapu un atskaņojiet video – tiek saglabāts tas, ko ielādē atskaņotājs."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Priekšskatījuma nav: straume nav ierakstīta vai fails ir pārāk liels, lai to šeit parādītu. Tiek rādīts pēdējais tvertais kadrs."
+  },
+  "ctrlHint": {
+    "message": "Klikšķis – atlasīt/noņemt atlasi, Shift+klikšķis – diapazons, vilkšana – vairāki"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Bez jebkādiem dialoglodziņiem."
+  },
+  "modeZipDescShort": {
+    "message": "Viens arhīvs, viena lejupielāde."
+  },
+  "modeDirDescShort": {
+    "message": "Pajautā vienreiz, pēc tam vairs ne."
+  },
+  "permNeeded": {
+    "message": "Firefox vēl nav piešķīris Media Grabber piekļuvi vietnēm – bez tās nevar nolasīt ārējos CSS failus un multividi no citām vietnēm."
+  },
+  "permGrant": {
+    "message": "Atļaut"
+  },
+  "captureHint": {
+    "message": "Ierakstīts $DONE$ no $TOTAL$. Tiek saglabāta tikai atskaņotāja ielādētā daļa – atskaņojiet vai pārtiniet video līdz beigām un pēc tam nospiediet ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Līdz šim ierakstīts $DONE$ (tiešraide vai nezināms garums). Nospiediet ⟳, lai atjauninātu.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Ierakstīšana apturēta: sasniegts vienas cilnes atmiņas limits (2 GB)."
+  },
+  "drmHint": {
+    "message": "Ar DRM aizsargāts video – to nevar saglabāt."
+  },
+  "settingsCapture": {
+    "message": "Straumes video"
+  },
+  "captureToggleLabel": {
+    "message": "Ierakstīt straumes video"
+  },
+  "captureNote": {
+    "message": "Dažas vietnes video nekad nenodod kā failu (tā adrese sākas ar blob:) – atskaņotājs to saņem pa daļām. Media Grabber uzkrāj šīs daļas, kamēr video tiek atskaņots, un lejupielādes brīdī savieno tās kopā ar skaņu. Šim nolūkam katrai lapai ielādes laikā tiek pievienots neliels skripts, un ieraksts tiek glabāts cilnes atmiņā. Stājas spēkā pēc lapas atkārtotas ielādes."
+  },
+  "captureNoteShort": {
+    "message": "Video bez faila (blob:). Stājas spēkā pēc lapas atkārtotas ielādes."
+  },
+  "settingsA11y": {
+    "message": "Pieejamība"
+  },
+  "a11yScaleLabel": {
+    "message": "Saskarnes izmērs"
+  },
+  "a11yContrastLabel": {
+    "message": "Augsts kontrasts"
+  },
+  "a11yContrastDesc": {
+    "message": "Izteiktāks teksts un apmales."
+  },
+  "a11yMotionLabel": {
+    "message": "Samazināt kustību"
+  },
+  "a11yMotionDesc": {
+    "message": "Bez animācijām un plūdenas ritināšanas."
+  },
+  "a11yTargetsLabel": {
+    "message": "Lielākas pogas un rindas"
+  },
+  "a11yTargetsDesc": {
+    "message": "Vieglāk trāpīt ar peli vai pirkstu."
+  },
+  "tourAgainButton": {
+    "message": "Vēlreiz rādīt iepazīšanās ceļvedi"
+  },
+  "closeTitle": {
+    "message": "Aizvērt"
+  },
+  "welcomeTitle": {
+    "message": "Laipni lūdzam paplašinājumā Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Vispirms pielāgojiet to, lai lietošana būtu ērta. Šos iestatījumus jebkurā laikā varat mainīt sadaļā Iestatījumi."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtrējiet redzamo"
+  },
+  "tourFiltersText": {
+    "message": "Pārslēdzieties starp visu multividi, attēliem un video. Zemāk pēc izmēra paslēpiet pārāk mazo vai pārāk lielo."
+  },
+  "tourTableTitle": {
+    "message": "Izvēlieties, ko saglabāt"
+  },
+  "tourTableText": {
+    "message": "Noklikšķiniet uz rindas, lai to atzīmētu vai noņemtu atzīmi, Shift+klikšķis atlasa diapazonu, velkot pāri rindām – vairākas. Dubultklikšķis atver priekšskatījumu, labais klikšķis parāda citas darbības. Novietojot kursoru virs rindas, vienums tiek izcelts lapā."
+  },
+  "tourDownloadTitle": {
+    "message": "Lejupielāde"
+  },
+  "tourDownloadText": {
+    "message": "Saglabā visu atzīmēto. Īsinājumtaustiņš dara to pašu, neatverot šo logu."
+  },
+  "tourToolbarTitle": {
+    "message": "Rīkjosla"
+  },
+  "tourToolbarText": {
+    "message": "Atvērt sānu panelī, pārslēgt motīvu, atvērt iestatījumus (kur saglabāt failus, straumes video ierakstīšana, pieejamība) un skenēt lapu vēlreiz."
+  },
+  "tourNext": {
+    "message": "Tālāk"
+  },
+  "tourBack": {
+    "message": "Atpakaļ"
+  },
+  "tourDone": {
+    "message": "Gatavs"
+  },
+  "tourSkip": {
+    "message": "Izlaist ceļvedi"
+  },
+  "tourStart": {
+    "message": "Turpināt"
+  },
+  "tourStep": {
+    "message": "$N$ no $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

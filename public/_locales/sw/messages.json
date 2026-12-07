@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — hifadhi picha na video"
+  },
+  "appDesc": {
+    "message": "Hupata kila picha na video kwenye ukurasa na kukuwezesha kupakua unazochagua."
+  },
+  "tabAll": {
+    "message": "Zote"
+  },
+  "tabImages": {
+    "message": "Picha"
+  },
+  "tabVideos": {
+    "message": "Video"
+  },
+  "refreshTitle": {
+    "message": "Changanua ukurasa upya"
+  },
+  "themeToggleTitle": {
+    "message": "Badilisha mandhari"
+  },
+  "selectAllTitle": {
+    "message": "Chagua/ondoa uteuzi wa zote"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+bofya au buruta ili kuchagua kadhaa"
+  },
+  "colPicture": {
+    "message": "Picha"
+  },
+  "colSize": {
+    "message": "Ukubwa"
+  },
+  "colFormat": {
+    "message": "Muundo"
+  },
+  "selectedLabel": {
+    "message": "Zilizochaguliwa: $SELECTED$ kati ya $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Inachanganua ukurasa…"
+  },
+  "emptyDefault": {
+    "message": "Hakuna picha wala video zilizopatikana kwenye ukurasa huu."
+  },
+  "emptyUnavailable": {
+    "message": "Ukurasa huu hauwezi kuchanganuliwa."
+  },
+  "scanFailed": {
+    "message": "Imeshindwa kuchanganua ukurasa."
+  },
+  "scanErrorPrefix": {
+    "message": "Hitilafu ya uchanganuzi: "
+  },
+  "noActiveTab": {
+    "message": "Imeshindwa kutambua kichupo kinachotumika."
+  },
+  "askSaveLocation": {
+    "message": "Uliza mahali pa kuhifadhi kila faili"
+  },
+  "downloadButton": {
+    "message": "Pakua zilizochaguliwa ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Inapakua faili $COUNT$…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Imeshindwa kuanza upakuaji."
+  },
+  "statusSuccess": {
+    "message": "Imekamilika: faili $COUNT$ zimehifadhiwa kwenye Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Zilizohifadhiwa: $OK$, zilizoshindwa: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Hitilafu: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Fungua kwenye kidirisha cha pembeni"
+  },
+  "openSettingsTitle": {
+    "message": "Mipangilio"
+  },
+  "sizeFrom": {
+    "message": "Kuanzia, px"
+  },
+  "sizeTo": {
+    "message": "Hadi, px"
+  },
+  "sizeFilterClear": {
+    "message": "Weka upya"
+  },
+  "expandTitle": {
+    "message": "Fungua kwa ukubwa zaidi"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Pakua mara moja faili zote zilizopatikana/zilizochaguliwa"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — Mipangilio"
+  },
+  "settingsLanguage": {
+    "message": "Lugha"
+  },
+  "langAuto": {
+    "message": "Mfumo (lugha ya kivinjari)"
+  },
+  "settingsTheme": {
+    "message": "Mandhari"
+  },
+  "themeSystem": {
+    "message": "Mfumo (chaguomsingi)"
+  },
+  "themeLight": {
+    "message": "Meupe"
+  },
+  "themeDark": {
+    "message": "Meusi"
+  },
+  "settingsDownload": {
+    "message": "Mahali faili zinapohifadhiwa"
+  },
+  "modeDownloadsTitle": {
+    "message": "Folda ya vipakuliwa"
+  },
+  "modeDownloadsDesc": {
+    "message": "Kila faili huenda kwenye Downloads/<folda>/<tovuti>/… Hakuna kidirisha kinachoonyeshwa kamwe."
+  },
+  "subfolderLabel": {
+    "message": "Jina la folda ndogo:"
+  },
+  "modeZipTitle": {
+    "message": "Kifurushi kimoja cha .zip"
+  },
+  "modeZipDesc": {
+    "message": "Faili zote zilizochaguliwa huwekwa kwenye .zip moja na kupakuliwa mara moja."
+  },
+  "modeDirTitle": {
+    "message": "Folda ninayochagua (huulizwa mara moja)"
+  },
+  "modeDirDesc": {
+    "message": "Chagua folda mara moja tu — kila upakuaji unaofuata huhifadhiwa moja kwa moja humo, bila vidirisha vya kurudiarudia."
+  },
+  "pickDirButton": {
+    "message": "Chagua folda…"
+  },
+  "clearDirButton": {
+    "message": "Sahau folda"
+  },
+  "dirUnsupportedNote": {
+    "message": "Hali hii inahitaji kivinjari kinachotegemea Chromium (Chrome/Edge) — haipatikani hapa."
+  },
+  "noFolderChosen": {
+    "message": "Bado hakuna folda iliyochaguliwa"
+  },
+  "settingsHotkey": {
+    "message": "Mkato wa kibodi"
+  },
+  "changeHotkeyButton": {
+    "message": "Badilisha…"
+  },
+  "hotkeyNotSet": {
+    "message": "haujawekwa"
+  },
+  "hotkeyNote": {
+    "message": "Hupakua kila kilichochaguliwa kwa sasa (au vipengee vyote vilivyopatikana kwenye uchanganuzi wa kwanza) bila kufungua dirisha ibukizi, isipokuwa hali ya kuchagua folda ikiwa imewashwa."
+  },
+  "settingsCache": {
+    "message": "Kumbukumbu ya uteuzi kwa kila ukurasa"
+  },
+  "clearCacheButton": {
+    "message": "Futa teuzi zilizohifadhiwa"
+  },
+  "cacheNote": {
+    "message": "Media Grabber hukumbuka visanduku vya kuteua ulivyoviacha vimewashwa au vimezimwa kwa kila URL kamili ya ukurasa, na huvirejesha utakapofungua ukurasa huo tena."
+  },
+  "savedText": {
+    "message": "Imehifadhiwa"
+  },
+  "ctxSaveThis": {
+    "message": "Hifadhi hii"
+  },
+  "ctxSelectOnly": {
+    "message": "Chagua hii pekee"
+  },
+  "ctxOpenLarge": {
+    "message": "Fungua kwa ukubwa zaidi"
+  },
+  "ctxOpenTab": {
+    "message": "Fungua katika kichupo kipya"
+  },
+  "ctxCopyLink": {
+    "message": "Nakili kiungo"
+  },
+  "ctxLinkCopied": {
+    "message": "Kiungo kimenakiliwa"
+  },
+  "statusStreamWarning": {
+    "message": "Zilizohifadhiwa: $OK$, mitiririko isiyo na rekodi yoyote: $STREAMFAILED$. Video ya kutiririshwa hurekodiwa inapocheza — pakia ukurasa upya, cheza video, kisha pakua tena.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Video ya kutiririshwa ambayo bado haijarekodiwa. Pakia ukurasa upya na ucheze video — kinachopakiwa na kichezaji ndicho kinachohifadhiwa."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Hakuna onyesho la kukagua: mtiririko haujarekodiwa, au faili ni kubwa mno kuonyeshwa hapa. Inaonyesha fremu ya mwisho iliyonaswa."
+  },
+  "ctrlHint": {
+    "message": "Bofya — chagua/ondoa uteuzi, Shift+bofya — masafa, buruta — kadhaa"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Hakuna vidirisha kabisa."
+  },
+  "modeZipDescShort": {
+    "message": "Kifurushi kimoja, upakuaji mmoja."
+  },
+  "modeDirDescShort": {
+    "message": "Huuliza mara moja, kisha hunyamaza."
+  },
+  "permNeeded": {
+    "message": "Firefox bado haijaipa Media Grabber idhini ya kufikia tovuti — bila hiyo, faili za nje za CSS na maudhui ya tovuti nyingine hayawezi kusomwa."
+  },
+  "permGrant": {
+    "message": "Ruhusu"
+  },
+  "captureHint": {
+    "message": "Imerekodi $DONE$ kati ya $TOTAL$. Ni sehemu ambayo kichezaji kimepakia tu ndiyo huhifadhiwa — cheza au ruka hadi mwisho, kisha ubonyeze ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Imerekodi $DONE$ kufikia sasa (mtiririko mubashara au urefu usiojulikana). Bonyeza ⟳ ili kusasisha.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Kurekodi kumesimama: kikomo cha kumbukumbu cha kichupo kimoja (GB 2) kimefikiwa."
+  },
+  "drmHint": {
+    "message": "Video inalindwa na DRM — haiwezi kuhifadhiwa."
+  },
+  "settingsCapture": {
+    "message": "Video ya kutiririshwa"
+  },
+  "captureToggleLabel": {
+    "message": "Rekodi video ya kutiririshwa"
+  },
+  "captureNote": {
+    "message": "Baadhi ya tovuti hazitoi video kama faili (anwani yake huanza na blob:) — kichezaji huipokea vipande vipande. Media Grabber huhifadhi vipande hivyo video inapocheza na kuviunganisha, pamoja na sauti, unapopakua. Kwa ajili hiyo, hati ndogo huongezwa kwenye kila ukurasa unapopakiwa, na rekodi huwekwa kwenye kumbukumbu ya kichupo. Huanza kutumika baada ya ukurasa kupakiwa upya."
+  },
+  "captureNoteShort": {
+    "message": "Kwa video zisizo na faili (blob:). Hutumika baada ya kupakia ukurasa upya."
+  },
+  "settingsA11y": {
+    "message": "Ufikivu"
+  },
+  "a11yScaleLabel": {
+    "message": "Ukubwa wa kiolesura"
+  },
+  "a11yContrastLabel": {
+    "message": "Utofautishaji wa juu"
+  },
+  "a11yContrastDesc": {
+    "message": "Maandishi na mipaka inayoonekana zaidi."
+  },
+  "a11yMotionLabel": {
+    "message": "Punguza mwendo"
+  },
+  "a11yMotionDesc": {
+    "message": "Hakuna uhuishaji wala usogezaji laini."
+  },
+  "a11yTargetsLabel": {
+    "message": "Vitufe na safu mlalo kubwa zaidi"
+  },
+  "a11yTargetsDesc": {
+    "message": "Rahisi zaidi kubofya kwa kipanya au kugusa kwa kidole."
+  },
+  "tourAgainButton": {
+    "message": "Onyesha ziara ya ukaribisho tena"
+  },
+  "closeTitle": {
+    "message": "Funga"
+  },
+  "welcomeTitle": {
+    "message": "Karibu kwenye Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Kwanza, iweke iwe rahisi kwako kutumia. Unaweza kubadilisha haya wakati wowote kwenye Mipangilio."
+  },
+  "tourFiltersTitle": {
+    "message": "Chuja unachokiona"
+  },
+  "tourFiltersText": {
+    "message": "Badilisha kati ya maudhui yote, picha na video. Hapo chini, ficha kilicho kidogo mno au kikubwa mno kulingana na ukubwa."
+  },
+  "tourTableTitle": {
+    "message": "Chagua cha kuhifadhi"
+  },
+  "tourTableText": {
+    "message": "Bofya safu mlalo ili kuiwekea au kuiondolea alama ya tiki, Shift+bofya kwa masafa, buruta juu ya safu mlalo ili kuchagua kadhaa. Kubofya mara mbili hufungua onyesho la kukagua, kubofya kulia huonyesha vitendo zaidi. Ukiweka kiashiria juu ya safu mlalo, kipengee chake huwekewa mstari wa kuzunguka kwenye ukurasa."
+  },
+  "tourDownloadTitle": {
+    "message": "Pakua"
+  },
+  "tourDownloadText": {
+    "message": "Huhifadhi kila kilichowekewa alama ya tiki. Mkato wa kibodi hufanya vivyo hivyo bila kufungua dirisha hili."
+  },
+  "tourToolbarTitle": {
+    "message": "Upau wa vidhibiti"
+  },
+  "tourToolbarText": {
+    "message": "Fungua kwenye kidirisha cha pembeni, badilisha mandhari, fungua Mipangilio (mahali faili zinapohifadhiwa, kurekodi video ya kutiririshwa, ufikivu) na uchanganue ukurasa upya."
+  },
+  "tourNext": {
+    "message": "Ifuatayo"
+  },
+  "tourBack": {
+    "message": "Nyuma"
+  },
+  "tourDone": {
+    "message": "Nimemaliza"
+  },
+  "tourSkip": {
+    "message": "Ruka ziara"
+  },
+  "tourStart": {
+    "message": "Endelea"
+  },
+  "tourStep": {
+    "message": "$N$ kati ya $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

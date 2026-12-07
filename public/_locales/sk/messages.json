@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – ukladanie obrázkov a videí"
+  },
+  "appDesc": {
+    "message": "Nájde všetky obrázky a videá na stránke a umožní vám stiahnuť tie, ktoré si vyberiete."
+  },
+  "tabAll": {
+    "message": "Všetko"
+  },
+  "tabImages": {
+    "message": "Obrázky"
+  },
+  "tabVideos": {
+    "message": "Videá"
+  },
+  "refreshTitle": {
+    "message": "Znova prehľadať stránku"
+  },
+  "themeToggleTitle": {
+    "message": "Prepnúť motív"
+  },
+  "selectAllTitle": {
+    "message": "Vybrať/zrušiť všetko"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+kliknutie alebo ťahanie – výber viacerých položiek"
+  },
+  "colPicture": {
+    "message": "Obrázok"
+  },
+  "colSize": {
+    "message": "Veľkosť"
+  },
+  "colFormat": {
+    "message": "Formát"
+  },
+  "selectedLabel": {
+    "message": "Vybrané: $SELECTED$ z $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Prehľadáva sa stránka…"
+  },
+  "emptyDefault": {
+    "message": "Na tejto stránke sa nenašli žiadne obrázky ani videá."
+  },
+  "emptyUnavailable": {
+    "message": "Túto stránku nemožno prehľadať."
+  },
+  "scanFailed": {
+    "message": "Stránku sa nepodarilo prehľadať."
+  },
+  "scanErrorPrefix": {
+    "message": "Chyba pri prehľadávaní: "
+  },
+  "noActiveTab": {
+    "message": "Nepodarilo sa zistiť aktívnu kartu."
+  },
+  "askSaveLocation": {
+    "message": "Pýtať sa, kam uložiť každý súbor"
+  },
+  "downloadButton": {
+    "message": "Stiahnuť vybrané ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Sťahujú sa súbory: $COUNT$…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Sťahovanie sa nepodarilo spustiť."
+  },
+  "statusSuccess": {
+    "message": "Hotovo. Počet súborov uložených do Downloads/MediaGrabber: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Uložené: $OK$, neúspešné: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Chyba: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Otvoriť v bočnom paneli"
+  },
+  "openSettingsTitle": {
+    "message": "Nastavenia"
+  },
+  "sizeFrom": {
+    "message": "Od, px"
+  },
+  "sizeTo": {
+    "message": "Do, px"
+  },
+  "sizeFilterClear": {
+    "message": "Resetovať"
+  },
+  "expandTitle": {
+    "message": "Otvoriť zväčšené"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Ihneď stiahnuť všetky nájdené/vybrané súbory"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – nastavenia"
+  },
+  "settingsLanguage": {
+    "message": "Jazyk"
+  },
+  "langAuto": {
+    "message": "Systémový (jazyk prehliadača)"
+  },
+  "settingsTheme": {
+    "message": "Motív"
+  },
+  "themeSystem": {
+    "message": "Systémový (predvolené)"
+  },
+  "themeLight": {
+    "message": "Svetlý"
+  },
+  "themeDark": {
+    "message": "Tmavý"
+  },
+  "settingsDownload": {
+    "message": "Kam sa ukladajú súbory"
+  },
+  "modeDownloadsTitle": {
+    "message": "Priečinok Stiahnuté súbory"
+  },
+  "modeDownloadsDesc": {
+    "message": "Každý súbor sa uloží do Downloads/<priečinok>/<web>/… Žiadne dialógové okno sa nikdy nezobrazí."
+  },
+  "subfolderLabel": {
+    "message": "Názov podpriečinka:"
+  },
+  "modeZipTitle": {
+    "message": "Jeden archív .zip"
+  },
+  "modeZipDesc": {
+    "message": "Všetky vybrané súbory sa zbalia do jedného archívu .zip a stiahnu sa naraz."
+  },
+  "modeDirTitle": {
+    "message": "Priečinok, ktorý si vyberiem (opýta sa raz)"
+  },
+  "modeDirDesc": {
+    "message": "Priečinok vyberiete raz – každé ďalšie sťahovanie sa uloží priamo doň, bez opakovaných dialógových okien."
+  },
+  "pickDirButton": {
+    "message": "Vybrať priečinok…"
+  },
+  "clearDirButton": {
+    "message": "Zabudnúť priečinok"
+  },
+  "dirUnsupportedNote": {
+    "message": "Tento režim vyžaduje prehliadač založený na jadre Chromium (Chrome/Edge) – tu nie je k dispozícii."
+  },
+  "noFolderChosen": {
+    "message": "Priečinok ešte nie je vybraný"
+  },
+  "settingsHotkey": {
+    "message": "Klávesová skratka"
+  },
+  "changeHotkeyButton": {
+    "message": "Zmeniť…"
+  },
+  "hotkeyNotSet": {
+    "message": "nie je nastavená"
+  },
+  "hotkeyNote": {
+    "message": "Stiahne všetko, čo je práve vybrané (alebo všetko nájdené pri prvom prehľadaní), bez otvorenia vyskakovacieho okna – okrem prípadu, keď je aktívny režim s výberom priečinka."
+  },
+  "settingsCache": {
+    "message": "Pamäť výberu pre jednotlivé stránky"
+  },
+  "clearCacheButton": {
+    "message": "Vymazať uložené výbery"
+  },
+  "cacheNote": {
+    "message": "Media Grabber si pre každú presnú adresu URL stránky pamätá, ktoré začiarkavacie políčka ste nechali označené alebo neoznačené, a pri ďalšom otvorení stránky ich obnoví."
+  },
+  "savedText": {
+    "message": "Uložené"
+  },
+  "ctxSaveThis": {
+    "message": "Uložiť toto"
+  },
+  "ctxSelectOnly": {
+    "message": "Vybrať iba toto"
+  },
+  "ctxOpenLarge": {
+    "message": "Otvoriť zväčšené"
+  },
+  "ctxOpenTab": {
+    "message": "Otvoriť na novej karte"
+  },
+  "ctxCopyLink": {
+    "message": "Kopírovať odkaz"
+  },
+  "ctxLinkCopied": {
+    "message": "Odkaz bol skopírovaný"
+  },
+  "statusStreamWarning": {
+    "message": "Uložené: $OK$, streamy bez záznamu: $STREAMFAILED$. Streamované video sa zaznamenáva počas prehrávania – načítajte stránku znova, prehrajte video a stiahnite ho ešte raz.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Streamované video, z ktorého sa zatiaľ nič nezaznamenalo. Načítajte stránku znova a prehrajte video – uloží sa to, čo načíta prehrávač."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Ukážka nie je k dispozícii: stream nebol zaznamenaný alebo je súbor príliš veľký na zobrazenie. Zobrazuje sa posledná zachytená snímka."
+  },
+  "ctrlHint": {
+    "message": "Kliknutie – vybrať/zrušiť, Shift+kliknutie – rozsah, ťahanie – viacero položiek"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Úplne bez dialógových okien."
+  },
+  "modeZipDescShort": {
+    "message": "Jeden archív, jedno stiahnutie."
+  },
+  "modeDirDescShort": {
+    "message": "Opýta sa raz, potom už nie."
+  },
+  "permNeeded": {
+    "message": "Firefox zatiaľ neudelil rozšíreniu Media Grabber prístup k webovým stránkam – bez neho nemožno čítať externé súbory CSS ani médiá z iných webov."
+  },
+  "permGrant": {
+    "message": "Povoliť"
+  },
+  "captureHint": {
+    "message": "Zaznamenané: $DONE$ z $TOTAL$. Uloží sa iba časť, ktorú prehrávač načítal – prehrajte alebo pretočte video až do konca a potom stlačte ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Zatiaľ zaznamenané: $DONE$ (živé vysielanie alebo neznáma dĺžka). Stlačením ⟳ údaj aktualizujete.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Záznam sa zastavil: dosiahol sa limit pamäte pre jednu kartu (2 GB)."
+  },
+  "drmHint": {
+    "message": "Video chránené technológiou DRM – nemožno ho uložiť."
+  },
+  "settingsCapture": {
+    "message": "Streamované video"
+  },
+  "captureToggleLabel": {
+    "message": "Zaznamenávať streamované video"
+  },
+  "captureNote": {
+    "message": "Niektoré weby video nikdy neposkytnú ako súbor (jeho adresa sa začína na blob:) – prehrávač ho dostáva po častiach. Media Grabber tieto časti počas prehrávania uchováva a pri sťahovaní ich spojí, aj so zvukom. Na to sa do každej stránky pri načítaní pridáva malý skript a záznam sa uchováva v pamäti karty. Zmena sa prejaví po opätovnom načítaní stránky."
+  },
+  "captureNoteShort": {
+    "message": "Pre videá bez súboru (blob:). Prejaví sa po opätovnom načítaní stránky."
+  },
+  "settingsA11y": {
+    "message": "Prístupnosť"
+  },
+  "a11yScaleLabel": {
+    "message": "Veľkosť rozhrania"
+  },
+  "a11yContrastLabel": {
+    "message": "Vysoký kontrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Výraznejší text a okraje."
+  },
+  "a11yMotionLabel": {
+    "message": "Obmedziť pohyb"
+  },
+  "a11yMotionDesc": {
+    "message": "Bez animácií a plynulého posúvania."
+  },
+  "a11yTargetsLabel": {
+    "message": "Väčšie tlačidlá a riadky"
+  },
+  "a11yTargetsDesc": {
+    "message": "Ľahšie ich trafíte myšou aj prstom."
+  },
+  "tourAgainButton": {
+    "message": "Znova zobraziť úvodnú prehliadku"
+  },
+  "closeTitle": {
+    "message": "Zavrieť"
+  },
+  "welcomeTitle": {
+    "message": "Vitajte v rozšírení Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Najprv si všetko prispôsobte tak, aby sa vám pohodlne pracovalo. Kedykoľvek to môžete zmeniť v Nastaveniach."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtrovanie zobrazenia"
+  },
+  "tourFiltersText": {
+    "message": "Prepínajte medzi všetkými médiami, obrázkami a videami. Nižšie môžete podľa veľkosti skryť to, čo je príliš malé alebo príliš veľké."
+  },
+  "tourTableTitle": {
+    "message": "Vyberte, čo chcete uložiť"
+  },
+  "tourTableText": {
+    "message": "Kliknutím na riadok ho označíte alebo označenie zrušíte, Shift+kliknutie vyberie rozsah a ťahaním cez riadky vyberiete viacero naraz. Dvojité kliknutie otvorí ukážku, kliknutie pravým tlačidlom zobrazí ďalšie akcie. Po ukázaní na riadok sa položka na stránke zvýrazní obrysom."
+  },
+  "tourDownloadTitle": {
+    "message": "Sťahovanie"
+  },
+  "tourDownloadText": {
+    "message": "Uloží všetko, čo je označené. Klávesová skratka urobí to isté bez otvorenia tohto okna."
+  },
+  "tourToolbarTitle": {
+    "message": "Panel s nástrojmi"
+  },
+  "tourToolbarText": {
+    "message": "Otvorenie v bočnom paneli, prepnutie motívu, otvorenie Nastavení (kam sa ukladajú súbory, záznam streamovaného videa, prístupnosť) a opätovné prehľadanie stránky."
+  },
+  "tourNext": {
+    "message": "Ďalej"
+  },
+  "tourBack": {
+    "message": "Späť"
+  },
+  "tourDone": {
+    "message": "Hotovo"
+  },
+  "tourSkip": {
+    "message": "Preskočiť prehliadku"
+  },
+  "tourStart": {
+    "message": "Pokračovať"
+  },
+  "tourStep": {
+    "message": "$N$ z $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

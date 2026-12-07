@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – vaizdų ir vaizdo įrašų išsaugojimas"
+  },
+  "appDesc": {
+    "message": "Randa visus puslapio vaizdus ir vaizdo įrašus ir leidžia atsisiųsti pasirinktus."
+  },
+  "tabAll": {
+    "message": "Visi"
+  },
+  "tabImages": {
+    "message": "Vaizdai"
+  },
+  "tabVideos": {
+    "message": "Vaizdo įrašai"
+  },
+  "refreshTitle": {
+    "message": "Nuskaityti puslapį iš naujo"
+  },
+  "themeToggleTitle": {
+    "message": "Perjungti temą"
+  },
+  "selectAllTitle": {
+    "message": "Pasirinkti visus / panaikinti pasirinkimą"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+spustelėjimas arba vilkimas – pasirinkti kelis"
+  },
+  "colPicture": {
+    "message": "Vaizdas"
+  },
+  "colSize": {
+    "message": "Dydis"
+  },
+  "colFormat": {
+    "message": "Formatas"
+  },
+  "selectedLabel": {
+    "message": "Pasirinkta: $SELECTED$ iš $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Puslapis nuskaitomas…"
+  },
+  "emptyDefault": {
+    "message": "Šiame puslapyje vaizdų ar vaizdo įrašų nerasta."
+  },
+  "emptyUnavailable": {
+    "message": "Šio puslapio nuskaityti negalima."
+  },
+  "scanFailed": {
+    "message": "Nepavyko nuskaityti puslapio."
+  },
+  "scanErrorPrefix": {
+    "message": "Nuskaitymo klaida: "
+  },
+  "noActiveTab": {
+    "message": "Nepavyko nustatyti aktyvaus skirtuko."
+  },
+  "askSaveLocation": {
+    "message": "Klausti, kur išsaugoti kiekvieną failą"
+  },
+  "downloadButton": {
+    "message": "Atsisiųsti pasirinktus ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Atsisiunčiama failų: $COUNT$…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Nepavyko pradėti atsisiuntimo."
+  },
+  "statusSuccess": {
+    "message": "Atlikta: aplanke Downloads/MediaGrabber išsaugota failų: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Išsaugota: $OK$, nepavyko: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Klaida: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Atidaryti šoniniame skydelyje"
+  },
+  "openSettingsTitle": {
+    "message": "Nustatymai"
+  },
+  "sizeFrom": {
+    "message": "Nuo, px"
+  },
+  "sizeTo": {
+    "message": "Iki, px"
+  },
+  "sizeFilterClear": {
+    "message": "Atkurti"
+  },
+  "expandTitle": {
+    "message": "Atidaryti didesnį"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Iš karto atsisiųsti visus rastus / pasirinktus failus"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – nustatymai"
+  },
+  "settingsLanguage": {
+    "message": "Kalba"
+  },
+  "langAuto": {
+    "message": "Sistemos (naršyklės kalba)"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Sistemos (numatytoji)"
+  },
+  "themeLight": {
+    "message": "Šviesi"
+  },
+  "themeDark": {
+    "message": "Tamsi"
+  },
+  "settingsDownload": {
+    "message": "Kur išsaugomi failai"
+  },
+  "modeDownloadsTitle": {
+    "message": "Atsisiuntimų aplankas"
+  },
+  "modeDownloadsDesc": {
+    "message": "Kiekvienas failas išsaugomas aplanke Downloads/<aplankas>/<svetainė>/… Dialogo langas niekada nerodomas."
+  },
+  "subfolderLabel": {
+    "message": "Poaplankio pavadinimas:"
+  },
+  "modeZipTitle": {
+    "message": "Vienas .zip archyvas"
+  },
+  "modeZipDesc": {
+    "message": "Visi pasirinkti failai supakuojami į vieną .zip ir atsisiunčiami vienu kartu."
+  },
+  "modeDirTitle": {
+    "message": "Mano pasirinktas aplankas (klausiama vieną kartą)"
+  },
+  "modeDirDesc": {
+    "message": "Pasirinkite aplanką vieną kartą – visi vėlesni atsisiuntimai išsaugomi tiesiai jame, be pasikartojančių dialogo langų."
+  },
+  "pickDirButton": {
+    "message": "Pasirinkti aplanką…"
+  },
+  "clearDirButton": {
+    "message": "Pamiršti aplanką"
+  },
+  "dirUnsupportedNote": {
+    "message": "Šiam režimui reikia Chromium pagrindu veikiančios naršyklės (Chrome/Edge) – čia jis nepasiekiamas."
+  },
+  "noFolderChosen": {
+    "message": "Aplankas dar nepasirinktas"
+  },
+  "settingsHotkey": {
+    "message": "Spartusis klavišas"
+  },
+  "changeHotkeyButton": {
+    "message": "Keisti…"
+  },
+  "hotkeyNotSet": {
+    "message": "nenustatytas"
+  },
+  "hotkeyNote": {
+    "message": "Atsisiunčia viską, kas šiuo metu pasirinkta (arba visus rastus elementus per pirmąjį nuskaitymą), neatidarant iššokančiojo lango, nebent įjungtas aplanko pasirinkimo režimas."
+  },
+  "settingsCache": {
+    "message": "Pasirinkimų įsiminimas kiekvienam puslapiui"
+  },
+  "clearCacheButton": {
+    "message": "Išvalyti išsaugotus pasirinkimus"
+  },
+  "cacheNote": {
+    "message": "Media Grabber įsimena, kuriuos žymimuosius langelius palikote pažymėtus ar nepažymėtus kiekvienam tiksliam puslapio URL, ir atkuria juos, kai kitą kartą atidarote tą puslapį."
+  },
+  "savedText": {
+    "message": "Išsaugota"
+  },
+  "ctxSaveThis": {
+    "message": "Išsaugoti šį"
+  },
+  "ctxSelectOnly": {
+    "message": "Pasirinkti tik šį"
+  },
+  "ctxOpenLarge": {
+    "message": "Atidaryti didesnį"
+  },
+  "ctxOpenTab": {
+    "message": "Atidaryti naujame skirtuke"
+  },
+  "ctxCopyLink": {
+    "message": "Kopijuoti nuorodą"
+  },
+  "ctxLinkCopied": {
+    "message": "Nuoroda nukopijuota"
+  },
+  "statusStreamWarning": {
+    "message": "Išsaugota: $OK$, srautų, iš kurių nieko neįrašyta: $STREAMFAILED$. Srautinis vaizdo įrašas įrašomas, kol yra leidžiamas – įkelkite puslapį iš naujo, paleiskite vaizdo įrašą ir atsisiųskite dar kartą.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Srautinis vaizdo įrašas, iš kurio dar nieko neįrašyta. Įkelkite puslapį iš naujo ir paleiskite vaizdo įrašą – išsaugoma tai, ką įkelia leistuvas."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Peržiūros nėra: srautas neįrašytas arba failas per didelis, kad būtų rodomas čia. Rodomas paskutinis užfiksuotas kadras."
+  },
+  "ctrlHint": {
+    "message": "Spustelėjimas – pasirinkti / panaikinti, Shift+spustelėjimas – intervalas, vilkimas – keli"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Jokių dialogo langų."
+  },
+  "modeZipDescShort": {
+    "message": "Vienas archyvas, vienas atsisiuntimas."
+  },
+  "modeDirDescShort": {
+    "message": "Paklausia kartą ir daugiau netrukdo."
+  },
+  "permNeeded": {
+    "message": "Firefox dar nesuteikė Media Grabber prieigos prie svetainių – be jos negalima nuskaityti išorinių CSS failų ir medijos iš kitų svetainių."
+  },
+  "permGrant": {
+    "message": "Leisti"
+  },
+  "captureHint": {
+    "message": "Įrašyta $DONE$ iš $TOTAL$. Išsaugoma tik ta dalis, kurią įkėlė leistuvas – paleiskite arba prasukite vaizdo įrašą iki galo, tada paspauskite ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Kol kas įrašyta $DONE$ (tiesioginė transliacija arba nežinoma trukmė). Paspauskite ⟳, kad atnaujintumėte.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Įrašymas sustabdytas: pasiekta vieno skirtuko atminties riba (2 GB)."
+  },
+  "drmHint": {
+    "message": "DRM apsaugotas vaizdo įrašas – jo išsaugoti negalima."
+  },
+  "settingsCapture": {
+    "message": "Srautinis vaizdo įrašas"
+  },
+  "captureToggleLabel": {
+    "message": "Įrašyti srautinį vaizdo įrašą"
+  },
+  "captureNote": {
+    "message": "Kai kurios svetainės niekada nepateikia vaizdo įrašo kaip failo (jo adresas prasideda blob:) – leistuvas jį gauna dalimis. Media Grabber kaupia šias dalis, kol vaizdo įrašas leidžiamas, ir atsisiunčiant sujungia jas kartu su garsu. Tam į kiekvieną įkeliamą puslapį pridedamas nedidelis scenarijus, o įrašas laikomas skirtuko atmintyje. Įsigalioja iš naujo įkėlus puslapį."
+  },
+  "captureNoteShort": {
+    "message": "Vaizdo įrašams be failo (blob:). Įsigalioja iš naujo įkėlus puslapį."
+  },
+  "settingsA11y": {
+    "message": "Pritaikymas neįgaliesiems"
+  },
+  "a11yScaleLabel": {
+    "message": "Sąsajos dydis"
+  },
+  "a11yContrastLabel": {
+    "message": "Didelis kontrastas"
+  },
+  "a11yContrastDesc": {
+    "message": "Ryškesnis tekstas ir kraštinės."
+  },
+  "a11yMotionLabel": {
+    "message": "Mažiau judesio"
+  },
+  "a11yMotionDesc": {
+    "message": "Be animacijų ir sklandaus slinkimo."
+  },
+  "a11yTargetsLabel": {
+    "message": "Didesni mygtukai ir eilutės"
+  },
+  "a11yTargetsDesc": {
+    "message": "Lengviau pataikyti pele ar pirštu."
+  },
+  "tourAgainButton": {
+    "message": "Dar kartą rodyti pažintinę apžvalgą"
+  },
+  "closeTitle": {
+    "message": "Uždaryti"
+  },
+  "welcomeTitle": {
+    "message": "Sveiki atvykę į Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Pirmiausia nusistatykite taip, kad būtų patogu naudotis. Tai bet kada galėsite pakeisti nustatymuose."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtruokite, ką matote"
+  },
+  "tourFiltersText": {
+    "message": "Perjunkite visą mediją, vaizdus ir vaizdo įrašus. Žemiau pagal dydį paslėpkite tai, kas per maža ar per didelė."
+  },
+  "tourTableTitle": {
+    "message": "Pasirinkite, ką išsaugoti"
+  },
+  "tourTableText": {
+    "message": "Spustelėkite eilutę, kad ją pažymėtumėte arba atžymėtumėte, Shift+spustelėjimas pažymi intervalą, o vilkdami per eilutes pažymėsite kelias. Dukart spustelėjus atidaroma peržiūra, spustelėjus dešiniuoju pelės mygtuku rodoma daugiau veiksmų. Užvedus žymiklį ant eilutės, elementas apibrėžiamas puslapyje."
+  },
+  "tourDownloadTitle": {
+    "message": "Atsisiuntimas"
+  },
+  "tourDownloadText": {
+    "message": "Išsaugo viską, kas pažymėta. Spartusis klavišas atlieka tą patį neatidarant šio lango."
+  },
+  "tourToolbarTitle": {
+    "message": "Įrankių juosta"
+  },
+  "tourToolbarText": {
+    "message": "Atidaryti šoniniame skydelyje, perjungti temą, atidaryti nustatymus (kur išsaugomi failai, srautinio vaizdo įrašymas, pritaikymas neįgaliesiems) ir nuskaityti puslapį iš naujo."
+  },
+  "tourNext": {
+    "message": "Toliau"
+  },
+  "tourBack": {
+    "message": "Atgal"
+  },
+  "tourDone": {
+    "message": "Atlikta"
+  },
+  "tourSkip": {
+    "message": "Praleisti apžvalgą"
+  },
+  "tourStart": {
+    "message": "Tęsti"
+  },
+  "tourStep": {
+    "message": "$N$ iš $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

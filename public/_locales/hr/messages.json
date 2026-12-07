@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – spremanje slika i videozapisa"
+  },
+  "appDesc": {
+    "message": "Pronalazi sve slike i videozapise na stranici i omogućuje preuzimanje onih koje odaberete."
+  },
+  "tabAll": {
+    "message": "Sve"
+  },
+  "tabImages": {
+    "message": "Slike"
+  },
+  "tabVideos": {
+    "message": "Videozapisi"
+  },
+  "refreshTitle": {
+    "message": "Ponovno skeniraj stranicu"
+  },
+  "themeToggleTitle": {
+    "message": "Promijeni temu"
+  },
+  "selectAllTitle": {
+    "message": "Odaberi/poništi sve"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+klik ili povlačenje – odabir više stavki"
+  },
+  "colPicture": {
+    "message": "Slika"
+  },
+  "colSize": {
+    "message": "Veličina"
+  },
+  "colFormat": {
+    "message": "Format"
+  },
+  "selectedLabel": {
+    "message": "Odabrano: $SELECTED$ od $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Skeniranje stranice…"
+  },
+  "emptyDefault": {
+    "message": "Na ovoj stranici nisu pronađene slike ni videozapisi."
+  },
+  "emptyUnavailable": {
+    "message": "Ovu stranicu nije moguće skenirati."
+  },
+  "scanFailed": {
+    "message": "Skeniranje stranice nije uspjelo."
+  },
+  "scanErrorPrefix": {
+    "message": "Pogreška pri skeniranju: "
+  },
+  "noActiveTab": {
+    "message": "Nije moguće odrediti aktivnu karticu."
+  },
+  "askSaveLocation": {
+    "message": "Pitaj gdje spremiti svaku datoteku"
+  },
+  "downloadButton": {
+    "message": "Preuzmi odabrano ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Preuzimanje datoteka: $COUNT$…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Preuzimanje nije moguće pokrenuti."
+  },
+  "statusSuccess": {
+    "message": "Gotovo. Broj datoteka spremljenih u Downloads/MediaGrabber: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Spremljeno: $OK$, neuspjelih: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Pogreška: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Otvori na bočnoj ploči"
+  },
+  "openSettingsTitle": {
+    "message": "Postavke"
+  },
+  "sizeFrom": {
+    "message": "Od, px"
+  },
+  "sizeTo": {
+    "message": "Do, px"
+  },
+  "sizeFilterClear": {
+    "message": "Resetiraj"
+  },
+  "expandTitle": {
+    "message": "Otvori uvećano"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Odmah preuzmi sve pronađene/odabrane datoteke"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – postavke"
+  },
+  "settingsLanguage": {
+    "message": "Jezik"
+  },
+  "langAuto": {
+    "message": "Prema sustavu (jezik preglednika)"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Prema sustavu (zadano)"
+  },
+  "themeLight": {
+    "message": "Svijetla"
+  },
+  "themeDark": {
+    "message": "Tamna"
+  },
+  "settingsDownload": {
+    "message": "Gdje se spremaju datoteke"
+  },
+  "modeDownloadsTitle": {
+    "message": "Mapa Preuzimanja"
+  },
+  "modeDownloadsDesc": {
+    "message": "Svaka datoteka sprema se u Downloads/<mapa>/<web-mjesto>/… Dijaloški okvir nikad se ne prikazuje."
+  },
+  "subfolderLabel": {
+    "message": "Naziv podmape:"
+  },
+  "modeZipTitle": {
+    "message": "Jedna .zip arhiva"
+  },
+  "modeZipDesc": {
+    "message": "Sve odabrane datoteke pakiraju se u jednu .zip arhivu i preuzimaju odjednom."
+  },
+  "modeDirTitle": {
+    "message": "Mapa koju odaberem (pita jednom)"
+  },
+  "modeDirDesc": {
+    "message": "Odaberite mapu jednom – svako sljedeće preuzimanje sprema se izravno u nju, bez ponovnih dijaloških okvira."
+  },
+  "pickDirButton": {
+    "message": "Odaberi mapu…"
+  },
+  "clearDirButton": {
+    "message": "Zaboravi mapu"
+  },
+  "dirUnsupportedNote": {
+    "message": "Ovaj način zahtijeva preglednik temeljen na platformi Chromium (Chrome/Edge) – ovdje nije dostupan."
+  },
+  "noFolderChosen": {
+    "message": "Mapa još nije odabrana"
+  },
+  "settingsHotkey": {
+    "message": "Tipkovni prečac"
+  },
+  "changeHotkeyButton": {
+    "message": "Promijeni…"
+  },
+  "hotkeyNotSet": {
+    "message": "nije postavljen"
+  },
+  "hotkeyNote": {
+    "message": "Preuzima sve što je trenutačno odabrano (ili sve pronađeno pri prvom skeniranju) bez otvaranja skočnog prozora – osim kad je aktivan način s odabirom mape."
+  },
+  "settingsCache": {
+    "message": "Pamćenje odabira po stranicama"
+  },
+  "clearCacheButton": {
+    "message": "Izbriši spremljene odabire"
+  },
+  "cacheNote": {
+    "message": "Media Grabber pamti koje ste potvrdne okvire ostavili označene ili neoznačene za svaki točan URL stranice i vraća ih kad sljedeći put otvorite tu stranicu."
+  },
+  "savedText": {
+    "message": "Spremljeno"
+  },
+  "ctxSaveThis": {
+    "message": "Spremi ovo"
+  },
+  "ctxSelectOnly": {
+    "message": "Odaberi samo ovo"
+  },
+  "ctxOpenLarge": {
+    "message": "Otvori uvećano"
+  },
+  "ctxOpenTab": {
+    "message": "Otvori u novoj kartici"
+  },
+  "ctxCopyLink": {
+    "message": "Kopiraj vezu"
+  },
+  "ctxLinkCopied": {
+    "message": "Veza je kopirana"
+  },
+  "statusStreamWarning": {
+    "message": "Spremljeno: $OK$, streamova bez snimke: $STREAMFAILED$. Streaming videozapis snima se dok se reproducira – ponovno učitajte stranicu, pokrenite videozapis i preuzmite ponovno.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Streaming videozapis za koji još ništa nije snimljeno. Ponovno učitajte stranicu i pokrenite videozapis – sprema se ono što player učita."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Nema pretpregleda: stream nije snimljen ili je datoteka prevelika za prikaz ovdje. Prikazuje se posljednji snimljeni kadar."
+  },
+  "ctrlHint": {
+    "message": "Klik – odabir/poništavanje, Shift+klik – raspon, povlačenje – više stavki"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Bez ikakvih dijaloških okvira."
+  },
+  "modeZipDescShort": {
+    "message": "Jedna arhiva, jedno preuzimanje."
+  },
+  "modeDirDescShort": {
+    "message": "Pita jednom, poslije više ne."
+  },
+  "permNeeded": {
+    "message": "Firefox još nije dopustio proširenju Media Grabber pristup web-mjestima – bez toga se ne mogu čitati vanjske CSS datoteke ni mediji s drugih web-mjesta."
+  },
+  "permGrant": {
+    "message": "Dopusti"
+  },
+  "captureHint": {
+    "message": "Snimljeno: $DONE$ od $TOTAL$. Sprema se samo dio koji je player učitao – reproducirajte ili premotajte videozapis do kraja pa pritisnite ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Dosad snimljeno: $DONE$ (prijenos uživo ili nepoznato trajanje). Pritisnite ⟳ za ažuriranje.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Snimanje je zaustavljeno: dosegnuto je ograničenje memorije za jednu karticu (2 GB)."
+  },
+  "drmHint": {
+    "message": "Videozapis s DRM zaštitom – nije ga moguće spremiti."
+  },
+  "settingsCapture": {
+    "message": "Streaming videozapisi"
+  },
+  "captureToggleLabel": {
+    "message": "Snimaj streaming videozapise"
+  },
+  "captureNote": {
+    "message": "Neka web-mjesta nikad ne daju videozapis kao datoteku (njegova adresa počinje s blob:) – player ga dobiva u dijelovima. Media Grabber čuva te dijelove dok se videozapis reproducira i pri preuzimanju ih spaja, zajedno sa zvukom. Zato se svakoj stranici pri učitavanju dodaje mala skripta, a snimka se čuva u memoriji kartice. Stupa na snagu nakon ponovnog učitavanja stranice."
+  },
+  "captureNoteShort": {
+    "message": "Za videozapise bez datoteke (blob:). Primjenjuje se nakon ponovnog učitavanja stranice."
+  },
+  "settingsA11y": {
+    "message": "Pristupačnost"
+  },
+  "a11yScaleLabel": {
+    "message": "Veličina sučelja"
+  },
+  "a11yContrastLabel": {
+    "message": "Visoki kontrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Izraženiji tekst i obrubi."
+  },
+  "a11yMotionLabel": {
+    "message": "Smanji kretanje"
+  },
+  "a11yMotionDesc": {
+    "message": "Bez animacija i glatkog pomicanja."
+  },
+  "a11yTargetsLabel": {
+    "message": "Veći gumbi i retci"
+  },
+  "a11yTargetsDesc": {
+    "message": "Lakše ih je pogoditi mišem ili prstom."
+  },
+  "tourAgainButton": {
+    "message": "Ponovno prikaži uvodni obilazak"
+  },
+  "closeTitle": {
+    "message": "Zatvori"
+  },
+  "welcomeTitle": {
+    "message": "Dobro došli u Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Najprije sve prilagodite tako da vam bude ugodno za rad. To možete promijeniti u bilo kojem trenutku u Postavkama."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtrirajte prikaz"
+  },
+  "tourFiltersText": {
+    "message": "Prebacujte se između svih medija, slika i videozapisa. Ispod možete po veličini sakriti ono što je premalo ili preveliko."
+  },
+  "tourTableTitle": {
+    "message": "Odaberite što želite spremiti"
+  },
+  "tourTableText": {
+    "message": "Kliknite redak da biste ga označili ili poništili oznaku, Shift+klik odabire raspon, a povlačenje preko redaka – više njih. Dvoklik otvara pretpregled, a desni klik prikazuje više radnji. Kad pokazivač zadržite na retku, stavka se uokviruje na stranici."
+  },
+  "tourDownloadTitle": {
+    "message": "Preuzimanje"
+  },
+  "tourDownloadText": {
+    "message": "Sprema sve što je označeno. Tipkovni prečac čini isto bez otvaranja ovog prozora."
+  },
+  "tourToolbarTitle": {
+    "message": "Alatna traka"
+  },
+  "tourToolbarText": {
+    "message": "Otvaranje na bočnoj ploči, promjena teme, otvaranje Postavki (gdje se spremaju datoteke, snimanje streaming videozapisa, pristupačnost) i ponovno skeniranje stranice."
+  },
+  "tourNext": {
+    "message": "Dalje"
+  },
+  "tourBack": {
+    "message": "Natrag"
+  },
+  "tourDone": {
+    "message": "Gotovo"
+  },
+  "tourSkip": {
+    "message": "Preskoči obilazak"
+  },
+  "tourStart": {
+    "message": "Nastavi"
+  },
+  "tourStep": {
+    "message": "$N$ od $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

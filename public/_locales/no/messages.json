@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – lagre bilder og videoer"
+  },
+  "appDesc": {
+    "message": "Finner alle bilder og videoer på siden og lar deg laste ned de du velger."
+  },
+  "tabAll": {
+    "message": "Alle"
+  },
+  "tabImages": {
+    "message": "Bilder"
+  },
+  "tabVideos": {
+    "message": "Videoer"
+  },
+  "refreshTitle": {
+    "message": "Skann siden på nytt"
+  },
+  "themeToggleTitle": {
+    "message": "Bytt tema"
+  },
+  "selectAllTitle": {
+    "message": "Velg/fjern alle"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+klikk eller dra for å velge flere"
+  },
+  "colPicture": {
+    "message": "Bilde"
+  },
+  "colSize": {
+    "message": "Størrelse"
+  },
+  "colFormat": {
+    "message": "Format"
+  },
+  "selectedLabel": {
+    "message": "Valgt: $SELECTED$ av $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Skanner siden…"
+  },
+  "emptyDefault": {
+    "message": "Fant ingen bilder eller videoer på denne siden."
+  },
+  "emptyUnavailable": {
+    "message": "Denne siden kan ikke skannes."
+  },
+  "scanFailed": {
+    "message": "Kunne ikke skanne siden."
+  },
+  "scanErrorPrefix": {
+    "message": "Skannefeil: "
+  },
+  "noActiveTab": {
+    "message": "Kunne ikke finne den aktive fanen."
+  },
+  "askSaveLocation": {
+    "message": "Spør hvor hver fil skal lagres"
+  },
+  "downloadButton": {
+    "message": "Last ned valgte ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Laster ned $COUNT$ fil(er)…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Kunne ikke starte nedlastingen."
+  },
+  "statusSuccess": {
+    "message": "Ferdig: $COUNT$ fil(er) lagret i Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Lagret: $OK$, mislyktes: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Feil: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Åpne i sidepanelet"
+  },
+  "openSettingsTitle": {
+    "message": "Innstillinger"
+  },
+  "sizeFrom": {
+    "message": "Fra, px"
+  },
+  "sizeTo": {
+    "message": "Til, px"
+  },
+  "sizeFilterClear": {
+    "message": "Tilbakestill"
+  },
+  "expandTitle": {
+    "message": "Åpne større"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Last ned alle funne/valgte filer med en gang"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – Innstillinger"
+  },
+  "settingsLanguage": {
+    "message": "Språk"
+  },
+  "langAuto": {
+    "message": "System (nettleserens språk)"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "System (standard)"
+  },
+  "themeLight": {
+    "message": "Lyst"
+  },
+  "themeDark": {
+    "message": "Mørkt"
+  },
+  "settingsDownload": {
+    "message": "Hvor filene lagres"
+  },
+  "modeDownloadsTitle": {
+    "message": "Nedlastingsmappen"
+  },
+  "modeDownloadsDesc": {
+    "message": "Alle filer havner i Downloads/<mappe>/<nettsted>/… Det vises aldri noen dialogboks."
+  },
+  "subfolderLabel": {
+    "message": "Navn på undermappe:"
+  },
+  "modeZipTitle": {
+    "message": "Ett .zip-arkiv"
+  },
+  "modeZipDesc": {
+    "message": "Alle valgte filer pakkes i én .zip og lastes ned på én gang."
+  },
+  "modeDirTitle": {
+    "message": "En mappe jeg velger (spør én gang)"
+  },
+  "modeDirDesc": {
+    "message": "Velg en mappe én gang – deretter lagres alle nedlastinger rett dit, uten flere dialogbokser."
+  },
+  "pickDirButton": {
+    "message": "Velg mappe…"
+  },
+  "clearDirButton": {
+    "message": "Glem mappen"
+  },
+  "dirUnsupportedNote": {
+    "message": "Denne modusen krever en Chromium-basert nettleser (Chrome/Edge) – ikke tilgjengelig her."
+  },
+  "noFolderChosen": {
+    "message": "Ingen mappe valgt ennå"
+  },
+  "settingsHotkey": {
+    "message": "Hurtigtast"
+  },
+  "changeHotkeyButton": {
+    "message": "Endre…"
+  },
+  "hotkeyNotSet": {
+    "message": "ikke angitt"
+  },
+  "hotkeyNote": {
+    "message": "Laster ned alt som er valgt nå (eller alt som ble funnet ved første skanning) uten å åpne popup-vinduet, med mindre modusen med selvvalgt mappe er aktiv."
+  },
+  "settingsCache": {
+    "message": "Husk valg per side"
+  },
+  "clearCacheButton": {
+    "message": "Slett lagrede valg"
+  },
+  "cacheNote": {
+    "message": "Media Grabber husker hvilke avmerkingsbokser du lot stå på/av for hver nøyaktige sideadresse, og gjenoppretter dem neste gang du åpner siden."
+  },
+  "savedText": {
+    "message": "Lagret"
+  },
+  "ctxSaveThis": {
+    "message": "Lagre denne"
+  },
+  "ctxSelectOnly": {
+    "message": "Velg bare denne"
+  },
+  "ctxOpenLarge": {
+    "message": "Åpne større"
+  },
+  "ctxOpenTab": {
+    "message": "Åpne i ny fane"
+  },
+  "ctxCopyLink": {
+    "message": "Kopier lenke"
+  },
+  "ctxLinkCopied": {
+    "message": "Lenken er kopiert"
+  },
+  "statusStreamWarning": {
+    "message": "Lagret: $OK$, strømmer uten opptak: $STREAMFAILED$. Strømmevideo tas opp mens den spilles av – last inn siden på nytt, spill av videoen og last ned igjen.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Strømmevideo der ingenting er tatt opp ennå. Last inn siden på nytt og spill av videoen – det spilleren laster inn, er det som lagres."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Ingen forhåndsvisning: Strømmen er ikke tatt opp, eller filen er for stor til å vises her. Viser det sist fangede bildet."
+  },
+  "ctrlHint": {
+    "message": "Klikk – velg/fjern, Shift+klikk – område, dra – flere"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Ingen dialogbokser i det hele tatt."
+  },
+  "modeZipDescShort": {
+    "message": "Ett arkiv, én nedlasting."
+  },
+  "modeDirDescShort": {
+    "message": "Spør én gang, deretter aldri mer."
+  },
+  "permNeeded": {
+    "message": "Firefox har ennå ikke gitt Media Grabber tilgang til nettsteder – uten den kan ikke eksterne CSS-filer og medier fra andre nettsteder leses."
+  },
+  "permGrant": {
+    "message": "Tillat"
+  },
+  "captureHint": {
+    "message": "Tatt opp $DONE$ av $TOTAL$. Bare den delen spilleren har lastet inn, lagres – spill av eller spol til slutten, og trykk deretter på ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Tatt opp $DONE$ så langt (direktesending eller ukjent lengde). Trykk på ⟳ for å oppdatere.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Opptaket stoppet: Minnegrensen for én fane (2 GB) ble nådd."
+  },
+  "drmHint": {
+    "message": "DRM-beskyttet video – den kan ikke lagres."
+  },
+  "settingsCapture": {
+    "message": "Strømmevideo"
+  },
+  "captureToggleLabel": {
+    "message": "Ta opp strømmevideo"
+  },
+  "captureNote": {
+    "message": "Noen nettsteder leverer aldri videoen som en fil (adressen begynner med blob:) – spilleren mottar den i biter. Media Grabber tar vare på bitene mens videoen spilles av, og setter dem sammen, med lyd, når du laster ned. Til dette legges et lite skript til på hver side når den lastes inn, og opptaket oppbevares i fanens minne. Trer i kraft etter at siden er lastet inn på nytt."
+  },
+  "captureNoteShort": {
+    "message": "For videoer uten fil (blob:). Gjelder etter at siden er lastet inn på nytt."
+  },
+  "settingsA11y": {
+    "message": "Tilgjengelighet"
+  },
+  "a11yScaleLabel": {
+    "message": "Størrelse på grensesnittet"
+  },
+  "a11yContrastLabel": {
+    "message": "Høy kontrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Tydeligere tekst og kanter."
+  },
+  "a11yMotionLabel": {
+    "message": "Reduser bevegelse"
+  },
+  "a11yMotionDesc": {
+    "message": "Ingen animasjoner eller jevn rulling."
+  },
+  "a11yTargetsLabel": {
+    "message": "Større knapper og rader"
+  },
+  "a11yTargetsDesc": {
+    "message": "Lettere å treffe med mus eller finger."
+  },
+  "tourAgainButton": {
+    "message": "Vis velkomstomvisningen på nytt"
+  },
+  "closeTitle": {
+    "message": "Lukk"
+  },
+  "welcomeTitle": {
+    "message": "Velkommen til Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Start med å gjøre den behagelig å bruke. Du kan når som helst endre dette i Innstillinger."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtrer det du ser"
+  },
+  "tourFiltersText": {
+    "message": "Bytt mellom alle medier, bilder og videoer. Nedenfor kan du skjule det som er for lite eller for stort."
+  },
+  "tourTableTitle": {
+    "message": "Velg hva som skal lagres"
+  },
+  "tourTableText": {
+    "message": "Klikk på en rad for å merke av eller fjerne merket, Shift+klikk for et område, dra over rader for å velge flere. Dobbeltklikk åpner en forhåndsvisning, høyreklikk viser flere handlinger. Når du holder pekeren over en rad, rammes elementet inn på siden."
+  },
+  "tourDownloadTitle": {
+    "message": "Last ned"
+  },
+  "tourDownloadText": {
+    "message": "Lagrer alt som er merket av. Hurtigtasten gjør det samme uten å åpne dette vinduet."
+  },
+  "tourToolbarTitle": {
+    "message": "Verktøylinje"
+  },
+  "tourToolbarText": {
+    "message": "Åpne i sidepanelet, bytt tema, åpne Innstillinger (hvor filene lagres, opptak av strømmevideo, tilgjengelighet) og skann siden på nytt."
+  },
+  "tourNext": {
+    "message": "Neste"
+  },
+  "tourBack": {
+    "message": "Tilbake"
+  },
+  "tourDone": {
+    "message": "Ferdig"
+  },
+  "tourSkip": {
+    "message": "Hopp over omvisningen"
+  },
+  "tourStart": {
+    "message": "Fortsett"
+  },
+  "tourStep": {
+    "message": "$N$ av $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

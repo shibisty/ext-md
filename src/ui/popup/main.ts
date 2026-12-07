@@ -9,12 +9,14 @@ import { DEFAULT_VIEW_STATE, loadSettings, loadViewState, saveSetting, saveViewS
 import { errorMessage, type Settings } from '../../shared/types';
 import { isDirectoryModeSupported } from '../fs-handle';
 import { initSettingsForm, type SettingsForm } from '../settings-form';
+import { applyA11y } from '../a11y';
 import { applyTheme, currentResolvedTheme } from '../theme';
 import { createContextMenu, type MenuEntry } from './context-menu';
 import { DirectoryUnavailableError, downloadToDirectory, resolveDirectory } from './directory-download';
 import { createLightbox } from './lightbox';
 import { buildItems, computeVisibleItems, counts, outcomeStatus, selectionMap, tabIdFromSearch, type PopupItem } from './state';
 import { MediaTable } from './table';
+import { onboardingPending, startOnboarding } from './tour';
 
 const TRIGGER_FLAG = 'mg_trigger_download_all';
 
@@ -119,6 +121,7 @@ function updateSortIndicators(): void {
     const indicator = th.querySelector('.sort-indicator');
     if (!indicator) return;
     indicator.textContent = th.dataset.sort === view.sortKey ? (view.sortDir === 1 ? '▲' : '▼') : '';
+    th.setAttribute('aria-sort', th.dataset.sort === view.sortKey ? (view.sortDir === 1 ? 'ascending' : 'descending') : 'none');
   });
 }
 
@@ -135,7 +138,10 @@ function refreshCounts(): void {
 }
 
 function syncViewControls(): void {
-  els.tabs.querySelectorAll<HTMLElement>('.tab').forEach((tb) => tb.classList.toggle('active', tb.dataset.filter === view.filter));
+  els.tabs.querySelectorAll<HTMLElement>('.tab').forEach((tb) => {
+    tb.classList.toggle('active', tb.dataset.filter === view.filter);
+    tb.setAttribute('aria-pressed', String(tb.dataset.filter === view.filter));
+  });
   els.sizeMin.value = view.sizeMin;
   els.sizeMax.value = view.sizeMax;
 }
@@ -311,6 +317,7 @@ let settingsForm: SettingsForm | null = null;
 function getSettingsForm(): SettingsForm {
   settingsForm ??= initSettingsForm(els.settingsView, settings, {
     onLanguageChanged: () => render(),
+    onTourRequested: () => welcome(),
     onChanged: (next) => {
       settings = next;
       syncThemeButton();
@@ -363,11 +370,19 @@ function wire(): void {
   });
 
   els.mediaTable.querySelectorAll<HTMLElement>('th.sortable').forEach((th) => {
-    th.addEventListener('click', () => {
+    const sort = () => {
       const key = th.dataset.sort as SortKey;
       view = view.sortKey === key ? { ...view, sortDir: view.sortDir === 1 ? -1 : 1 } : { ...view, sortKey: key, sortDir: 1 };
       render();
       scheduleViewSave();
+    };
+    th.addEventListener('click', sort);
+    // Reachable and operable from the keyboard.
+    th.tabIndex = 0;
+    th.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      sort();
     });
   });
 
@@ -442,16 +457,33 @@ async function checkHostPermission(): Promise<void> {
   });
 }
 
+// ---------- first-run welcome ----------
+
+function welcome(): void {
+  // The tour points at the main view.
+  els.settingsView.classList.add('hidden');
+  els.mainView.classList.remove('hidden');
+  startOnboarding({
+    settings,
+    onSettings: (next) => {
+      settings = next;
+    },
+    onDone: () => {},
+  });
+}
+
 async function init(): Promise<void> {
   settings = await loadSettings();
   await loadCatalog(settings.mg_lang);
   localizeDom();
   applyTheme(settings.mg_theme);
+  applyA11y(settings);
   syncThemeButton();
   view = await loadViewState().catch(() => ({ ...DEFAULT_VIEW_STATE }));
   syncViewControls();
   wire();
   void checkHostPermission();
+  if (await onboardingPending()) welcome();
   await scanPage();
 }
 

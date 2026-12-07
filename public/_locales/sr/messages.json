@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – чување слика и видео снимака"
+  },
+  "appDesc": {
+    "message": "Проналази све слике и видео снимке на страници и омогућава вам да преузмете оне које изаберете."
+  },
+  "tabAll": {
+    "message": "Све"
+  },
+  "tabImages": {
+    "message": "Слике"
+  },
+  "tabVideos": {
+    "message": "Видео"
+  },
+  "refreshTitle": {
+    "message": "Поново скенирај страницу"
+  },
+  "themeToggleTitle": {
+    "message": "Промени тему"
+  },
+  "selectAllTitle": {
+    "message": "Изабери/поништи све"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+клик или превлачење – избор више ставки"
+  },
+  "colPicture": {
+    "message": "Слика"
+  },
+  "colSize": {
+    "message": "Величина"
+  },
+  "colFormat": {
+    "message": "Формат"
+  },
+  "selectedLabel": {
+    "message": "Изабрано: $SELECTED$ од $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Скенирање странице…"
+  },
+  "emptyDefault": {
+    "message": "На овој страници нису пронађене слике ни видео снимци."
+  },
+  "emptyUnavailable": {
+    "message": "Ова страница не може да се скенира."
+  },
+  "scanFailed": {
+    "message": "Скенирање странице није успело."
+  },
+  "scanErrorPrefix": {
+    "message": "Грешка при скенирању: "
+  },
+  "noActiveTab": {
+    "message": "Није могуће одредити активну картицу."
+  },
+  "askSaveLocation": {
+    "message": "Питај где да се сачува свака датотека"
+  },
+  "downloadButton": {
+    "message": "Преузми изабрано ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Преузимање датотека: $COUNT$…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Преузимање није могло да се покрене."
+  },
+  "statusSuccess": {
+    "message": "Готово. Број датотека сачуваних у Downloads/MediaGrabber: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Сачувано: $OK$, неуспелих: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Грешка: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Отвори на бочној табли"
+  },
+  "openSettingsTitle": {
+    "message": "Подешавања"
+  },
+  "sizeFrom": {
+    "message": "Од, px"
+  },
+  "sizeTo": {
+    "message": "До, px"
+  },
+  "sizeFilterClear": {
+    "message": "Ресетуј"
+  },
+  "expandTitle": {
+    "message": "Отвори увећано"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Одмах преузми све пронађене/изабране датотеке"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – подешавања"
+  },
+  "settingsLanguage": {
+    "message": "Језик"
+  },
+  "langAuto": {
+    "message": "Системски (језик прегледача)"
+  },
+  "settingsTheme": {
+    "message": "Тема"
+  },
+  "themeSystem": {
+    "message": "Системска (подразумевано)"
+  },
+  "themeLight": {
+    "message": "Светла"
+  },
+  "themeDark": {
+    "message": "Тамна"
+  },
+  "settingsDownload": {
+    "message": "Где се чувају датотеке"
+  },
+  "modeDownloadsTitle": {
+    "message": "Фолдер „Преузимања“"
+  },
+  "modeDownloadsDesc": {
+    "message": "Свака датотека иде у Downloads/<фолдер>/<сајт>/… Дијалог се никада не приказује."
+  },
+  "subfolderLabel": {
+    "message": "Назив потфолдера:"
+  },
+  "modeZipTitle": {
+    "message": "Једна .zip архива"
+  },
+  "modeZipDesc": {
+    "message": "Све изабране датотеке пакују се у једну .zip архиву и преузимају одједном."
+  },
+  "modeDirTitle": {
+    "message": "Фолдер који изаберем (пита једном)"
+  },
+  "modeDirDesc": {
+    "message": "Изаберите фолдер једном – свако следеће преузимање уписује се директно у њега, без поновних дијалога."
+  },
+  "pickDirButton": {
+    "message": "Изабери фолдер…"
+  },
+  "clearDirButton": {
+    "message": "Заборави фолдер"
+  },
+  "dirUnsupportedNote": {
+    "message": "Овај режим захтева прегледач заснован на платформи Chromium (Chrome/Edge) – овде није доступан."
+  },
+  "noFolderChosen": {
+    "message": "Фолдер још није изабран"
+  },
+  "settingsHotkey": {
+    "message": "Тастерска пречица"
+  },
+  "changeHotkeyButton": {
+    "message": "Промени…"
+  },
+  "hotkeyNotSet": {
+    "message": "није подешена"
+  },
+  "hotkeyNote": {
+    "message": "Преузима све што је тренутно изабрано (или све пронађено при првом скенирању) без отварања искачућег прозора – осим када је активан режим са избором фолдера."
+  },
+  "settingsCache": {
+    "message": "Памћење избора по страницама"
+  },
+  "clearCacheButton": {
+    "message": "Обриши сачуване изборе"
+  },
+  "cacheNote": {
+    "message": "Media Grabber памти која поља за потврду сте оставили означена или неозначена за сваки тачан URL странице и враћа их када следећи пут отворите ту страницу."
+  },
+  "savedText": {
+    "message": "Сачувано"
+  },
+  "ctxSaveThis": {
+    "message": "Сачувај ово"
+  },
+  "ctxSelectOnly": {
+    "message": "Изабери само ово"
+  },
+  "ctxOpenLarge": {
+    "message": "Отвори увећано"
+  },
+  "ctxOpenTab": {
+    "message": "Отвори у новој картици"
+  },
+  "ctxCopyLink": {
+    "message": "Копирај линк"
+  },
+  "ctxLinkCopied": {
+    "message": "Линк је копиран"
+  },
+  "statusStreamWarning": {
+    "message": "Сачувано: $OK$, стримова без снимка: $STREAMFAILED$. Стриминг видео се снима док се репродукује – поново учитајте страницу, пустите видео и преузмите поново.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Стриминг видео за који још ништа није снимљено. Поново учитајте страницу и пустите видео – чува се оно што плејер учита."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Нема прегледа: стрим није снимљен или је датотека превелика за приказ овде. Приказује се последњи снимљени кадар."
+  },
+  "ctrlHint": {
+    "message": "Клик – избор/поништавање, Shift+клик – опсег, превлачење – више ставки"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Без икаквих дијалога."
+  },
+  "modeZipDescShort": {
+    "message": "Једна архива, једно преузимање."
+  },
+  "modeDirDescShort": {
+    "message": "Пита једном, после више не."
+  },
+  "permNeeded": {
+    "message": "Firefox још није дао додатку Media Grabber приступ веб-сајтовима – без тога не могу да се читају спољне CSS датотеке ни медији са других сајтова."
+  },
+  "permGrant": {
+    "message": "Дозволи"
+  },
+  "captureHint": {
+    "message": "Снимљено: $DONE$ од $TOTAL$. Чува се само део који је плејер учитао – пустите или премотајте видео до краја, па притисните ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "До сада снимљено: $DONE$ (пренос уживо или непозната дужина). Притисните ⟳ да бисте ажурирали.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Снимање је заустављено: достигнуто је ограничење меморије за једну картицу (2 GB)."
+  },
+  "drmHint": {
+    "message": "Видео са DRM заштитом – не може да се сачува."
+  },
+  "settingsCapture": {
+    "message": "Стриминг видео"
+  },
+  "captureToggleLabel": {
+    "message": "Снимај стриминг видео"
+  },
+  "captureNote": {
+    "message": "Неки сајтови никада не дају видео као датотеку (његова адреса почиње са blob:) – плејер га добија у деловима. Media Grabber чува те делове док се видео репродукује и при преузимању их спаја, заједно са звуком. Зато се свакој страници при учитавању додаје мала скрипта, а снимак се чува у меморији картице. Ступа на снагу након поновног учитавања странице."
+  },
+  "captureNoteShort": {
+    "message": "За видео без датотеке (blob:). Примењује се након поновног учитавања странице."
+  },
+  "settingsA11y": {
+    "message": "Приступачност"
+  },
+  "a11yScaleLabel": {
+    "message": "Величина интерфејса"
+  },
+  "a11yContrastLabel": {
+    "message": "Висок контраст"
+  },
+  "a11yContrastDesc": {
+    "message": "Израженији текст и ивице."
+  },
+  "a11yMotionLabel": {
+    "message": "Смањи кретање"
+  },
+  "a11yMotionDesc": {
+    "message": "Без анимација и глатког померања."
+  },
+  "a11yTargetsLabel": {
+    "message": "Већа дугмад и редови"
+  },
+  "a11yTargetsDesc": {
+    "message": "Лакше их је погодити мишем или прстом."
+  },
+  "tourAgainButton": {
+    "message": "Поново прикажи уводни обилазак"
+  },
+  "closeTitle": {
+    "message": "Затвори"
+  },
+  "welcomeTitle": {
+    "message": "Добро дошли у Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Прво подесите све тако да вам буде удобно. Ово можете променити у било ком тренутку у Подешавањима."
+  },
+  "tourFiltersTitle": {
+    "message": "Филтрирајте приказ"
+  },
+  "tourFiltersText": {
+    "message": "Пребацујте се између свих медија, слика и видео снимака. Испод можете по величини сакрити оно што је премало или превелико."
+  },
+  "tourTableTitle": {
+    "message": "Изаберите шта желите да сачувате"
+  },
+  "tourTableText": {
+    "message": "Кликните на ред да бисте га означили или поништили ознаку, Shift+клик бира опсег, а превлачење преко редова – више њих. Двоклик отвара преглед, а десни клик приказује још радњи. Када показивач задржите на реду, ставка се уоквирује на страници."
+  },
+  "tourDownloadTitle": {
+    "message": "Преузимање"
+  },
+  "tourDownloadText": {
+    "message": "Чува све што је означено. Тастерска пречица ради исто без отварања овог прозора."
+  },
+  "tourToolbarTitle": {
+    "message": "Трака с алаткама"
+  },
+  "tourToolbarText": {
+    "message": "Отварање на бочној табли, промена теме, отварање Подешавања (где се чувају датотеке, снимање стриминг видеа, приступачност) и поновно скенирање странице."
+  },
+  "tourNext": {
+    "message": "Даље"
+  },
+  "tourBack": {
+    "message": "Назад"
+  },
+  "tourDone": {
+    "message": "Готово"
+  },
+  "tourSkip": {
+    "message": "Прескочи обилазак"
+  },
+  "tourStart": {
+    "message": "Настави"
+  },
+  "tourStep": {
+    "message": "$N$ од $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

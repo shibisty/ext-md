@@ -310,5 +310,91 @@
   },
   "captureNoteShort": {
     "message": "For videos without a file (blob:). Applies after page reload."
+  },
+  "settingsA11y": {
+    "message": "Accessibility"
+  },
+  "a11yScaleLabel": {
+    "message": "Interface size"
+  },
+  "a11yContrastLabel": {
+    "message": "High contrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Stronger text and borders."
+  },
+  "a11yMotionLabel": {
+    "message": "Reduce motion"
+  },
+  "a11yMotionDesc": {
+    "message": "No animations or smooth scrolling."
+  },
+  "a11yTargetsLabel": {
+    "message": "Larger buttons and rows"
+  },
+  "a11yTargetsDesc": {
+    "message": "Easier to hit with a mouse or a finger."
+  },
+  "tourAgainButton": {
+    "message": "Show the welcome tour again"
+  },
+  "closeTitle": {
+    "message": "Close"
+  },
+  "welcomeTitle": {
+    "message": "Welcome to Media Grabber"
+  },
+  "welcomeText": {
+    "message": "First, make it comfortable to use. You can change these at any time in Settings."
+  },
+  "tourFiltersTitle": {
+    "message": "Filter what you see"
+  },
+  "tourFiltersText": {
+    "message": "Switch between all media, images and videos. Below, hide what is too small or too large by size."
+  },
+  "tourTableTitle": {
+    "message": "Pick what to save"
+  },
+  "tourTableText": {
+    "message": "Click a row to tick or untick it, Shift+click for a range, drag across rows for several. Double-click opens a preview, right-click shows more actions. Hovering a row outlines it on the page."
+  },
+  "tourDownloadTitle": {
+    "message": "Download"
+  },
+  "tourDownloadText": {
+    "message": "Saves everything that is ticked. The keyboard shortcut does the same without opening this window."
+  },
+  "tourToolbarTitle": {
+    "message": "Toolbar"
+  },
+  "tourToolbarText": {
+    "message": "Open in the side panel, switch the theme, open Settings (where files go, stream video recording, accessibility) and rescan the page."
+  },
+  "tourNext": {
+    "message": "Next"
+  },
+  "tourBack": {
+    "message": "Back"
+  },
+  "tourDone": {
+    "message": "Done"
+  },
+  "tourSkip": {
+    "message": "Skip tour"
+  },
+  "tourStart": {
+    "message": "Continue"
+  },
+  "tourStep": {
+    "message": "$N$ of $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
   }
 }

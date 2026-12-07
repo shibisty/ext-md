@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – Bilder und Videos speichern"
+  },
+  "appDesc": {
+    "message": "Findet alle Bilder und Videos auf der Seite und lädt die von Ihnen ausgewählten herunter."
+  },
+  "tabAll": {
+    "message": "Alle"
+  },
+  "tabImages": {
+    "message": "Bilder"
+  },
+  "tabVideos": {
+    "message": "Videos"
+  },
+  "refreshTitle": {
+    "message": "Seite neu scannen"
+  },
+  "themeToggleTitle": {
+    "message": "Design wechseln"
+  },
+  "selectAllTitle": {
+    "message": "Alle aus-/abwählen"
+  },
+  "shiftHint": {
+    "message": "Umschalt/Strg+Klick oder Ziehen, um mehrere auszuwählen"
+  },
+  "colPicture": {
+    "message": "Bild"
+  },
+  "colSize": {
+    "message": "Größe"
+  },
+  "colFormat": {
+    "message": "Format"
+  },
+  "selectedLabel": {
+    "message": "Ausgewählt: $SELECTED$ von $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Seite wird gescannt…"
+  },
+  "emptyDefault": {
+    "message": "Auf dieser Seite wurden keine Bilder oder Videos gefunden."
+  },
+  "emptyUnavailable": {
+    "message": "Diese Seite kann nicht gescannt werden."
+  },
+  "scanFailed": {
+    "message": "Die Seite konnte nicht gescannt werden."
+  },
+  "scanErrorPrefix": {
+    "message": "Scanfehler: "
+  },
+  "noActiveTab": {
+    "message": "Der aktive Tab konnte nicht ermittelt werden."
+  },
+  "askSaveLocation": {
+    "message": "Für jede Datei nach dem Speicherort fragen"
+  },
+  "downloadButton": {
+    "message": "Auswahl herunterladen ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "$COUNT$ Datei(en) werden heruntergeladen…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Der Download konnte nicht gestartet werden."
+  },
+  "statusSuccess": {
+    "message": "Fertig: $COUNT$ Datei(en) in Downloads/MediaGrabber gespeichert.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Gespeichert: $OK$, fehlgeschlagen: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Fehler: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "In Seitenleiste öffnen"
+  },
+  "openSettingsTitle": {
+    "message": "Einstellungen"
+  },
+  "sizeFrom": {
+    "message": "Von, px"
+  },
+  "sizeTo": {
+    "message": "Bis, px"
+  },
+  "sizeFilterClear": {
+    "message": "Zurücksetzen"
+  },
+  "expandTitle": {
+    "message": "Größer anzeigen"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Alle gefundenen/ausgewählten Dateien sofort herunterladen"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – Einstellungen"
+  },
+  "settingsLanguage": {
+    "message": "Sprache"
+  },
+  "langAuto": {
+    "message": "System (Browsersprache)"
+  },
+  "settingsTheme": {
+    "message": "Design"
+  },
+  "themeSystem": {
+    "message": "System (Standard)"
+  },
+  "themeLight": {
+    "message": "Hell"
+  },
+  "themeDark": {
+    "message": "Dunkel"
+  },
+  "settingsDownload": {
+    "message": "Speicherort der Dateien"
+  },
+  "modeDownloadsTitle": {
+    "message": "Downloads-Ordner"
+  },
+  "modeDownloadsDesc": {
+    "message": "Jede Datei landet in Downloads/<Ordner>/<Website>/… Es wird nie ein Dialog angezeigt."
+  },
+  "subfolderLabel": {
+    "message": "Name des Unterordners:"
+  },
+  "modeZipTitle": {
+    "message": "Ein einzelnes .zip-Archiv"
+  },
+  "modeZipDesc": {
+    "message": "Alle ausgewählten Dateien werden in eine .zip gepackt und auf einmal heruntergeladen."
+  },
+  "modeDirTitle": {
+    "message": "Selbst gewählter Ordner (einmalige Abfrage)"
+  },
+  "modeDirDesc": {
+    "message": "Wählen Sie einmal einen Ordner aus – danach wird jeder Download direkt dort gespeichert, ohne weitere Dialoge."
+  },
+  "pickDirButton": {
+    "message": "Ordner wählen…"
+  },
+  "clearDirButton": {
+    "message": "Ordner vergessen"
+  },
+  "dirUnsupportedNote": {
+    "message": "Dieser Modus erfordert einen Chromium-basierten Browser (Chrome/Edge) – hier nicht verfügbar."
+  },
+  "noFolderChosen": {
+    "message": "Noch kein Ordner ausgewählt"
+  },
+  "settingsHotkey": {
+    "message": "Tastenkombination"
+  },
+  "changeHotkeyButton": {
+    "message": "Ändern…"
+  },
+  "hotkeyNotSet": {
+    "message": "nicht festgelegt"
+  },
+  "hotkeyNote": {
+    "message": "Lädt alles aktuell Ausgewählte (oder beim ersten Scan alle gefundenen Elemente) herunter, ohne das Pop-up zu öffnen – außer wenn der Modus mit selbst gewähltem Ordner aktiv ist."
+  },
+  "settingsCache": {
+    "message": "Auswahl pro Seite merken"
+  },
+  "clearCacheButton": {
+    "message": "Gespeicherte Auswahl löschen"
+  },
+  "cacheNote": {
+    "message": "Media Grabber merkt sich für jede exakte Seiten-URL, welche Kästchen Sie aktiviert oder deaktiviert haben, und stellt sie beim nächsten Öffnen der Seite wieder her."
+  },
+  "savedText": {
+    "message": "Gespeichert"
+  },
+  "ctxSaveThis": {
+    "message": "Dieses speichern"
+  },
+  "ctxSelectOnly": {
+    "message": "Nur dieses auswählen"
+  },
+  "ctxOpenLarge": {
+    "message": "Größer anzeigen"
+  },
+  "ctxOpenTab": {
+    "message": "In neuem Tab öffnen"
+  },
+  "ctxCopyLink": {
+    "message": "Link kopieren"
+  },
+  "ctxLinkCopied": {
+    "message": "Link kopiert"
+  },
+  "statusStreamWarning": {
+    "message": "Gespeichert: $OK$, Streams ohne Aufzeichnung: $STREAMFAILED$. Streaming-Videos werden während der Wiedergabe aufgezeichnet – laden Sie die Seite neu, spielen Sie das Video ab und laden Sie es dann erneut herunter.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Streaming-Video, noch nichts aufgezeichnet. Laden Sie die Seite neu und spielen Sie das Video ab – gespeichert wird, was der Player lädt."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Keine Vorschau: Der Stream wurde nicht aufgezeichnet oder die Datei ist zu groß für die Anzeige. Es wird das zuletzt erfasste Einzelbild angezeigt."
+  },
+  "ctrlHint": {
+    "message": "Klick – aus-/abwählen, Umschalt+Klick – Bereich, Ziehen – mehrere"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Ganz ohne Dialoge."
+  },
+  "modeZipDescShort": {
+    "message": "Ein Archiv, ein Download."
+  },
+  "modeDirDescShort": {
+    "message": "Fragt einmal, danach nie wieder."
+  },
+  "permNeeded": {
+    "message": "Firefox hat Media Grabber noch keinen Zugriff auf Websites gewährt – ohne ihn können externe CSS-Dateien und Medien von anderen Websites nicht gelesen werden."
+  },
+  "permGrant": {
+    "message": "Erlauben"
+  },
+  "captureHint": {
+    "message": "$DONE$ von $TOTAL$ aufgezeichnet. Gespeichert wird nur der Teil, den der Player geladen hat – spielen Sie das Video bis zum Ende ab oder spulen Sie durch und drücken Sie dann ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Bisher $DONE$ aufgezeichnet (Livestream oder unbekannte Länge). Drücken Sie ⟳ zum Aktualisieren.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Aufzeichnung beendet: Das Speicherlimit für einen Tab (2 GB) wurde erreicht."
+  },
+  "drmHint": {
+    "message": "DRM-geschütztes Video – es kann nicht gespeichert werden."
+  },
+  "settingsCapture": {
+    "message": "Streaming-Video"
+  },
+  "captureToggleLabel": {
+    "message": "Streaming-Videos aufzeichnen"
+  },
+  "captureNote": {
+    "message": "Manche Websites stellen das Video nie als Datei bereit (die Adresse beginnt mit blob:) – der Player erhält es in Teilstücken. Media Grabber sammelt diese Teilstücke während der Wiedergabe und fügt sie beim Herunterladen mit Ton zusammen. Dazu wird jeder Seite beim Laden ein kleines Skript hinzugefügt, und die Aufzeichnung wird im Arbeitsspeicher des Tabs gehalten. Wird nach dem Neuladen der Seite wirksam."
+  },
+  "captureNoteShort": {
+    "message": "Für Videos ohne Datei (blob:). Gilt nach dem Neuladen der Seite."
+  },
+  "settingsA11y": {
+    "message": "Barrierefreiheit"
+  },
+  "a11yScaleLabel": {
+    "message": "Größe der Oberfläche"
+  },
+  "a11yContrastLabel": {
+    "message": "Hoher Kontrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Kräftigerer Text und deutlichere Rahmen."
+  },
+  "a11yMotionLabel": {
+    "message": "Bewegung reduzieren"
+  },
+  "a11yMotionDesc": {
+    "message": "Keine Animationen, kein sanftes Scrollen."
+  },
+  "a11yTargetsLabel": {
+    "message": "Größere Schaltflächen und Zeilen"
+  },
+  "a11yTargetsDesc": {
+    "message": "Leichter mit Maus oder Finger zu treffen."
+  },
+  "tourAgainButton": {
+    "message": "Einführungstour erneut anzeigen"
+  },
+  "closeTitle": {
+    "message": "Schließen"
+  },
+  "welcomeTitle": {
+    "message": "Willkommen bei Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Richten Sie zunächst alles so ein, dass es für Sie angenehm ist. Sie können dies jederzeit in den Einstellungen ändern."
+  },
+  "tourFiltersTitle": {
+    "message": "Anzeige filtern"
+  },
+  "tourFiltersText": {
+    "message": "Wechseln Sie zwischen allen Medien, Bildern und Videos. Darunter blenden Sie nach Größe aus, was zu klein oder zu groß ist."
+  },
+  "tourTableTitle": {
+    "message": "Auswählen, was gespeichert wird"
+  },
+  "tourTableText": {
+    "message": "Ein Klick auf eine Zeile setzt oder entfernt das Häkchen, Umschalt+Klick wählt einen Bereich, Ziehen über Zeilen wählt mehrere. Ein Doppelklick öffnet eine Vorschau, ein Rechtsklick zeigt weitere Aktionen. Wenn Sie auf eine Zeile zeigen, wird das Element auf der Seite umrandet."
+  },
+  "tourDownloadTitle": {
+    "message": "Herunterladen"
+  },
+  "tourDownloadText": {
+    "message": "Speichert alles, was angehakt ist. Die Tastenkombination bewirkt dasselbe, ohne dieses Fenster zu öffnen."
+  },
+  "tourToolbarTitle": {
+    "message": "Symbolleiste"
+  },
+  "tourToolbarText": {
+    "message": "In der Seitenleiste öffnen, Design wechseln, Einstellungen öffnen (Speicherort, Aufzeichnung von Streaming-Videos, Barrierefreiheit) und die Seite neu scannen."
+  },
+  "tourNext": {
+    "message": "Weiter"
+  },
+  "tourBack": {
+    "message": "Zurück"
+  },
+  "tourDone": {
+    "message": "Fertig"
+  },
+  "tourSkip": {
+    "message": "Tour überspringen"
+  },
+  "tourStart": {
+    "message": "Weiter"
+  },
+  "tourStep": {
+    "message": "$N$ von $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

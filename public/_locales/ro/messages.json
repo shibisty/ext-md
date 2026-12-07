@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – salvează imagini și videoclipuri"
+  },
+  "appDesc": {
+    "message": "Găsește toate imaginile și videoclipurile din pagină și îți permite să le descarci pe cele alese."
+  },
+  "tabAll": {
+    "message": "Toate"
+  },
+  "tabImages": {
+    "message": "Imagini"
+  },
+  "tabVideos": {
+    "message": "Videoclipuri"
+  },
+  "refreshTitle": {
+    "message": "Rescanează pagina"
+  },
+  "themeToggleTitle": {
+    "message": "Schimbă tema"
+  },
+  "selectAllTitle": {
+    "message": "Selectează/deselectează tot"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+clic sau trage pentru a selecta mai multe"
+  },
+  "colPicture": {
+    "message": "Imagine"
+  },
+  "colSize": {
+    "message": "Dimensiune"
+  },
+  "colFormat": {
+    "message": "Format"
+  },
+  "selectedLabel": {
+    "message": "Selectate: $SELECTED$ din $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Se scanează pagina…"
+  },
+  "emptyDefault": {
+    "message": "Nu s-au găsit imagini sau videoclipuri în această pagină."
+  },
+  "emptyUnavailable": {
+    "message": "Această pagină nu poate fi scanată."
+  },
+  "scanFailed": {
+    "message": "Pagina nu a putut fi scanată."
+  },
+  "scanErrorPrefix": {
+    "message": "Eroare de scanare: "
+  },
+  "noActiveTab": {
+    "message": "Fila activă nu a putut fi detectată."
+  },
+  "askSaveLocation": {
+    "message": "Întreabă unde se salvează fiecare fișier"
+  },
+  "downloadButton": {
+    "message": "Descarcă selecția ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Se descarcă $COUNT$ fișier(e)…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Descărcarea nu a putut fi pornită."
+  },
+  "statusSuccess": {
+    "message": "Gata: $COUNT$ fișier(e) salvate în Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Salvate: $OK$, eșuate: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Eroare: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Deschide în panoul lateral"
+  },
+  "openSettingsTitle": {
+    "message": "Setări"
+  },
+  "sizeFrom": {
+    "message": "De la, px"
+  },
+  "sizeTo": {
+    "message": "Până la, px"
+  },
+  "sizeFilterClear": {
+    "message": "Resetează"
+  },
+  "expandTitle": {
+    "message": "Deschide mărit"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Descarcă imediat toate fișierele găsite/selectate"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – Setări"
+  },
+  "settingsLanguage": {
+    "message": "Limbă"
+  },
+  "langAuto": {
+    "message": "Sistem (limba browserului)"
+  },
+  "settingsTheme": {
+    "message": "Temă"
+  },
+  "themeSystem": {
+    "message": "Sistem (implicit)"
+  },
+  "themeLight": {
+    "message": "Luminoasă"
+  },
+  "themeDark": {
+    "message": "Întunecată"
+  },
+  "settingsDownload": {
+    "message": "Unde se salvează fișierele"
+  },
+  "modeDownloadsTitle": {
+    "message": "Dosarul Descărcări"
+  },
+  "modeDownloadsDesc": {
+    "message": "Fiecare fișier ajunge în Downloads/<dosar>/<site>/… Nu se afișează niciodată o fereastră de dialog."
+  },
+  "subfolderLabel": {
+    "message": "Numele subdosarului:"
+  },
+  "modeZipTitle": {
+    "message": "O singură arhivă .zip"
+  },
+  "modeZipDesc": {
+    "message": "Toate fișierele selectate sunt împachetate într-un singur .zip și descărcate o singură dată."
+  },
+  "modeDirTitle": {
+    "message": "Un dosar ales de mine (întreabă o singură dată)"
+  },
+  "modeDirDesc": {
+    "message": "Alege un dosar o singură dată – toate descărcările următoare sunt scrise direct acolo, fără dialoguri repetate."
+  },
+  "pickDirButton": {
+    "message": "Alege dosarul…"
+  },
+  "clearDirButton": {
+    "message": "Uită dosarul"
+  },
+  "dirUnsupportedNote": {
+    "message": "Acest mod necesită un browser bazat pe Chromium (Chrome/Edge) – nu este disponibil aici."
+  },
+  "noFolderChosen": {
+    "message": "Niciun dosar ales încă"
+  },
+  "settingsHotkey": {
+    "message": "Comandă rapidă de la tastatură"
+  },
+  "changeHotkeyButton": {
+    "message": "Modifică…"
+  },
+  "hotkeyNotSet": {
+    "message": "nesetată"
+  },
+  "hotkeyNote": {
+    "message": "Descarcă tot ce este selectat în acel moment (sau toate elementele găsite la prima scanare) fără a deschide fereastra pop-up, cu excepția cazului în care este activ modul cu alegerea dosarului."
+  },
+  "settingsCache": {
+    "message": "Memorarea selecției pentru fiecare pagină"
+  },
+  "clearCacheButton": {
+    "message": "Șterge selecțiile salvate"
+  },
+  "cacheNote": {
+    "message": "Media Grabber reține ce casete de selectare ai lăsat bifate sau debifate pentru fiecare adresă URL exactă și le restabilește data viitoare când deschizi pagina."
+  },
+  "savedText": {
+    "message": "Salvat"
+  },
+  "ctxSaveThis": {
+    "message": "Salvează acest element"
+  },
+  "ctxSelectOnly": {
+    "message": "Selectează doar acest element"
+  },
+  "ctxOpenLarge": {
+    "message": "Deschide mărit"
+  },
+  "ctxOpenTab": {
+    "message": "Deschide într-o filă nouă"
+  },
+  "ctxCopyLink": {
+    "message": "Copiază linkul"
+  },
+  "ctxLinkCopied": {
+    "message": "Link copiat"
+  },
+  "statusStreamWarning": {
+    "message": "Salvate: $OK$, fluxuri fără nimic înregistrat: $STREAMFAILED$. Videoclipurile în flux sunt înregistrate în timpul redării – reîncarcă pagina, redă videoclipul, apoi descarcă din nou.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Video în flux din care nu s-a înregistrat încă nimic. Reîncarcă pagina și redă videoclipul – se salvează ceea ce încarcă playerul."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Fără previzualizare: fluxul nu a fost înregistrat sau fișierul este prea mare pentru a fi afișat aici. Se afișează ultimul cadru capturat."
+  },
+  "ctrlHint": {
+    "message": "Clic – selectează/deselectează, Shift+clic – interval, tragere – mai multe"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Fără niciun dialog."
+  },
+  "modeZipDescShort": {
+    "message": "O arhivă, o descărcare."
+  },
+  "modeDirDescShort": {
+    "message": "Întreabă o dată, apoi nu mai deranjează."
+  },
+  "permNeeded": {
+    "message": "Firefox nu i-a acordat încă extensiei Media Grabber acces la site-uri – fără acesta, fișierele CSS externe și conținutul media de pe alte site-uri nu pot fi citite."
+  },
+  "permGrant": {
+    "message": "Permite"
+  },
+  "captureHint": {
+    "message": "Înregistrat: $DONE$ din $TOTAL$. Se salvează doar partea încărcată de player – redă sau derulează până la sfârșit, apoi apasă ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Înregistrat până acum: $DONE$ (transmisie live sau durată necunoscută). Apasă ⟳ pentru actualizare.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Înregistrarea s-a oprit: a fost atinsă limita de memorie pentru o filă (2 GB)."
+  },
+  "drmHint": {
+    "message": "Videoclip protejat prin DRM – nu poate fi salvat."
+  },
+  "settingsCapture": {
+    "message": "Video în flux"
+  },
+  "captureToggleLabel": {
+    "message": "Înregistrează video în flux"
+  },
+  "captureNote": {
+    "message": "Unele site-uri nu oferă niciodată videoclipul ca fișier (adresa lui începe cu blob:) – playerul îl primește pe bucăți. Media Grabber păstrează aceste bucăți în timpul redării și le unește, cu tot cu sunet, la descărcare. Pentru aceasta, un mic script este adăugat în fiecare pagină la încărcare, iar înregistrarea este păstrată în memoria filei. Se aplică după reîncărcarea paginii."
+  },
+  "captureNoteShort": {
+    "message": "Pentru videoclipuri fără fișier (blob:). Se aplică după reîncărcarea paginii."
+  },
+  "settingsA11y": {
+    "message": "Accesibilitate"
+  },
+  "a11yScaleLabel": {
+    "message": "Dimensiunea interfeței"
+  },
+  "a11yContrastLabel": {
+    "message": "Contrast ridicat"
+  },
+  "a11yContrastDesc": {
+    "message": "Text și contururi mai pronunțate."
+  },
+  "a11yMotionLabel": {
+    "message": "Reduce mișcarea"
+  },
+  "a11yMotionDesc": {
+    "message": "Fără animații și fără derulare lină."
+  },
+  "a11yTargetsLabel": {
+    "message": "Butoane și rânduri mai mari"
+  },
+  "a11yTargetsDesc": {
+    "message": "Mai ușor de nimerit cu mouse-ul sau cu degetul."
+  },
+  "tourAgainButton": {
+    "message": "Arată din nou turul de bun venit"
+  },
+  "closeTitle": {
+    "message": "Închide"
+  },
+  "welcomeTitle": {
+    "message": "Bun venit la Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Mai întâi, configurează fereastra ca să fie comod de folosit. Poți schimba aceste opțiuni oricând din Setări."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtrează ce vezi"
+  },
+  "tourFiltersText": {
+    "message": "Comută între tot conținutul media, imagini și videoclipuri. Mai jos, ascunde după dimensiune ce este prea mic sau prea mare."
+  },
+  "tourTableTitle": {
+    "message": "Alege ce salvezi"
+  },
+  "tourTableText": {
+    "message": "Dă clic pe un rând pentru a-l bifa sau debifa, Shift+clic pentru un interval, trage peste rânduri pentru mai multe. Dublul clic deschide o previzualizare, clicul dreapta arată mai multe acțiuni. Când treci cu cursorul peste un rând, elementul este evidențiat în pagină."
+  },
+  "tourDownloadTitle": {
+    "message": "Descărcare"
+  },
+  "tourDownloadText": {
+    "message": "Salvează tot ce este bifat. Comanda rapidă de la tastatură face același lucru fără a deschide această fereastră."
+  },
+  "tourToolbarTitle": {
+    "message": "Bară de instrumente"
+  },
+  "tourToolbarText": {
+    "message": "Deschide în panoul lateral, schimbă tema, deschide Setările (unde ajung fișierele, înregistrarea video în flux, accesibilitate) și rescanează pagina."
+  },
+  "tourNext": {
+    "message": "Înainte"
+  },
+  "tourBack": {
+    "message": "Înapoi"
+  },
+  "tourDone": {
+    "message": "Gata"
+  },
+  "tourSkip": {
+    "message": "Omite turul"
+  },
+  "tourStart": {
+    "message": "Continuă"
+  },
+  "tourStep": {
+    "message": "$N$ din $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

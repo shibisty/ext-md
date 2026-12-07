@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — ചിത്രങ്ങളും വീഡിയോകളും സേവ് ചെയ്യുക"
+  },
+  "appDesc": {
+    "message": "പേജിലെ എല്ലാ ചിത്രങ്ങളും വീഡിയോകളും കണ്ടെത്തി, നിങ്ങൾ തിരഞ്ഞെടുക്കുന്നവ ഡൗൺലോഡ് ചെയ്യാൻ അനുവദിക്കുന്നു."
+  },
+  "tabAll": {
+    "message": "എല്ലാം"
+  },
+  "tabImages": {
+    "message": "ചിത്രങ്ങൾ"
+  },
+  "tabVideos": {
+    "message": "വീഡിയോകൾ"
+  },
+  "refreshTitle": {
+    "message": "പേജ് വീണ്ടും സ്കാൻ ചെയ്യുക"
+  },
+  "themeToggleTitle": {
+    "message": "തീം മാറ്റുക"
+  },
+  "selectAllTitle": {
+    "message": "എല്ലാം തിരഞ്ഞെടുക്കുക/ഒഴിവാക്കുക"
+  },
+  "shiftHint": {
+    "message": "ഒന്നിലധികം തിരഞ്ഞെടുക്കാൻ Shift/Ctrl+ക്ലിക്ക് ചെയ്യുക അല്ലെങ്കിൽ വലിച്ചിടുക"
+  },
+  "colPicture": {
+    "message": "ചിത്രം"
+  },
+  "colSize": {
+    "message": "വലുപ്പം"
+  },
+  "colFormat": {
+    "message": "ഫോർമാറ്റ്"
+  },
+  "selectedLabel": {
+    "message": "$TOTAL$-ൽ $SELECTED$ എണ്ണം തിരഞ്ഞെടുത്തു",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "പേജ് സ്കാൻ ചെയ്യുന്നു…"
+  },
+  "emptyDefault": {
+    "message": "ഈ പേജിൽ ചിത്രങ്ങളോ വീഡിയോകളോ കണ്ടെത്തിയില്ല."
+  },
+  "emptyUnavailable": {
+    "message": "ഈ പേജ് സ്കാൻ ചെയ്യാനാകില്ല."
+  },
+  "scanFailed": {
+    "message": "പേജ് സ്കാൻ ചെയ്യാനായില്ല."
+  },
+  "scanErrorPrefix": {
+    "message": "സ്കാൻ പിശക്: "
+  },
+  "noActiveTab": {
+    "message": "സജീവ ടാബ് കണ്ടെത്താനായില്ല."
+  },
+  "askSaveLocation": {
+    "message": "ഓരോ ഫയലും എവിടെ സേവ് ചെയ്യണമെന്ന് ചോദിക്കുക"
+  },
+  "downloadButton": {
+    "message": "തിരഞ്ഞെടുത്തവ ഡൗൺലോഡ് ചെയ്യുക ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "$COUNT$ ഫയലുകൾ ഡൗൺലോഡ് ചെയ്യുന്നു…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "ഡൗൺലോഡ് ആരംഭിക്കാനായില്ല."
+  },
+  "statusSuccess": {
+    "message": "പൂർത്തിയായി: $COUNT$ ഫയലുകൾ Downloads/MediaGrabber-ൽ സേവ് ചെയ്തു.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "സേവ് ചെയ്തത്: $OK$, പരാജയപ്പെട്ടത്: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "പിശക്: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "സൈഡ് പാനലിൽ തുറക്കുക"
+  },
+  "openSettingsTitle": {
+    "message": "ക്രമീകരണം"
+  },
+  "sizeFrom": {
+    "message": "മുതൽ, px"
+  },
+  "sizeTo": {
+    "message": "വരെ, px"
+  },
+  "sizeFilterClear": {
+    "message": "റീസെറ്റ് ചെയ്യുക"
+  },
+  "expandTitle": {
+    "message": "വലുതായി തുറക്കുക"
+  },
+  "commandDownloadAllDesc": {
+    "message": "കണ്ടെത്തിയ/തിരഞ്ഞെടുത്ത എല്ലാ ഫയലുകളും ഉടൻ ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — ക്രമീകരണം"
+  },
+  "settingsLanguage": {
+    "message": "ഭാഷ"
+  },
+  "langAuto": {
+    "message": "സിസ്റ്റം (ബ്രൗസർ ഭാഷ)"
+  },
+  "settingsTheme": {
+    "message": "തീം"
+  },
+  "themeSystem": {
+    "message": "സിസ്റ്റം (ഡിഫോൾട്ട്)"
+  },
+  "themeLight": {
+    "message": "ലൈറ്റ്"
+  },
+  "themeDark": {
+    "message": "ഡാർക്ക്"
+  },
+  "settingsDownload": {
+    "message": "ഫയലുകൾ സേവ് ചെയ്യുന്ന ഇടം"
+  },
+  "modeDownloadsTitle": {
+    "message": "ഡൗൺലോഡ് ഫോൾഡർ"
+  },
+  "modeDownloadsDesc": {
+    "message": "ഓരോ ഫയലും Downloads/<ഫോൾഡർ>/<സൈറ്റ്>/… എന്നതിലേക്ക് പോകുന്നു. ഒരിക്കലും ഡയലോഗ് കാണിക്കില്ല."
+  },
+  "subfolderLabel": {
+    "message": "സബ്ഫോൾഡറിന്റെ പേര്:"
+  },
+  "modeZipTitle": {
+    "message": "ഒറ്റ .zip ആർക്കൈവ്"
+  },
+  "modeZipDesc": {
+    "message": "തിരഞ്ഞെടുത്ത എല്ലാ ഫയലുകളും ഒരു .zip ആക്കി ഒറ്റത്തവണയായി ഡൗൺലോഡ് ചെയ്യുന്നു."
+  },
+  "modeDirTitle": {
+    "message": "ഞാൻ തിരഞ്ഞെടുക്കുന്ന ഫോൾഡർ (ഒരു തവണ ചോദിക്കും)"
+  },
+  "modeDirDesc": {
+    "message": "ഒരു തവണ ഫോൾഡർ തിരഞ്ഞെടുക്കുക — അതിനുശേഷമുള്ള എല്ലാ ഡൗൺലോഡുകളും നേരിട്ട് അവിടേക്ക് സേവ് ചെയ്യും, വീണ്ടും വീണ്ടും ഡയലോഗ് കാണിക്കില്ല."
+  },
+  "pickDirButton": {
+    "message": "ഫോൾഡർ തിരഞ്ഞെടുക്കുക…"
+  },
+  "clearDirButton": {
+    "message": "ഫോൾഡർ മറക്കുക"
+  },
+  "dirUnsupportedNote": {
+    "message": "ഈ മോഡിന് Chromium അടിസ്ഥാനമാക്കിയുള്ള ബ്രൗസർ (Chrome/Edge) ആവശ്യമാണ് — ഇവിടെ ലഭ്യമല്ല."
+  },
+  "noFolderChosen": {
+    "message": "ഇതുവരെ ഫോൾഡറൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല"
+  },
+  "settingsHotkey": {
+    "message": "കീബോർഡ് കുറുക്കുവഴി"
+  },
+  "changeHotkeyButton": {
+    "message": "മാറ്റുക…"
+  },
+  "hotkeyNotSet": {
+    "message": "സജ്ജീകരിച്ചിട്ടില്ല"
+  },
+  "hotkeyNote": {
+    "message": "പോപ്പ്-അപ്പ് തുറക്കാതെ തന്നെ, നിലവിൽ തിരഞ്ഞെടുത്തവയെല്ലാം (അല്ലെങ്കിൽ ആദ്യ സ്കാനിൽ കണ്ടെത്തിയ എല്ലാ ഇനങ്ങളും) ഡൗൺലോഡ് ചെയ്യുന്നു — ഫോൾഡർ തിരഞ്ഞെടുക്കുന്ന മോഡ് സജീവമാണെങ്കിൽ ഒഴികെ."
+  },
+  "settingsCache": {
+    "message": "ഓരോ പേജിലെയും തിരഞ്ഞെടുപ്പ് ഓർമ്മിക്കൽ"
+  },
+  "clearCacheButton": {
+    "message": "സേവ് ചെയ്ത തിരഞ്ഞെടുപ്പുകൾ മായ്ക്കുക"
+  },
+  "cacheNote": {
+    "message": "ഓരോ പേജിന്റെയും കൃത്യമായ URL-ന്, നിങ്ങൾ ഏതെല്ലാം ചെക്ക്ബോക്സുകൾ ഓൺ/ഓഫ് ആക്കിയെന്ന് Media Grabber ഓർമ്മിക്കുകയും അടുത്ത തവണ ആ പേജ് തുറക്കുമ്പോൾ അവ പുനഃസ്ഥാപിക്കുകയും ചെയ്യുന്നു."
+  },
+  "savedText": {
+    "message": "സേവ് ചെയ്തു"
+  },
+  "ctxSaveThis": {
+    "message": "ഇത് സേവ് ചെയ്യുക"
+  },
+  "ctxSelectOnly": {
+    "message": "ഇത് മാത്രം തിരഞ്ഞെടുക്കുക"
+  },
+  "ctxOpenLarge": {
+    "message": "വലുതായി തുറക്കുക"
+  },
+  "ctxOpenTab": {
+    "message": "പുതിയ ടാബിൽ തുറക്കുക"
+  },
+  "ctxCopyLink": {
+    "message": "ലിങ്ക് പകർത്തുക"
+  },
+  "ctxLinkCopied": {
+    "message": "ലിങ്ക് പകർത്തി"
+  },
+  "statusStreamWarning": {
+    "message": "സേവ് ചെയ്തത്: $OK$, ഒന്നും റെക്കോർഡ് ചെയ്യാത്ത സ്ട്രീമുകൾ: $STREAMFAILED$. സ്ട്രീം വീഡിയോ പ്ലേ ചെയ്യുമ്പോഴാണ് റെക്കോർഡ് ചെയ്യുന്നത് — പേജ് റീലോഡ് ചെയ്യുക, വീഡിയോ പ്ലേ ചെയ്യുക, തുടർന്ന് വീണ്ടും ഡൗൺലോഡ് ചെയ്യുക.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "സ്ട്രീം വീഡിയോ, ഇതുവരെ ഒന്നും റെക്കോർഡ് ചെയ്തിട്ടില്ല. പേജ് റീലോഡ് ചെയ്ത് വീഡിയോ പ്ലേ ചെയ്യുക — പ്ലേയർ ലോഡ് ചെയ്യുന്നത്ര മാത്രമേ സേവ് ചെയ്യൂ."
+  },
+  "streamPreviewUnavailable": {
+    "message": "പ്രിവ്യൂ ഇല്ല: സ്ട്രീം റെക്കോർഡ് ചെയ്തിട്ടില്ല, അല്ലെങ്കിൽ ഫയൽ ഇവിടെ കാണിക്കാനാകാത്തത്ര വലുതാണ്. അവസാനം ക്യാപ്ചർ ചെയ്ത ഫ്രെയിം കാണിക്കുന്നു."
+  },
+  "ctrlHint": {
+    "message": "ക്ലിക്ക് — തിരഞ്ഞെടുക്കുക/ഒഴിവാക്കുക, Shift+ക്ലിക്ക് — ശ്രേണി, വലിച്ചിടുക — ഒന്നിലധികം"
+  },
+  "modeDownloadsDescShort": {
+    "message": "ഡയലോഗുകളൊന്നുമില്ല."
+  },
+  "modeZipDescShort": {
+    "message": "ഒരു ആർക്കൈവ്, ഒരു ഡൗൺലോഡ്."
+  },
+  "modeDirDescShort": {
+    "message": "ഒരു തവണ ചോദിക്കും, പിന്നെയില്ല."
+  },
+  "permNeeded": {
+    "message": "Firefox ഇതുവരെ Media Grabber-ന് വെബ്സൈറ്റുകളിലേക്കുള്ള ആക്സസ് നൽകിയിട്ടില്ല — അതില്ലാതെ ബാഹ്യ CSS ഫയലുകളും മറ്റ് സൈറ്റുകളിലെ മീഡിയയും വായിക്കാനാകില്ല."
+  },
+  "permGrant": {
+    "message": "അനുവദിക്കുക"
+  },
+  "captureHint": {
+    "message": "$TOTAL$-ൽ $DONE$ റെക്കോർഡ് ചെയ്തു. പ്ലേയർ ലോഡ് ചെയ്ത ഭാഗം മാത്രമേ സേവ് ചെയ്യൂ — അവസാനം വരെ പ്ലേ ചെയ്യുക അല്ലെങ്കിൽ മുന്നോട്ട് നീക്കുക, തുടർന്ന് ⟳ അമർത്തുക.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "ഇതുവരെ $DONE$ റെക്കോർഡ് ചെയ്തു (ലൈവ് സ്ട്രീം അല്ലെങ്കിൽ ദൈർഘ്യം അജ്ഞാതം). അപ്ഡേറ്റ് ചെയ്യാൻ ⟳ അമർത്തുക.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "റെക്കോർഡിംഗ് നിർത്തി: ഒരു ടാബിനുള്ള മെമ്മറി പരിധി (2 GB) എത്തി."
+  },
+  "drmHint": {
+    "message": "DRM പരിരക്ഷയുള്ള വീഡിയോ — ഇത് സേവ് ചെയ്യാനാകില്ല."
+  },
+  "settingsCapture": {
+    "message": "സ്ട്രീം വീഡിയോ"
+  },
+  "captureToggleLabel": {
+    "message": "സ്ട്രീം വീഡിയോ റെക്കോർഡ് ചെയ്യുക"
+  },
+  "captureNote": {
+    "message": "ചില സൈറ്റുകൾ വീഡിയോ ഒരിക്കലും ഫയലായി നൽകില്ല (അതിന്റെ വിലാസം blob: എന്നതിൽ തുടങ്ങുന്നു) — പ്ലേയറിന് അത് കഷണങ്ങളായാണ് ലഭിക്കുന്നത്. വീഡിയോ പ്ലേ ചെയ്യുമ്പോൾ Media Grabber ആ കഷണങ്ങൾ സൂക്ഷിക്കുകയും നിങ്ങൾ ഡൗൺലോഡ് ചെയ്യുമ്പോൾ ശബ്ദത്തോടൊപ്പം അവ കൂട്ടിച്ചേർക്കുകയും ചെയ്യുന്നു. ഇതിനായി ഓരോ പേജും ലോഡ് ആകുമ്പോൾ അതിൽ ഒരു ചെറിയ സ്ക്രിപ്റ്റ് ചേർക്കുന്നു, റെക്കോർഡിംഗ് ടാബിന്റെ മെമ്മറിയിൽ സൂക്ഷിക്കുന്നു. പേജ് റീലോഡ് ചെയ്തതിന് ശേഷം പ്രാബല്യത്തിൽ വരും."
+  },
+  "captureNoteShort": {
+    "message": "ഫയൽ ഇല്ലാത്ത വീഡിയോകൾക്ക് (blob:). പേജ് റീലോഡ് ചെയ്തതിന് ശേഷം ബാധകമാകും."
+  },
+  "settingsA11y": {
+    "message": "ഉപയോഗസഹായി"
+  },
+  "a11yScaleLabel": {
+    "message": "ഇന്റർഫേസ് വലുപ്പം"
+  },
+  "a11yContrastLabel": {
+    "message": "ഉയർന്ന കോൺട്രാസ്റ്റ്"
+  },
+  "a11yContrastDesc": {
+    "message": "കൂടുതൽ വ്യക്തമായ ടെക്സ്റ്റും ബോർഡറുകളും."
+  },
+  "a11yMotionLabel": {
+    "message": "ചലനം കുറയ്ക്കുക"
+  },
+  "a11yMotionDesc": {
+    "message": "ആനിമേഷനുകളോ സ്മൂത്ത് സ്ക്രോളിംഗോ ഇല്ല."
+  },
+  "a11yTargetsLabel": {
+    "message": "വലിയ ബട്ടണുകളും വരികളും"
+  },
+  "a11yTargetsDesc": {
+    "message": "മൗസോ വിരലോ ഉപയോഗിച്ച് അമർത്താൻ എളുപ്പം."
+  },
+  "tourAgainButton": {
+    "message": "സ്വാഗത ടൂർ വീണ്ടും കാണിക്കുക"
+  },
+  "closeTitle": {
+    "message": "അടയ്ക്കുക"
+  },
+  "welcomeTitle": {
+    "message": "Media Grabber-ലേക്ക് സ്വാഗതം"
+  },
+  "welcomeText": {
+    "message": "ആദ്യം, ഇത് നിങ്ങൾക്ക് സൗകര്യപ്രദമായ രീതിയിൽ സജ്ജീകരിക്കുക. ക്രമീകരണത്തിൽ ഇവ എപ്പോൾ വേണമെങ്കിലും മാറ്റാം."
+  },
+  "tourFiltersTitle": {
+    "message": "കാണുന്നവ ഫിൽട്ടർ ചെയ്യുക"
+  },
+  "tourFiltersText": {
+    "message": "എല്ലാ മീഡിയയും ചിത്രങ്ങളും വീഡിയോകളും തമ്മിൽ മാറുക. താഴെ, വലുപ്പമനുസരിച്ച് വളരെ ചെറുതോ വളരെ വലുതോ ആയവ മറയ്ക്കുക."
+  },
+  "tourTableTitle": {
+    "message": "സേവ് ചെയ്യേണ്ടവ തിരഞ്ഞെടുക്കുക"
+  },
+  "tourTableText": {
+    "message": "ഒരു വരി ടിക്ക് ചെയ്യാനോ ടിക്ക് മാറ്റാനോ അതിൽ ക്ലിക്ക് ചെയ്യുക, ശ്രേണിക്ക് Shift+ക്ലിക്ക് ചെയ്യുക, ഒന്നിലധികം എണ്ണത്തിന് വരികൾക്ക് മുകളിലൂടെ വലിച്ചിടുക. ഡബിൾ-ക്ലിക്ക് പ്രിവ്യൂ തുറക്കുന്നു, റൈറ്റ്-ക്ലിക്ക് കൂടുതൽ പ്രവർത്തനങ്ങൾ കാണിക്കുന്നു. വരിക്ക് മുകളിൽ കഴ്സർ വയ്ക്കുമ്പോൾ പേജിൽ അത് ഹൈലൈറ്റ് ചെയ്യും."
+  },
+  "tourDownloadTitle": {
+    "message": "ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "tourDownloadText": {
+    "message": "ടിക്ക് ചെയ്തവയെല്ലാം സേവ് ചെയ്യുന്നു. ഈ വിൻഡോ തുറക്കാതെ തന്നെ കീബോർഡ് കുറുക്കുവഴി ഇതേ കാര്യം ചെയ്യുന്നു."
+  },
+  "tourToolbarTitle": {
+    "message": "ടൂൾബാർ"
+  },
+  "tourToolbarText": {
+    "message": "സൈഡ് പാനലിൽ തുറക്കുക, തീം മാറ്റുക, ക്രമീകരണം തുറക്കുക (ഫയലുകൾ സേവ് ചെയ്യുന്ന ഇടം, സ്ട്രീം വീഡിയോ റെക്കോർഡിംഗ്, ഉപയോഗസഹായി), പേജ് വീണ്ടും സ്കാൻ ചെയ്യുക."
+  },
+  "tourNext": {
+    "message": "അടുത്തത്"
+  },
+  "tourBack": {
+    "message": "പിന്നോട്ട്"
+  },
+  "tourDone": {
+    "message": "പൂർത്തിയായി"
+  },
+  "tourSkip": {
+    "message": "ടൂർ ഒഴിവാക്കുക"
+  },
+  "tourStart": {
+    "message": "തുടരുക"
+  },
+  "tourStep": {
+    "message": "$TOTAL$-ൽ $N$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

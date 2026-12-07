@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — ఇమేజ్‌లు, వీడియోలను సేవ్ చేయండి"
+  },
+  "appDesc": {
+    "message": "పేజీలోని ప్రతి ఇమేజ్‌ను, వీడియోను కనుగొని, మీరు ఎంచుకున్న వాటిని డౌన్‌లోడ్ చేసుకునే వీలు కల్పిస్తుంది."
+  },
+  "tabAll": {
+    "message": "అన్నీ"
+  },
+  "tabImages": {
+    "message": "ఇమేజ్‌లు"
+  },
+  "tabVideos": {
+    "message": "వీడియోలు"
+  },
+  "refreshTitle": {
+    "message": "పేజీని మళ్లీ స్కాన్ చేయండి"
+  },
+  "themeToggleTitle": {
+    "message": "థీమ్‌ను మార్చండి"
+  },
+  "selectAllTitle": {
+    "message": "అన్నీ ఎంచుకోండి/ఎంపిక తీసివేయండి"
+  },
+  "shiftHint": {
+    "message": "అనేకం ఎంచుకోవడానికి Shift/Ctrl+క్లిక్ చేయండి లేదా లాగండి"
+  },
+  "colPicture": {
+    "message": "ఇమేజ్"
+  },
+  "colSize": {
+    "message": "సైజ్"
+  },
+  "colFormat": {
+    "message": "ఫార్మాట్"
+  },
+  "selectedLabel": {
+    "message": "ఎంచుకున్నవి: $TOTAL$లో $SELECTED$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "పేజీని స్కాన్ చేస్తోంది…"
+  },
+  "emptyDefault": {
+    "message": "ఈ పేజీలో ఇమేజ్‌లు లేదా వీడియోలు ఏవీ కనుగొనబడలేదు."
+  },
+  "emptyUnavailable": {
+    "message": "ఈ పేజీని స్కాన్ చేయడం సాధ్యం కాదు."
+  },
+  "scanFailed": {
+    "message": "పేజీని స్కాన్ చేయడం సాధ్యపడలేదు."
+  },
+  "scanErrorPrefix": {
+    "message": "స్కాన్ ఎర్రర్: "
+  },
+  "noActiveTab": {
+    "message": "యాక్టివ్ ట్యాబ్‌ను గుర్తించడం సాధ్యపడలేదు."
+  },
+  "askSaveLocation": {
+    "message": "ప్రతి ఫైల్‌ను ఎక్కడ సేవ్ చేయాలో అడగాలి"
+  },
+  "downloadButton": {
+    "message": "ఎంచుకున్నవి డౌన్‌లోడ్ చేయండి ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "$COUNT$ ఫైల్(లు) డౌన్‌లోడ్ అవుతున్నాయి…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "డౌన్‌లోడ్‌ను ప్రారంభించడం సాధ్యపడలేదు."
+  },
+  "statusSuccess": {
+    "message": "పూర్తయింది: $COUNT$ ఫైల్(లు) Downloads/MediaGrabberలో సేవ్ అయ్యాయి.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "సేవ్ అయినవి: $OK$, విఫలమైనవి: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "ఎర్రర్: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "సైడ్ ప్యానెల్‌లో తెరవండి"
+  },
+  "openSettingsTitle": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "sizeFrom": {
+    "message": "కనిష్ఠం, px"
+  },
+  "sizeTo": {
+    "message": "గరిష్ఠం, px"
+  },
+  "sizeFilterClear": {
+    "message": "రీసెట్ చేయండి"
+  },
+  "expandTitle": {
+    "message": "పెద్దగా తెరవండి"
+  },
+  "commandDownloadAllDesc": {
+    "message": "కనుగొన్న/ఎంచుకున్న ఫైల్‌లు అన్నింటినీ వెంటనే డౌన్‌లోడ్ చేయండి"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — సెట్టింగ్‌లు"
+  },
+  "settingsLanguage": {
+    "message": "భాష"
+  },
+  "langAuto": {
+    "message": "సిస్టమ్ (బ్రౌజర్ భాష)"
+  },
+  "settingsTheme": {
+    "message": "థీమ్"
+  },
+  "themeSystem": {
+    "message": "సిస్టమ్ (డిఫాల్ట్)"
+  },
+  "themeLight": {
+    "message": "లైట్"
+  },
+  "themeDark": {
+    "message": "డార్క్"
+  },
+  "settingsDownload": {
+    "message": "ఫైల్‌లు సేవ్ అయ్యే లొకేషన్"
+  },
+  "modeDownloadsTitle": {
+    "message": "డౌన్‌లోడ్‌ల ఫోల్డర్"
+  },
+  "modeDownloadsDesc": {
+    "message": "ప్రతి ఫైల్ Downloads/<ఫోల్డర్>/<సైట్>/…లోకి వెళ్తుంది. డైలాగ్ ఎప్పుడూ కనిపించదు."
+  },
+  "subfolderLabel": {
+    "message": "సబ్‌ఫోల్డర్ పేరు:"
+  },
+  "modeZipTitle": {
+    "message": "ఒకే .zip ఆర్కైవ్"
+  },
+  "modeZipDesc": {
+    "message": "ఎంచుకున్న ఫైల్‌లు అన్నీ ఒకే .zipలో చేర్చబడి, ఒకేసారి డౌన్‌లోడ్ అవుతాయి."
+  },
+  "modeDirTitle": {
+    "message": "నేను ఎంచుకునే ఫోల్డర్ (ఒకసారి మాత్రమే అడుగుతుంది)"
+  },
+  "modeDirDesc": {
+    "message": "ఫోల్డర్‌ను ఒక్కసారి ఎంచుకోండి — ఆ తర్వాత ప్రతి డౌన్‌లోడ్ నేరుగా అక్కడే సేవ్ అవుతుంది, మళ్లీ మళ్లీ డైలాగ్‌లు ఉండవు."
+  },
+  "pickDirButton": {
+    "message": "ఫోల్డర్‌ను ఎంచుకోండి…"
+  },
+  "clearDirButton": {
+    "message": "ఫోల్డర్‌ను మర్చిపోండి"
+  },
+  "dirUnsupportedNote": {
+    "message": "ఈ మోడ్‌కు Chromium ఆధారిత బ్రౌజర్ (Chrome/Edge) అవసరం — ఇక్కడ అందుబాటులో లేదు."
+  },
+  "noFolderChosen": {
+    "message": "ఇంకా ఫోల్డర్ ఏదీ ఎంచుకోలేదు"
+  },
+  "settingsHotkey": {
+    "message": "కీబోర్డ్ షార్ట్‌కట్"
+  },
+  "changeHotkeyButton": {
+    "message": "మార్చండి…"
+  },
+  "hotkeyNotSet": {
+    "message": "సెట్ చేయలేదు"
+  },
+  "hotkeyNote": {
+    "message": "పాప్‌అప్‌ను తెరవకుండానే ప్రస్తుతం ఎంచుకున్నవన్నీ (లేదా మొదటి స్కాన్‌లో కనుగొన్నవన్నీ) డౌన్‌లోడ్ చేస్తుంది; ఫోల్డర్ ఎంపిక మోడ్ యాక్టివ్‌గా ఉన్నప్పుడు మాత్రం కాదు."
+  },
+  "settingsCache": {
+    "message": "ఒక్కో పేజీకి ఎంపికల మెమరీ"
+  },
+  "clearCacheButton": {
+    "message": "సేవ్ అయిన ఎంపికలను క్లియర్ చేయండి"
+  },
+  "cacheNote": {
+    "message": "ప్రతి ఖచ్చితమైన పేజీ URLకు మీరు ఏ చెక్‌బాక్స్‌లను ఆన్/ఆఫ్ చేసి ఉంచారో Media Grabber గుర్తుంచుకుంటుంది, మీరు ఆ పేజీని మళ్లీ తెరిచినప్పుడు వాటిని పునరుద్ధరిస్తుంది."
+  },
+  "savedText": {
+    "message": "సేవ్ అయింది"
+  },
+  "ctxSaveThis": {
+    "message": "దీన్ని సేవ్ చేయండి"
+  },
+  "ctxSelectOnly": {
+    "message": "దీన్ని మాత్రమే ఎంచుకోండి"
+  },
+  "ctxOpenLarge": {
+    "message": "పెద్దగా తెరవండి"
+  },
+  "ctxOpenTab": {
+    "message": "కొత్త ట్యాబ్‌లో తెరవండి"
+  },
+  "ctxCopyLink": {
+    "message": "లింక్‌ను కాపీ చేయండి"
+  },
+  "ctxLinkCopied": {
+    "message": "లింక్ కాపీ అయింది"
+  },
+  "statusStreamWarning": {
+    "message": "సేవ్ అయినవి: $OK$, ఏమీ రికార్డ్ కాని స్ట్రీమ్‌లు: $STREAMFAILED$. స్ట్రీమింగ్ వీడియో ప్లే అవుతున్నప్పుడే రికార్డ్ అవుతుంది — పేజీని రీలోడ్ చేసి, వీడియోను ప్లే చేసి, మళ్లీ డౌన్‌లోడ్ చేయండి.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "ఇంకా ఏమీ రికార్డ్ కాని స్ట్రీమింగ్ వీడియో. పేజీని రీలోడ్ చేసి, వీడియోను ప్లే చేయండి — ప్లేయర్ లోడ్ చేసినదే సేవ్ అవుతుంది."
+  },
+  "streamPreviewUnavailable": {
+    "message": "ప్రివ్యూ లేదు: స్ట్రీమ్ రికార్డ్ కాలేదు, లేదా ఫైల్ ఇక్కడ చూపడానికి చాలా పెద్దది. చివరిగా క్యాప్చర్ అయిన ఫ్రేమ్ చూపబడుతోంది."
+  },
+  "ctrlHint": {
+    "message": "క్లిక్ — ఎంచుకోవడం/తీసివేయడం, Shift+క్లిక్ — పరిధి, లాగడం — అనేకం"
+  },
+  "modeDownloadsDescShort": {
+    "message": "డైలాగ్‌లు అసలు ఉండవు."
+  },
+  "modeZipDescShort": {
+    "message": "ఒకే ఆర్కైవ్, ఒకే డౌన్‌లోడ్."
+  },
+  "modeDirDescShort": {
+    "message": "ఒకసారి అడుగుతుంది, ఆ తర్వాత అడగదు."
+  },
+  "permNeeded": {
+    "message": "Firefox ఇంకా Media Grabberకు వెబ్‌సైట్‌ల యాక్సెస్ ఇవ్వలేదు — అది లేకుండా బయటి CSS ఫైల్‌లను, ఇతర సైట్‌ల మీడియాను చదవడం సాధ్యం కాదు."
+  },
+  "permGrant": {
+    "message": "అనుమతించండి"
+  },
+  "captureHint": {
+    "message": "$TOTAL$లో $DONE$ రికార్డ్ అయింది. ప్లేయర్ లోడ్ చేసిన భాగం మాత్రమే సేవ్ అవుతుంది — చివరి వరకు ప్లే చేయండి లేదా స్కిప్ చేయండి, ఆపై ⟳ నొక్కండి.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "ఇప్పటి వరకు $DONE$ రికార్డ్ అయింది (లైవ్ స్ట్రీమ్ లేదా నిడివి తెలియదు). అప్‌డేట్ చేయడానికి ⟳ నొక్కండి.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "రికార్డింగ్ ఆగిపోయింది: ఒక ట్యాబ్‌కు ఉన్న మెమరీ పరిమితి (2 GB) చేరుకుంది."
+  },
+  "drmHint": {
+    "message": "DRM రక్షణ ఉన్న వీడియో — దీన్ని సేవ్ చేయడం సాధ్యం కాదు."
+  },
+  "settingsCapture": {
+    "message": "స్ట్రీమింగ్ వీడియో"
+  },
+  "captureToggleLabel": {
+    "message": "స్ట్రీమింగ్ వీడియోను రికార్డ్ చేయండి"
+  },
+  "captureNote": {
+    "message": "కొన్ని సైట్‌లు వీడియోను ఫైల్‌గా ఎప్పుడూ ఇవ్వవు (దాని అడ్రస్ blob:తో మొదలవుతుంది) — ప్లేయర్ దాన్ని ముక్కలుగా అందుకుంటుంది. వీడియో ప్లే అవుతున్నప్పుడు Media Grabber ఆ ముక్కలను దాచి ఉంచి, మీరు డౌన్‌లోడ్ చేసినప్పుడు వాటిని సౌండ్‌తో సహా కలుపుతుంది. దీని కోసం ప్రతి పేజీ లోడ్ అవుతున్నప్పుడు దానికి ఒక చిన్న స్క్రిప్ట్ జోడించబడుతుంది, రికార్డింగ్ ట్యాబ్ మెమరీలో ఉంచబడుతుంది. పేజీని రీలోడ్ చేసిన తర్వాత అమల్లోకి వస్తుంది."
+  },
+  "captureNoteShort": {
+    "message": "ఫైల్ లేని వీడియోల కోసం (blob:). పేజీ రీలోడ్ తర్వాత వర్తిస్తుంది."
+  },
+  "settingsA11y": {
+    "message": "యాక్సెసిబిలిటీ"
+  },
+  "a11yScaleLabel": {
+    "message": "ఇంటర్‌ఫేస్ సైజ్"
+  },
+  "a11yContrastLabel": {
+    "message": "అధిక కాంట్రాస్ట్"
+  },
+  "a11yContrastDesc": {
+    "message": "మరింత స్పష్టమైన టెక్స్ట్, అంచులు."
+  },
+  "a11yMotionLabel": {
+    "message": "కదలికను తగ్గించండి"
+  },
+  "a11yMotionDesc": {
+    "message": "యానిమేషన్‌లు, స్మూత్ స్క్రోలింగ్ ఉండవు."
+  },
+  "a11yTargetsLabel": {
+    "message": "పెద్ద బటన్‌లు, అడ్డు వరుసలు"
+  },
+  "a11yTargetsDesc": {
+    "message": "మౌస్‌తో లేదా వేలితో నొక్కడం సులభం."
+  },
+  "tourAgainButton": {
+    "message": "స్వాగత టూర్‌ను మళ్లీ చూపండి"
+  },
+  "closeTitle": {
+    "message": "మూసివేయండి"
+  },
+  "welcomeTitle": {
+    "message": "Media Grabberకు స్వాగతం"
+  },
+  "welcomeText": {
+    "message": "ముందుగా, మీకు సౌకర్యంగా ఉండేలా సెట్ చేసుకోండి. వీటిని సెట్టింగ్‌లలో ఎప్పుడైనా మార్చుకోవచ్చు."
+  },
+  "tourFiltersTitle": {
+    "message": "కనిపించే వాటిని ఫిల్టర్ చేయండి"
+  },
+  "tourFiltersText": {
+    "message": "అన్ని మీడియా, ఇమేజ్‌లు, వీడియోల మధ్య మారండి. కింద, మరీ చిన్నవి లేదా మరీ పెద్దవి సైజ్ ఆధారంగా దాచండి."
+  },
+  "tourTableTitle": {
+    "message": "సేవ్ చేయాల్సినవి ఎంచుకోండి"
+  },
+  "tourTableText": {
+    "message": "అడ్డు వరుసను క్లిక్ చేస్తే టిక్ పెడుతుంది లేదా తీసేస్తుంది, పరిధి కోసం Shift+క్లిక్ చేయండి, అనేకం కోసం అడ్డు వరుసల మీదుగా లాగండి. డబుల్ క్లిక్ ప్రివ్యూను తెరుస్తుంది, రైట్ క్లిక్ మరిన్ని చర్యలను చూపుతుంది. అడ్డు వరుసపై కర్సర్ ఉంచితే పేజీలో అది అవుట్‌లైన్‌తో చూపబడుతుంది."
+  },
+  "tourDownloadTitle": {
+    "message": "డౌన్‌లోడ్"
+  },
+  "tourDownloadText": {
+    "message": "టిక్ చేసినవన్నీ సేవ్ చేస్తుంది. కీబోర్డ్ షార్ట్‌కట్ ఈ విండోను తెరవకుండానే అదే పని చేస్తుంది."
+  },
+  "tourToolbarTitle": {
+    "message": "టూల్‌బార్"
+  },
+  "tourToolbarText": {
+    "message": "సైడ్ ప్యానెల్‌లో తెరవడం, థీమ్‌ను మార్చడం, సెట్టింగ్‌లను తెరవడం (ఫైల్‌లు ఎక్కడ సేవ్ అవుతాయి, స్ట్రీమింగ్ వీడియో రికార్డింగ్, యాక్సెసిబిలిటీ), పేజీని మళ్లీ స్కాన్ చేయడం."
+  },
+  "tourNext": {
+    "message": "తర్వాత"
+  },
+  "tourBack": {
+    "message": "వెనుకకు"
+  },
+  "tourDone": {
+    "message": "పూర్తయింది"
+  },
+  "tourSkip": {
+    "message": "టూర్‌ను స్కిప్ చేయండి"
+  },
+  "tourStart": {
+    "message": "కొనసాగించండి"
+  },
+  "tourStep": {
+    "message": "$TOTAL$లో $N$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — mag-save ng mga larawan at video"
+  },
+  "appDesc": {
+    "message": "Hinahanap ang lahat ng larawan at video sa page at hinahayaan kang i-download ang mga pipiliin mo."
+  },
+  "tabAll": {
+    "message": "Lahat"
+  },
+  "tabImages": {
+    "message": "Mga Larawan"
+  },
+  "tabVideos": {
+    "message": "Mga Video"
+  },
+  "refreshTitle": {
+    "message": "I-scan ulit ang page"
+  },
+  "themeToggleTitle": {
+    "message": "Palitan ang tema"
+  },
+  "selectAllTitle": {
+    "message": "Piliin/i-deselect lahat"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+click o i-drag para pumili ng marami"
+  },
+  "colPicture": {
+    "message": "Larawan"
+  },
+  "colSize": {
+    "message": "Laki"
+  },
+  "colFormat": {
+    "message": "Format"
+  },
+  "selectedLabel": {
+    "message": "Napili: $SELECTED$ sa $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Sina-scan ang page…"
+  },
+  "emptyDefault": {
+    "message": "Walang nakitang larawan o video sa page na ito."
+  },
+  "emptyUnavailable": {
+    "message": "Hindi ma-scan ang page na ito."
+  },
+  "scanFailed": {
+    "message": "Hindi na-scan ang page."
+  },
+  "scanErrorPrefix": {
+    "message": "Error sa pag-scan: "
+  },
+  "noActiveTab": {
+    "message": "Hindi matukoy ang aktibong tab."
+  },
+  "askSaveLocation": {
+    "message": "Itanong kung saan ise-save ang bawat file"
+  },
+  "downloadButton": {
+    "message": "I-download ang napili ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Dina-download ang $COUNT$ (na) file…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Hindi masimulan ang pag-download."
+  },
+  "statusSuccess": {
+    "message": "Tapos na: na-save ang $COUNT$ (na) file sa Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Na-save: $OK$, hindi na-save: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Error: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Buksan sa side panel"
+  },
+  "openSettingsTitle": {
+    "message": "Mga Setting"
+  },
+  "sizeFrom": {
+    "message": "Mula, px"
+  },
+  "sizeTo": {
+    "message": "Hanggang, px"
+  },
+  "sizeFilterClear": {
+    "message": "I-reset"
+  },
+  "expandTitle": {
+    "message": "Buksan nang mas malaki"
+  },
+  "commandDownloadAllDesc": {
+    "message": "I-download agad ang lahat ng nakita/napiling file"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — Mga Setting"
+  },
+  "settingsLanguage": {
+    "message": "Wika"
+  },
+  "langAuto": {
+    "message": "System (wika ng browser)"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "System (default)"
+  },
+  "themeLight": {
+    "message": "Maliwanag"
+  },
+  "themeDark": {
+    "message": "Madilim"
+  },
+  "settingsDownload": {
+    "message": "Saan sine-save ang mga file"
+  },
+  "modeDownloadsTitle": {
+    "message": "Folder ng Mga Download"
+  },
+  "modeDownloadsDesc": {
+    "message": "Napupunta ang bawat file sa Downloads/<folder>/<site>/… Walang ipinapakitang dialog kahit kailan."
+  },
+  "subfolderLabel": {
+    "message": "Pangalan ng subfolder:"
+  },
+  "modeZipTitle": {
+    "message": "Iisang .zip archive"
+  },
+  "modeZipDesc": {
+    "message": "Pinagsasama ang lahat ng napiling file sa iisang .zip at isang beses lang dina-download."
+  },
+  "modeDirTitle": {
+    "message": "Folder na pipiliin ko (isang beses lang itatanong)"
+  },
+  "modeDirDesc": {
+    "message": "Pumili ng folder nang isang beses — doon na direktang ise-save ang bawat susunod na download, nang walang paulit-ulit na dialog."
+  },
+  "pickDirButton": {
+    "message": "Pumili ng folder…"
+  },
+  "clearDirButton": {
+    "message": "Kalimutan ang folder"
+  },
+  "dirUnsupportedNote": {
+    "message": "Kailangan ng mode na ito ng browser na batay sa Chromium (Chrome/Edge) — hindi ito available dito."
+  },
+  "noFolderChosen": {
+    "message": "Wala pang napiling folder"
+  },
+  "settingsHotkey": {
+    "message": "Keyboard shortcut"
+  },
+  "changeHotkeyButton": {
+    "message": "Palitan…"
+  },
+  "hotkeyNotSet": {
+    "message": "hindi nakatakda"
+  },
+  "hotkeyNote": {
+    "message": "Dina-download ang lahat ng kasalukuyang napili (o lahat ng nakitang item sa unang pag-scan) nang hindi binubuksan ang popup, maliban kung aktibo ang mode na pagpili ng folder."
+  },
+  "settingsCache": {
+    "message": "Pag-alala sa napili sa bawat page"
+  },
+  "clearCacheButton": {
+    "message": "I-clear ang mga naka-save na pinili"
+  },
+  "cacheNote": {
+    "message": "Tinatandaan ng Media Grabber kung aling mga checkbox ang iniwan mong naka-on/naka-off para sa bawat eksaktong URL ng page, at ibinabalik ang mga ito sa susunod na buksan mo ang page na iyon."
+  },
+  "savedText": {
+    "message": "Na-save"
+  },
+  "ctxSaveThis": {
+    "message": "I-save ito"
+  },
+  "ctxSelectOnly": {
+    "message": "Ito lang ang piliin"
+  },
+  "ctxOpenLarge": {
+    "message": "Buksan nang mas malaki"
+  },
+  "ctxOpenTab": {
+    "message": "Buksan sa bagong tab"
+  },
+  "ctxCopyLink": {
+    "message": "Kopyahin ang link"
+  },
+  "ctxLinkCopied": {
+    "message": "Nakopya ang link"
+  },
+  "statusStreamWarning": {
+    "message": "Na-save: $OK$, mga stream na walang na-record: $STREAMFAILED$. Nire-record ang stream video habang nagpe-play ito — i-reload ang page, i-play ang video, pagkatapos ay i-download ulit.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Stream video na wala pang na-record. I-reload ang page at i-play ang video — ang nilo-load ng player ang siyang nase-save."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Walang preview: hindi pa na-record ang stream, o masyadong malaki ang file para ipakita rito. Ipinapakita ang huling na-capture na frame."
+  },
+  "ctrlHint": {
+    "message": "Click — piliin/i-deselect, Shift+click — range, drag — marami"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Walang anumang dialog."
+  },
+  "modeZipDescShort": {
+    "message": "Isang archive, isang download."
+  },
+  "modeDirDescShort": {
+    "message": "Isang beses magtatanong, tapos tahimik na."
+  },
+  "permNeeded": {
+    "message": "Hindi pa binibigyan ng Firefox ang Media Grabber ng access sa mga website — kung wala ito, hindi mababasa ang mga external na CSS file at media mula sa ibang site."
+  },
+  "permGrant": {
+    "message": "Payagan"
+  },
+  "captureHint": {
+    "message": "Na-record ang $DONE$ sa $TOTAL$. Ang bahaging na-load lang ng player ang nase-save — i-play o i-skip hanggang dulo, pagkatapos ay pindutin ang ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "$DONE$ na ang na-record sa ngayon (live stream o hindi alam ang haba). Pindutin ang ⟳ para i-update.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Huminto ang pag-record: naabot na ang limitasyon sa memory para sa isang tab (2 GB)."
+  },
+  "drmHint": {
+    "message": "Video na protektado ng DRM — hindi ito mase-save."
+  },
+  "settingsCapture": {
+    "message": "Stream video"
+  },
+  "captureToggleLabel": {
+    "message": "I-record ang stream video"
+  },
+  "captureNote": {
+    "message": "May mga site na hindi kailanman nagbibigay ng video bilang file (nagsisimula sa blob: ang address nito) — pira-piraso itong natatanggap ng player. Itinatabi ng Media Grabber ang mga pirasong iyon habang nagpe-play ang video at pinagdudugtong ang mga ito, kasama ang tunog, kapag nag-download ka. Para dito, may maliit na script na idinaragdag sa bawat page habang naglo-load ito, at nakatabi ang recording sa memory ng tab. Magkakabisa pagkatapos i-reload ang page."
+  },
+  "captureNoteShort": {
+    "message": "Para sa mga video na walang file (blob:). Magkakabisa pagkatapos i-reload ang page."
+  },
+  "settingsA11y": {
+    "message": "Accessibility"
+  },
+  "a11yScaleLabel": {
+    "message": "Laki ng interface"
+  },
+  "a11yContrastLabel": {
+    "message": "Mataas na contrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Mas matingkad na text at mga border."
+  },
+  "a11yMotionLabel": {
+    "message": "Bawasan ang paggalaw"
+  },
+  "a11yMotionDesc": {
+    "message": "Walang animation o smooth scrolling."
+  },
+  "a11yTargetsLabel": {
+    "message": "Mas malalaking button at row"
+  },
+  "a11yTargetsDesc": {
+    "message": "Mas madaling tamaan gamit ang mouse o daliri."
+  },
+  "tourAgainButton": {
+    "message": "Ipakita ulit ang welcome tour"
+  },
+  "closeTitle": {
+    "message": "Isara"
+  },
+  "welcomeTitle": {
+    "message": "Welcome sa Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Una, ayusin ito para maging komportableng gamitin. Mababago mo ang mga ito anumang oras sa Mga Setting."
+  },
+  "tourFiltersTitle": {
+    "message": "I-filter ang nakikita mo"
+  },
+  "tourFiltersText": {
+    "message": "Magpalipat-lipat sa lahat ng media, mga larawan, at mga video. Sa ibaba, itago ayon sa laki ang masyadong maliit o masyadong malaki."
+  },
+  "tourTableTitle": {
+    "message": "Piliin ang ise-save"
+  },
+  "tourTableText": {
+    "message": "I-click ang isang row para lagyan o alisan ito ng check, Shift+click para sa range, i-drag sa mga row para sa marami. Nagbubukas ng preview ang double-click, at nagpapakita ng iba pang aksyon ang right-click. Kapag itinapat ang pointer sa isang row, naha-highlight ito sa page."
+  },
+  "tourDownloadTitle": {
+    "message": "I-download"
+  },
+  "tourDownloadText": {
+    "message": "Sine-save ang lahat ng may check. Ganoon din ang ginagawa ng keyboard shortcut nang hindi binubuksan ang window na ito."
+  },
+  "tourToolbarTitle": {
+    "message": "Toolbar"
+  },
+  "tourToolbarText": {
+    "message": "Buksan sa side panel, palitan ang tema, buksan ang Mga Setting (kung saan napupunta ang mga file, pag-record ng stream video, accessibility), at i-scan ulit ang page."
+  },
+  "tourNext": {
+    "message": "Susunod"
+  },
+  "tourBack": {
+    "message": "Bumalik"
+  },
+  "tourDone": {
+    "message": "Tapos na"
+  },
+  "tourSkip": {
+    "message": "Laktawan ang tour"
+  },
+  "tourStart": {
+    "message": "Magpatuloy"
+  },
+  "tourStep": {
+    "message": "$N$ sa $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

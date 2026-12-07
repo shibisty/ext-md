@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — บันทึกรูปภาพและวิดีโอ"
+  },
+  "appDesc": {
+    "message": "ค้นหารูปภาพและวิดีโอทั้งหมดในหน้าเว็บ และให้คุณดาวน์โหลดรายการที่เลือก"
+  },
+  "tabAll": {
+    "message": "ทั้งหมด"
+  },
+  "tabImages": {
+    "message": "รูปภาพ"
+  },
+  "tabVideos": {
+    "message": "วิดีโอ"
+  },
+  "refreshTitle": {
+    "message": "สแกนหน้าเว็บอีกครั้ง"
+  },
+  "themeToggleTitle": {
+    "message": "สลับธีม"
+  },
+  "selectAllTitle": {
+    "message": "เลือก/ยกเลิกการเลือกทั้งหมด"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+คลิก หรือลากเพื่อเลือกหลายรายการ"
+  },
+  "colPicture": {
+    "message": "รูปภาพ"
+  },
+  "colSize": {
+    "message": "ขนาด"
+  },
+  "colFormat": {
+    "message": "รูปแบบ"
+  },
+  "selectedLabel": {
+    "message": "เลือกแล้ว: $SELECTED$ จาก $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "กำลังสแกนหน้าเว็บ…"
+  },
+  "emptyDefault": {
+    "message": "ไม่พบรูปภาพหรือวิดีโอในหน้านี้"
+  },
+  "emptyUnavailable": {
+    "message": "ไม่สามารถสแกนหน้านี้ได้"
+  },
+  "scanFailed": {
+    "message": "สแกนหน้าเว็บไม่สำเร็จ"
+  },
+  "scanErrorPrefix": {
+    "message": "ข้อผิดพลาดในการสแกน: "
+  },
+  "noActiveTab": {
+    "message": "ตรวจไม่พบแท็บที่ใช้งานอยู่"
+  },
+  "askSaveLocation": {
+    "message": "ถามตำแหน่งที่จะบันทึกไฟล์แต่ละไฟล์"
+  },
+  "downloadButton": {
+    "message": "ดาวน์โหลดรายการที่เลือก ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "กำลังดาวน์โหลด $COUNT$ ไฟล์…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "เริ่มดาวน์โหลดไม่สำเร็จ"
+  },
+  "statusSuccess": {
+    "message": "เสร็จแล้ว: บันทึก $COUNT$ ไฟล์ไปยัง Downloads/MediaGrabber แล้ว",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "บันทึกแล้ว $OK$ รายการ ไม่สำเร็จ $FAIL$ รายการ",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "ข้อผิดพลาด: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "เปิดในแผงด้านข้าง"
+  },
+  "openSettingsTitle": {
+    "message": "การตั้งค่า"
+  },
+  "sizeFrom": {
+    "message": "ตั้งแต่ (px)"
+  },
+  "sizeTo": {
+    "message": "ถึง (px)"
+  },
+  "sizeFilterClear": {
+    "message": "รีเซ็ต"
+  },
+  "expandTitle": {
+    "message": "เปิดขนาดใหญ่ขึ้น"
+  },
+  "commandDownloadAllDesc": {
+    "message": "ดาวน์โหลดไฟล์ทั้งหมดที่พบ/ที่เลือกทันที"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — การตั้งค่า"
+  },
+  "settingsLanguage": {
+    "message": "ภาษา"
+  },
+  "langAuto": {
+    "message": "ระบบ (ภาษาของเบราว์เซอร์)"
+  },
+  "settingsTheme": {
+    "message": "ธีม"
+  },
+  "themeSystem": {
+    "message": "ระบบ (ค่าเริ่มต้น)"
+  },
+  "themeLight": {
+    "message": "สว่าง"
+  },
+  "themeDark": {
+    "message": "มืด"
+  },
+  "settingsDownload": {
+    "message": "ตำแหน่งที่บันทึกไฟล์"
+  },
+  "modeDownloadsTitle": {
+    "message": "โฟลเดอร์ดาวน์โหลด"
+  },
+  "modeDownloadsDesc": {
+    "message": "ทุกไฟล์จะบันทึกไปยัง Downloads/<โฟลเดอร์>/<เว็บไซต์>/… โดยไม่แสดงกล่องโต้ตอบใดๆ"
+  },
+  "subfolderLabel": {
+    "message": "ชื่อโฟลเดอร์ย่อย:"
+  },
+  "modeZipTitle": {
+    "message": "ไฟล์เก็บถาวร .zip ไฟล์เดียว"
+  },
+  "modeZipDesc": {
+    "message": "ไฟล์ที่เลือกทั้งหมดจะรวมเป็น .zip ไฟล์เดียวและดาวน์โหลดในครั้งเดียว"
+  },
+  "modeDirTitle": {
+    "message": "โฟลเดอร์ที่ฉันเลือก (ถามครั้งเดียว)"
+  },
+  "modeDirDesc": {
+    "message": "เลือกโฟลเดอร์เพียงครั้งเดียว หลังจากนั้นทุกการดาวน์โหลดจะบันทึกลงในโฟลเดอร์นั้นโดยตรง ไม่มีกล่องโต้ตอบซ้ำอีก"
+  },
+  "pickDirButton": {
+    "message": "เลือกโฟลเดอร์…"
+  },
+  "clearDirButton": {
+    "message": "เลิกจำโฟลเดอร์"
+  },
+  "dirUnsupportedNote": {
+    "message": "โหมดนี้ต้องใช้เบราว์เซอร์ที่พัฒนาจาก Chromium (Chrome/Edge) จึงใช้ไม่ได้ในเบราว์เซอร์นี้"
+  },
+  "noFolderChosen": {
+    "message": "ยังไม่ได้เลือกโฟลเดอร์"
+  },
+  "settingsHotkey": {
+    "message": "แป้นพิมพ์ลัด"
+  },
+  "changeHotkeyButton": {
+    "message": "เปลี่ยน…"
+  },
+  "hotkeyNotSet": {
+    "message": "ยังไม่ได้ตั้งค่า"
+  },
+  "hotkeyNote": {
+    "message": "ดาวน์โหลดทุกรายการที่เลือกอยู่ (หรือทุกรายการที่พบในการสแกนครั้งแรก) โดยไม่ต้องเปิดป๊อปอัป เว้นแต่จะใช้โหมดเลือกโฟลเดอร์อยู่"
+  },
+  "settingsCache": {
+    "message": "การจำรายการที่เลือกของแต่ละหน้า"
+  },
+  "clearCacheButton": {
+    "message": "ล้างรายการที่เลือกซึ่งบันทึกไว้"
+  },
+  "cacheNote": {
+    "message": "Media Grabber จะจำว่าคุณเลือกหรือไม่เลือกช่องทำเครื่องหมายใดไว้สำหรับ URL ของแต่ละหน้า และกู้คืนให้เมื่อคุณเปิดหน้านั้นในครั้งถัดไป"
+  },
+  "savedText": {
+    "message": "บันทึกแล้ว"
+  },
+  "ctxSaveThis": {
+    "message": "บันทึกรายการนี้"
+  },
+  "ctxSelectOnly": {
+    "message": "เลือกเฉพาะรายการนี้"
+  },
+  "ctxOpenLarge": {
+    "message": "เปิดขนาดใหญ่ขึ้น"
+  },
+  "ctxOpenTab": {
+    "message": "เปิดในแท็บใหม่"
+  },
+  "ctxCopyLink": {
+    "message": "คัดลอกลิงก์"
+  },
+  "ctxLinkCopied": {
+    "message": "คัดลอกลิงก์แล้ว"
+  },
+  "statusStreamWarning": {
+    "message": "บันทึกแล้ว $OK$ รายการ สตรีมที่ยังไม่ได้อัด: $STREAMFAILED$ รายการ วิดีโอสตรีมจะถูกอัดขณะเล่นเท่านั้น โปรดโหลดหน้าเว็บซ้ำ เล่นวิดีโอ แล้วดาวน์โหลดอีกครั้ง",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "วิดีโอสตรีมที่ยังไม่ได้อัด โปรดโหลดหน้าเว็บซ้ำแล้วเล่นวิดีโอ ระบบจะบันทึกเฉพาะส่วนที่โปรแกรมเล่นโหลดมาแล้ว"
+  },
+  "streamPreviewUnavailable": {
+    "message": "ไม่มีตัวอย่าง: ยังไม่ได้อัดสตรีม หรือไฟล์ใหญ่เกินกว่าจะแสดงที่นี่ กำลังแสดงเฟรมสุดท้ายที่จับภาพไว้"
+  },
+  "ctrlHint": {
+    "message": "คลิก — เลือก/ยกเลิก, Shift+คลิก — เลือกเป็นช่วง, ลาก — เลือกหลายรายการ"
+  },
+  "modeDownloadsDescShort": {
+    "message": "ไม่มีกล่องโต้ตอบเลย"
+  },
+  "modeZipDescShort": {
+    "message": "ไฟล์เก็บถาวรเดียว ดาวน์โหลดครั้งเดียว"
+  },
+  "modeDirDescShort": {
+    "message": "ถามครั้งเดียว แล้วไม่ถามอีก"
+  },
+  "permNeeded": {
+    "message": "Firefox ยังไม่ได้ให้สิทธิ์ Media Grabber เข้าถึงเว็บไซต์ หากไม่มีสิทธิ์นี้ จะอ่านไฟล์ CSS ภายนอกและสื่อข้ามเว็บไซต์ไม่ได้"
+  },
+  "permGrant": {
+    "message": "อนุญาต"
+  },
+  "captureHint": {
+    "message": "อัดแล้ว $DONE$ จาก $TOTAL$ ระบบจะบันทึกเฉพาะส่วนที่โปรแกรมเล่นโหลดแล้ว โปรดเล่นหรือข้ามไปจนจบ แล้วกด ⟳",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "อัดแล้ว $DONE$ จนถึงตอนนี้ (สตรีมสดหรือไม่ทราบความยาว) กด ⟳ เพื่ออัปเดต",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "หยุดอัดแล้ว: ถึงขีดจำกัดหน่วยความจำของหนึ่งแท็บ (2 GB) แล้ว"
+  },
+  "drmHint": {
+    "message": "วิดีโอที่มีการป้องกันด้วย DRM บันทึกไม่ได้"
+  },
+  "settingsCapture": {
+    "message": "วิดีโอสตรีม"
+  },
+  "captureToggleLabel": {
+    "message": "อัดวิดีโอสตรีม"
+  },
+  "captureNote": {
+    "message": "บางเว็บไซต์ไม่ได้ให้วิดีโอเป็นไฟล์ (ที่อยู่ขึ้นต้นด้วย blob:) แต่โปรแกรมเล่นจะได้รับวิดีโอเป็นส่วนย่อยๆ Media Grabber จะเก็บส่วนย่อยเหล่านั้นไว้ขณะวิดีโอเล่น แล้วรวมเข้าด้วยกันพร้อมเสียงเมื่อคุณดาวน์โหลด ในการทำเช่นนี้ ระบบจะเพิ่มสคริปต์ขนาดเล็กลงในทุกหน้าขณะโหลด และเก็บสิ่งที่อัดไว้ในหน่วยความจำของแท็บ มีผลหลังจากโหลดหน้าเว็บซ้ำ"
+  },
+  "captureNoteShort": {
+    "message": "สำหรับวิดีโอที่ไม่มีไฟล์ (blob:) มีผลหลังจากโหลดหน้าเว็บซ้ำ"
+  },
+  "settingsA11y": {
+    "message": "การช่วยเหลือพิเศษ"
+  },
+  "a11yScaleLabel": {
+    "message": "ขนาดอินเทอร์เฟซ"
+  },
+  "a11yContrastLabel": {
+    "message": "คอนทราสต์สูง"
+  },
+  "a11yContrastDesc": {
+    "message": "ข้อความและเส้นขอบชัดขึ้น"
+  },
+  "a11yMotionLabel": {
+    "message": "ลดการเคลื่อนไหว"
+  },
+  "a11yMotionDesc": {
+    "message": "ไม่มีภาพเคลื่อนไหวหรือการเลื่อนแบบนุ่มนวล"
+  },
+  "a11yTargetsLabel": {
+    "message": "ปุ่มและแถวใหญ่ขึ้น"
+  },
+  "a11yTargetsDesc": {
+    "message": "กดด้วยเมาส์หรือนิ้วได้ง่ายขึ้น"
+  },
+  "tourAgainButton": {
+    "message": "แสดงทัวร์แนะนำอีกครั้ง"
+  },
+  "closeTitle": {
+    "message": "ปิด"
+  },
+  "welcomeTitle": {
+    "message": "ยินดีต้อนรับสู่ Media Grabber"
+  },
+  "welcomeText": {
+    "message": "ก่อนอื่น ปรับให้ใช้งานได้สะดวก คุณเปลี่ยนค่าเหล่านี้ได้ทุกเมื่อในการตั้งค่า"
+  },
+  "tourFiltersTitle": {
+    "message": "กรองสิ่งที่แสดง"
+  },
+  "tourFiltersText": {
+    "message": "สลับระหว่างสื่อทั้งหมด รูปภาพ และวิดีโอ ด้านล่างใช้ซ่อนรายการที่เล็กหรือใหญ่เกินไปตามขนาดได้"
+  },
+  "tourTableTitle": {
+    "message": "เลือกสิ่งที่จะบันทึก"
+  },
+  "tourTableText": {
+    "message": "คลิกแถวเพื่อเลือกหรือยกเลิกการเลือก Shift+คลิกเพื่อเลือกเป็นช่วง ลากผ่านแถวเพื่อเลือกหลายรายการ ดับเบิลคลิกเพื่อเปิดตัวอย่าง คลิกขวาเพื่อดูการทำงานเพิ่มเติม เมื่อวางเมาส์เหนือแถว รายการนั้นจะมีกรอบล้อมในหน้าเว็บ"
+  },
+  "tourDownloadTitle": {
+    "message": "ดาวน์โหลด"
+  },
+  "tourDownloadText": {
+    "message": "บันทึกทุกรายการที่เลือกไว้ แป้นพิมพ์ลัดทำสิ่งเดียวกันได้โดยไม่ต้องเปิดหน้าต่างนี้"
+  },
+  "tourToolbarTitle": {
+    "message": "แถบเครื่องมือ"
+  },
+  "tourToolbarText": {
+    "message": "เปิดในแผงด้านข้าง สลับธีม เปิดการตั้งค่า (ตำแหน่งที่บันทึกไฟล์ การอัดวิดีโอสตรีม การช่วยเหลือพิเศษ) และสแกนหน้าเว็บอีกครั้ง"
+  },
+  "tourNext": {
+    "message": "ถัดไป"
+  },
+  "tourBack": {
+    "message": "ย้อนกลับ"
+  },
+  "tourDone": {
+    "message": "เสร็จสิ้น"
+  },
+  "tourSkip": {
+    "message": "ข้ามทัวร์"
+  },
+  "tourStart": {
+    "message": "ดำเนินการต่อ"
+  },
+  "tourStep": {
+    "message": "$N$ จาก $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

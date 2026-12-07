@@ -127,7 +127,7 @@ html, body {
 .tab .count {
   font-family: "SFMono-Regular", Consolas, monospace;
   color: var(--text-dim);
-  margin-left: 4px;
+  margin-inline-start: 4px;
   font-size: 11px;
 }
 
@@ -207,7 +207,7 @@ input[type="checkbox"] {
   position: sticky;
   top: 0;
   background: var(--bg);
-  text-align: left;
+  text-align: start;
   padding: 5px 6px;
   color: var(--text-dim);
   font-weight: 600;
@@ -220,7 +220,7 @@ input[type="checkbox"] {
   width: 7%;
   min-width: 26px;
   text-align: center;
-  padding-left: 5px;
+  padding-inline-start: 5px;
 }
 
 #mediaTable th.sortable {
@@ -239,7 +239,7 @@ input[type="checkbox"] {
 
 .sort-indicator {
   display: inline-block;
-  margin-left: 4px;
+  margin-inline-start: 4px;
   font-size: 10px;
   color: var(--amber);
   min-width: 8px;
@@ -404,7 +404,7 @@ tr.selected .col-format { color: var(--text); }
 .lightbox-close {
   position: absolute;
   top: 12px;
-  right: 14px;
+  inset-inline-end: 14px;
   background: rgba(255, 255, 255, 0.08);
   color: #fff;
   border: none;
@@ -494,7 +494,7 @@ body.panel .table-wrap {
 .context-menu-item {
   display: block;
   width: 100%;
-  text-align: left;
+  text-align: start;
   background: transparent;
   border: none;
   color: var(--text);
@@ -558,7 +558,7 @@ body.panel .settings-scroll {
 .s-radio small { display: block; font-size: 11px; color: var(--text-dim); margin-top: 1px; }
 
 .s-indent {
-  margin-left: 24px;
+  margin-inline-start: 24px;
   margin-top: 2px;
   margin-bottom: 4px;
   display: flex;
@@ -628,3 +628,163 @@ body.panel .settings-scroll {
   padding: 5px 10px;
   cursor: pointer;
 }
+
+/* ===================== Accessibility ===================== */
+
+/* Keyboard focus is always visible. */
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+#mediaTable th.sortable:focus-visible { outline-offset: -2px; }
+
+/* Follow the system preference; the "Reduce motion" setting forces the same. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+html[data-motion="reduce"] *,
+html[data-motion="reduce"] *::before,
+html[data-motion="reduce"] *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+/* A spinner that doesn't spin still has to read as "busy". */
+html[data-motion="reduce"] .spinner { border-style: dashed; }
+
+/* Interface size. The popup may be at most 600px tall, so the height limits
+   shrink as the zoom grows. */
+html[data-scale="115"] { zoom: 1.15; }
+html[data-scale="130"] { zoom: 1.3; }
+html[data-scale="115"]:not(.panel), html[data-scale="115"]:not(.panel) body { max-height: 520px; }
+html[data-scale="130"]:not(.panel), html[data-scale="130"]:not(.panel) body { max-height: 460px; }
+html[data-scale="115"]:not(.panel) .table-wrap { max-height: 240px; }
+html[data-scale="130"]:not(.panel) .table-wrap { max-height: 180px; }
+html[data-scale="115"]:not(.panel) .settings-scroll { max-height: 440px; }
+html[data-scale="130"]:not(.panel) .settings-scroll { max-height: 380px; }
+
+/* High contrast, both themes. */
+html[data-contrast="high"] {
+  --bg: #000000;
+  --surface: #101010;
+  --surface-2: #262626;
+  --border: #9a9a9a;
+  --text: #ffffff;
+  --text-dim: #e0e0e0;
+  --amber: #ffc04d;
+  --amber-dim: #ffc04d;
+  --teal: #6fe3d2;
+  --danger: #ff9a9a;
+  --vid-accent: #8fc5ff;
+}
+html[data-contrast="high"][data-theme="light"] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #e4e4e4;
+  --border: #4a4a4a;
+  --text: #000000;
+  --text-dim: #2b2b2b;
+  --amber: #8a4b00;
+  --amber-dim: #6f3c00;
+  --teal: #00594d;
+  --danger: #9b0000;
+  --img-accent: #8a4b00;
+  --vid-accent: #003f8a;
+}
+html[data-contrast="high"][data-theme="light"] .primary-btn:not(:disabled) { color: #ffffff; }
+html[data-contrast="high"] :focus-visible { outline-width: 3px; }
+/* Selection must not depend on a subtle background shade alone. */
+html[data-contrast="high"] #mediaTable tbody tr.selected { box-shadow: inset 4px 0 0 var(--amber); }
+html[data-contrast="high"] .icon-btn { color: var(--text); }
+
+/* Larger targets. */
+html[data-targets="large"] .icon-btn { width: 38px; height: 38px; font-size: 16px; }
+html[data-targets="large"] input[type="checkbox"],
+html[data-targets="large"] input[type="radio"] { width: 20px; height: 20px; }
+html[data-targets="large"] #mediaTable td { padding-top: 9px; padding-bottom: 9px; }
+html[data-targets="large"] .tab { padding-top: 10px; padding-bottom: 10px; }
+html[data-targets="large"] .primary-btn { padding: 12px 14px; }
+html[data-targets="large"] .secondary-btn { padding: 10px 14px; }
+html[data-targets="large"] .expand-btn { width: 30px; height: 30px; }
+html[data-targets="large"] .context-menu-item { padding-top: 10px; padding-bottom: 10px; }
+
+/* The controls themselves. */
+.a11y-controls { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; }
+.a11y-scale {
+  border: none;
+  margin: 0 0 4px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.a11y-scale legend { float: inline-start; margin-inline-end: 6px; padding: 0; font-size: 12.5px; color: var(--text); }
+.a11y-scale label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.a11y-scale label:has(input:checked) { border-color: var(--amber); background: var(--surface-2); }
+.a11y-scale input { accent-color: var(--amber); margin: 0; }
+
+/* ===================== First-run welcome / tour ===================== */
+
+html.tour-active:not(.panel), html.tour-active:not(.panel) body { min-height: 430px; }
+
+.tour-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1002; /* above the spotlight: blocks clicks on the window behind */
+}
+.tour-overlay.tour-dim { background: rgba(0, 0, 0, 0.6); }
+
+/* The element a step talks about: ringed, everything else dimmed. */
+.tour-target {
+  position: relative;
+  z-index: 1001;
+  border-radius: 6px;
+  box-shadow: 0 0 0 3px var(--amber), 0 0 0 9999px rgba(0, 0, 0, 0.6);
+}
+
+.tour-card {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 14px 14px 12px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+}
+.tour-card h2 { margin: 0 0 6px; font-size: 15px; }
+.tour-card p { margin: 0 0 10px; font-size: 12.5px; line-height: 1.5; color: var(--text); }
+.tour-footer { display: flex; align-items: center; gap: 8px; }
+.tour-counter { margin-inline-end: auto; font-size: 11.5px; color: var(--text-dim); }
+
+/* ===================== Right-to-left languages ===================== */
+/* The layout mirrors by itself (flex + logical properties). What must NOT
+   flip: sizes, durations and formats ("1280×720 · 3:10 / 10:02", "MP4"),
+   and addresses typed into fields. */
+html[dir="rtl"] .col-size,
+html[dir="rtl"] .col-format {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: right;
+}
+html[dir="rtl"] input[type="number"],
+html[dir="rtl"] input[type="text"],
+html[dir="rtl"] .mono { direction: ltr; text-align: right; }
+html[dir="rtl"][data-contrast="high"] #mediaTable tbody tr.selected { box-shadow: inset -4px 0 0 var(--amber); }

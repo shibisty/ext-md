@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — guarda imágenes y videos"
+  },
+  "appDesc": {
+    "message": "Encuentra todas las imágenes y videos de la página y te permite descargar los que elijas."
+  },
+  "tabAll": {
+    "message": "Todo"
+  },
+  "tabImages": {
+    "message": "Imágenes"
+  },
+  "tabVideos": {
+    "message": "Videos"
+  },
+  "refreshTitle": {
+    "message": "Volver a analizar la página"
+  },
+  "themeToggleTitle": {
+    "message": "Cambiar tema"
+  },
+  "selectAllTitle": {
+    "message": "Seleccionar/deseleccionar todo"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+clic o arrastra para seleccionar varios"
+  },
+  "colPicture": {
+    "message": "Imagen"
+  },
+  "colSize": {
+    "message": "Tamaño"
+  },
+  "colFormat": {
+    "message": "Formato"
+  },
+  "selectedLabel": {
+    "message": "Seleccionados: $SELECTED$ de $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Analizando la página…"
+  },
+  "emptyDefault": {
+    "message": "No se encontraron imágenes ni videos en esta página."
+  },
+  "emptyUnavailable": {
+    "message": "Esta página no se puede analizar."
+  },
+  "scanFailed": {
+    "message": "No se pudo analizar la página."
+  },
+  "scanErrorPrefix": {
+    "message": "Error de análisis: "
+  },
+  "noActiveTab": {
+    "message": "No se pudo detectar la pestaña activa."
+  },
+  "askSaveLocation": {
+    "message": "Preguntar dónde guardar cada archivo"
+  },
+  "downloadButton": {
+    "message": "Descargar selección ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Descargando $COUNT$ archivo(s)…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "No se pudo iniciar la descarga."
+  },
+  "statusSuccess": {
+    "message": "Listo: $COUNT$ archivo(s) guardado(s) en Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Guardados: $OK$; con errores: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Error: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Abrir en el panel lateral"
+  },
+  "openSettingsTitle": {
+    "message": "Configuración"
+  },
+  "sizeFrom": {
+    "message": "Desde, px"
+  },
+  "sizeTo": {
+    "message": "Hasta, px"
+  },
+  "sizeFilterClear": {
+    "message": "Restablecer"
+  },
+  "expandTitle": {
+    "message": "Ampliar"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Descargar al instante todos los archivos encontrados/seleccionados"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — Configuración"
+  },
+  "settingsLanguage": {
+    "message": "Idioma"
+  },
+  "langAuto": {
+    "message": "Sistema (idioma del navegador)"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Sistema (predeterminado)"
+  },
+  "themeLight": {
+    "message": "Claro"
+  },
+  "themeDark": {
+    "message": "Oscuro"
+  },
+  "settingsDownload": {
+    "message": "Dónde se guardan los archivos"
+  },
+  "modeDownloadsTitle": {
+    "message": "Carpeta de descargas"
+  },
+  "modeDownloadsDesc": {
+    "message": "Cada archivo se guarda en Downloads/<carpeta>/<sitio>/… Nunca se muestra ningún cuadro de diálogo."
+  },
+  "subfolderLabel": {
+    "message": "Nombre de la subcarpeta:"
+  },
+  "modeZipTitle": {
+    "message": "Un único archivo .zip"
+  },
+  "modeZipDesc": {
+    "message": "Todos los archivos seleccionados se comprimen en un solo .zip y se descargan de una vez."
+  },
+  "modeDirTitle": {
+    "message": "Una carpeta que yo elija (se pregunta una vez)"
+  },
+  "modeDirDesc": {
+    "message": "Elige una carpeta una sola vez: a partir de entonces, todas las descargas se guardan directamente en ella, sin más cuadros de diálogo."
+  },
+  "pickDirButton": {
+    "message": "Elegir carpeta…"
+  },
+  "clearDirButton": {
+    "message": "Olvidar carpeta"
+  },
+  "dirUnsupportedNote": {
+    "message": "Este modo requiere un navegador basado en Chromium (Chrome/Edge); no está disponible aquí."
+  },
+  "noFolderChosen": {
+    "message": "Aún no se eligió ninguna carpeta"
+  },
+  "settingsHotkey": {
+    "message": "Atajo de teclado"
+  },
+  "changeHotkeyButton": {
+    "message": "Cambiar…"
+  },
+  "hotkeyNotSet": {
+    "message": "sin asignar"
+  },
+  "hotkeyNote": {
+    "message": "Descarga todo lo que esté seleccionado (o todo lo que se encontró en el primer análisis) sin abrir la ventana emergente, salvo que esté activo el modo de elegir carpeta."
+  },
+  "settingsCache": {
+    "message": "Memoria de selección por página"
+  },
+  "clearCacheButton": {
+    "message": "Borrar selecciones guardadas"
+  },
+  "cacheNote": {
+    "message": "Media Grabber recuerda qué casillas dejaste marcadas o desmarcadas en cada URL exacta y las restaura la próxima vez que abras esa página."
+  },
+  "savedText": {
+    "message": "Guardado"
+  },
+  "ctxSaveThis": {
+    "message": "Guardar este elemento"
+  },
+  "ctxSelectOnly": {
+    "message": "Seleccionar solo este"
+  },
+  "ctxOpenLarge": {
+    "message": "Ampliar"
+  },
+  "ctxOpenTab": {
+    "message": "Abrir en una pestaña nueva"
+  },
+  "ctxCopyLink": {
+    "message": "Copiar enlace"
+  },
+  "ctxLinkCopied": {
+    "message": "Enlace copiado"
+  },
+  "statusStreamWarning": {
+    "message": "Guardados: $OK$; videos en streaming sin nada grabado: $STREAMFAILED$. El video en streaming se graba mientras se reproduce: vuelve a cargar la página, reproduce el video y descarga de nuevo.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Video en streaming del que aún no se grabó nada. Vuelve a cargar la página y reproduce el video: se guarda lo que cargue el reproductor."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Sin vista previa: el video en streaming no se grabó o el archivo es demasiado grande para mostrarlo aquí. Se muestra el último fotograma capturado."
+  },
+  "ctrlHint": {
+    "message": "Clic: seleccionar/deseleccionar; Shift+clic: intervalo; arrastrar: varios"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Sin ningún cuadro de diálogo."
+  },
+  "modeZipDescShort": {
+    "message": "Un archivo, una descarga."
+  },
+  "modeDirDescShort": {
+    "message": "Pregunta una vez y no vuelve a molestar."
+  },
+  "permNeeded": {
+    "message": "Firefox aún no le dio a Media Grabber acceso a los sitios web; sin ese acceso no se pueden leer los archivos CSS externos ni el contenido multimedia de otros sitios."
+  },
+  "permGrant": {
+    "message": "Permitir"
+  },
+  "captureHint": {
+    "message": "Grabado: $DONE$ de $TOTAL$. Solo se guarda la parte que cargó el reproductor: reproduce el video o adelántalo hasta el final y presiona ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Grabado hasta ahora: $DONE$ (transmisión en vivo o duración desconocida). Presiona ⟳ para actualizar.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Grabación detenida: se alcanzó el límite de memoria por pestaña (2 GB)."
+  },
+  "drmHint": {
+    "message": "Video protegido con DRM: no se puede guardar."
+  },
+  "settingsCapture": {
+    "message": "Video en streaming"
+  },
+  "captureToggleLabel": {
+    "message": "Grabar video en streaming"
+  },
+  "captureNote": {
+    "message": "Algunos sitios nunca ofrecen el video como archivo (su dirección empieza con blob:): el reproductor lo recibe por fragmentos. Media Grabber conserva esos fragmentos mientras se reproduce el video y los une, con sonido, al descargar. Para eso se agrega un pequeño script a cada página mientras se carga y la grabación se guarda en la memoria de la pestaña. Se aplica después de volver a cargar la página."
+  },
+  "captureNoteShort": {
+    "message": "Para videos sin archivo (blob:). Se aplica al volver a cargar la página."
+  },
+  "settingsA11y": {
+    "message": "Accesibilidad"
+  },
+  "a11yScaleLabel": {
+    "message": "Tamaño de la interfaz"
+  },
+  "a11yContrastLabel": {
+    "message": "Alto contraste"
+  },
+  "a11yContrastDesc": {
+    "message": "Texto y bordes más marcados."
+  },
+  "a11yMotionLabel": {
+    "message": "Reducir movimiento"
+  },
+  "a11yMotionDesc": {
+    "message": "Sin animaciones ni desplazamiento suave."
+  },
+  "a11yTargetsLabel": {
+    "message": "Botones y filas más grandes"
+  },
+  "a11yTargetsDesc": {
+    "message": "Más fáciles de acertar con el mouse o con el dedo."
+  },
+  "tourAgainButton": {
+    "message": "Volver a mostrar el recorrido de bienvenida"
+  },
+  "closeTitle": {
+    "message": "Cerrar"
+  },
+  "welcomeTitle": {
+    "message": "Te damos la bienvenida a Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Primero, ajústalo para usarlo con comodidad. Puedes cambiar estas opciones en cualquier momento en Configuración."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtra lo que ves"
+  },
+  "tourFiltersText": {
+    "message": "Cambia entre todo el contenido, imágenes y videos. Debajo, oculta por tamaño lo que sea demasiado pequeño o demasiado grande."
+  },
+  "tourTableTitle": {
+    "message": "Elige qué guardar"
+  },
+  "tourTableText": {
+    "message": "Haz clic en una fila para marcarla o desmarcarla, Shift+clic para un intervalo o arrastra sobre las filas para marcar varias. El doble clic abre una vista previa y el clic derecho muestra más acciones. Al pasar el cursor por una fila, el elemento se resalta en la página."
+  },
+  "tourDownloadTitle": {
+    "message": "Descargar"
+  },
+  "tourDownloadText": {
+    "message": "Guarda todo lo que esté marcado. El atajo de teclado hace lo mismo sin abrir esta ventana."
+  },
+  "tourToolbarTitle": {
+    "message": "Barra de herramientas"
+  },
+  "tourToolbarText": {
+    "message": "Abre el panel lateral, cambia el tema, abre Configuración (dónde se guardan los archivos, grabación de video en streaming, accesibilidad) y vuelve a analizar la página."
+  },
+  "tourNext": {
+    "message": "Siguiente"
+  },
+  "tourBack": {
+    "message": "Atrás"
+  },
+  "tourDone": {
+    "message": "Listo"
+  },
+  "tourSkip": {
+    "message": "Omitir recorrido"
+  },
+  "tourStart": {
+    "message": "Continuar"
+  },
+  "tourStep": {
+    "message": "$N$ de $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

@@ -144,6 +144,7 @@ export class MediaTable {
     const check = document.createElement('input');
     check.type = 'checkbox';
     check.checked = item.selected;
+    check.setAttribute('aria-label', `${item.type === 'video' ? t('badgeVideoDefault') : t('badgeImageDefault')} ${sizeLabel(item)} ${item.format}`);
     check.addEventListener('mousedown', (e) => e.stopPropagation());
     check.addEventListener('change', () => this.setSelected([item], check.checked));
     this.rows.set(item.id, { tr, check });

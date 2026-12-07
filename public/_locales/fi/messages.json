@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – tallenna kuvia ja videoita"
+  },
+  "appDesc": {
+    "message": "Etsii sivun kaikki kuvat ja videot ja antaa sinun ladata valitsemasi."
+  },
+  "tabAll": {
+    "message": "Kaikki"
+  },
+  "tabImages": {
+    "message": "Kuvat"
+  },
+  "tabVideos": {
+    "message": "Videot"
+  },
+  "refreshTitle": {
+    "message": "Skannaa sivu uudelleen"
+  },
+  "themeToggleTitle": {
+    "message": "Vaihda teemaa"
+  },
+  "selectAllTitle": {
+    "message": "Valitse kaikki / poista valinnat"
+  },
+  "shiftHint": {
+    "message": "Valitse useita: Shift/Ctrl+napsautus tai vedä"
+  },
+  "colPicture": {
+    "message": "Kuva"
+  },
+  "colSize": {
+    "message": "Koko"
+  },
+  "colFormat": {
+    "message": "Muoto"
+  },
+  "selectedLabel": {
+    "message": "Valittu: $SELECTED$/$TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Skannataan sivua…"
+  },
+  "emptyDefault": {
+    "message": "Tältä sivulta ei löytynyt kuvia tai videoita."
+  },
+  "emptyUnavailable": {
+    "message": "Tätä sivua ei voi skannata."
+  },
+  "scanFailed": {
+    "message": "Sivun skannaus epäonnistui."
+  },
+  "scanErrorPrefix": {
+    "message": "Skannausvirhe: "
+  },
+  "noActiveTab": {
+    "message": "Aktiivista välilehteä ei voitu tunnistaa."
+  },
+  "askSaveLocation": {
+    "message": "Kysy jokaisen tiedoston tallennuspaikka"
+  },
+  "downloadButton": {
+    "message": "Lataa valitut ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Ladataan $COUNT$ tiedosto(a)…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Latauksen aloitus epäonnistui."
+  },
+  "statusSuccess": {
+    "message": "Valmis: $COUNT$ tiedosto(a) tallennettu kansioon Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Tallennettu: $OK$, epäonnistui: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Virhe: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Avaa sivupaneelissa"
+  },
+  "openSettingsTitle": {
+    "message": "Asetukset"
+  },
+  "sizeFrom": {
+    "message": "Vähintään, px"
+  },
+  "sizeTo": {
+    "message": "Enintään, px"
+  },
+  "sizeFilterClear": {
+    "message": "Nollaa"
+  },
+  "expandTitle": {
+    "message": "Avaa suurempana"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Lataa kaikki löydetyt/valitut tiedostot heti"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – Asetukset"
+  },
+  "settingsLanguage": {
+    "message": "Kieli"
+  },
+  "langAuto": {
+    "message": "Järjestelmä (selaimen kieli)"
+  },
+  "settingsTheme": {
+    "message": "Teema"
+  },
+  "themeSystem": {
+    "message": "Järjestelmä (oletus)"
+  },
+  "themeLight": {
+    "message": "Vaalea"
+  },
+  "themeDark": {
+    "message": "Tumma"
+  },
+  "settingsDownload": {
+    "message": "Tiedostojen tallennuspaikka"
+  },
+  "modeDownloadsTitle": {
+    "message": "Lataukset-kansio"
+  },
+  "modeDownloadsDesc": {
+    "message": "Jokainen tiedosto tallennetaan polkuun Downloads/<kansio>/<sivusto>/… Valintaikkunaa ei näytetä koskaan."
+  },
+  "subfolderLabel": {
+    "message": "Alikansion nimi:"
+  },
+  "modeZipTitle": {
+    "message": "Yksi .zip-arkisto"
+  },
+  "modeZipDesc": {
+    "message": "Kaikki valitut tiedostot pakataan yhteen .zip-tiedostoon ja ladataan kerralla."
+  },
+  "modeDirTitle": {
+    "message": "Valitsemani kansio (kysytään kerran)"
+  },
+  "modeDirDesc": {
+    "message": "Valitse kansio kerran – sen jälkeen kaikki lataukset tallennetaan suoraan sinne ilman uusia valintaikkunoita."
+  },
+  "pickDirButton": {
+    "message": "Valitse kansio…"
+  },
+  "clearDirButton": {
+    "message": "Unohda kansio"
+  },
+  "dirUnsupportedNote": {
+    "message": "Tämä tila vaatii Chromium-pohjaisen selaimen (Chrome/Edge) – ei käytettävissä tässä."
+  },
+  "noFolderChosen": {
+    "message": "Kansiota ei ole vielä valittu"
+  },
+  "settingsHotkey": {
+    "message": "Pikanäppäin"
+  },
+  "changeHotkeyButton": {
+    "message": "Muuta…"
+  },
+  "hotkeyNotSet": {
+    "message": "ei asetettu"
+  },
+  "hotkeyNote": {
+    "message": "Lataa kaiken tällä hetkellä valitun (tai ensimmäisellä skannauksella kaikki löydetyt kohteet) avaamatta ponnahdusikkunaa, paitsi jos itse valitun kansion tila on käytössä."
+  },
+  "settingsCache": {
+    "message": "Sivukohtainen valintamuisti"
+  },
+  "clearCacheButton": {
+    "message": "Tyhjennä tallennetut valinnat"
+  },
+  "cacheNote": {
+    "message": "Media Grabber muistaa, mitkä valintaruudut jätit päälle tai pois kullakin täsmällisellä sivun URL-osoitteella, ja palauttaa ne, kun avaat sivun seuraavan kerran."
+  },
+  "savedText": {
+    "message": "Tallennettu"
+  },
+  "ctxSaveThis": {
+    "message": "Tallenna tämä"
+  },
+  "ctxSelectOnly": {
+    "message": "Valitse vain tämä"
+  },
+  "ctxOpenLarge": {
+    "message": "Avaa suurempana"
+  },
+  "ctxOpenTab": {
+    "message": "Avaa uudessa välilehdessä"
+  },
+  "ctxCopyLink": {
+    "message": "Kopioi linkki"
+  },
+  "ctxLinkCopied": {
+    "message": "Linkki kopioitu"
+  },
+  "statusStreamWarning": {
+    "message": "Tallennettu: $OK$, suoratoistoja ilman nauhoitusta: $STREAMFAILED$. Suoratoistovideo nauhoitetaan toiston aikana – päivitä sivu, toista video ja lataa se sitten uudelleen.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Suoratoistovideo, josta ei ole vielä nauhoitettu mitään. Päivitä sivu ja toista video – tallennetaan se, minkä soitin lataa."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Ei esikatselua: suoratoistoa ei ole nauhoitettu tai tiedosto on liian suuri näytettäväksi tässä. Näytetään viimeisin kaapattu ruutu."
+  },
+  "ctrlHint": {
+    "message": "Napsautus – valitse / poista valinta, Shift+napsautus – alue, veto – useita"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Ei lainkaan valintaikkunoita."
+  },
+  "modeZipDescShort": {
+    "message": "Yksi arkisto, yksi lataus."
+  },
+  "modeDirDescShort": {
+    "message": "Kysyy kerran, sitten ei enää."
+  },
+  "permNeeded": {
+    "message": "Firefox ei ole vielä antanut Media Grabber -laajennukselle pääsyä sivustoille – ilman sitä ulkoisia CSS-tiedostoja ja muiden sivustojen mediaa ei voi lukea."
+  },
+  "permGrant": {
+    "message": "Salli"
+  },
+  "captureHint": {
+    "message": "Nauhoitettu $DONE$/$TOTAL$. Vain soittimen lataama osa tallennetaan – toista tai kelaa loppuun ja paina sitten ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Nauhoitettu tähän mennessä $DONE$ (suora lähetys tai tuntematon pituus). Päivitä painamalla ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Nauhoitus pysäytettiin: yhden välilehden muistiraja (2 Gt) saavutettiin."
+  },
+  "drmHint": {
+    "message": "DRM-suojattu video – sitä ei voi tallentaa."
+  },
+  "settingsCapture": {
+    "message": "Suoratoistovideo"
+  },
+  "captureToggleLabel": {
+    "message": "Nauhoita suoratoistovideot"
+  },
+  "captureNote": {
+    "message": "Jotkin sivustot eivät koskaan tarjoa videota tiedostona (osoite alkaa merkeillä blob:) – soitin saa sen osissa. Media Grabber säilyttää osat videon toiston aikana ja yhdistää ne äänineen, kun lataat videon. Tätä varten jokaiselle sivulle lisätään sen latautuessa pieni skripti, ja nauhoitus säilytetään välilehden muistissa. Tulee voimaan, kun sivu on päivitetty."
+  },
+  "captureNoteShort": {
+    "message": "Videoille, joilla ei ole tiedostoa (blob:). Voimaan sivun päivityksen jälkeen."
+  },
+  "settingsA11y": {
+    "message": "Esteettömyys"
+  },
+  "a11yScaleLabel": {
+    "message": "Käyttöliittymän koko"
+  },
+  "a11yContrastLabel": {
+    "message": "Suuri kontrasti"
+  },
+  "a11yContrastDesc": {
+    "message": "Selkeämmät tekstit ja reunat."
+  },
+  "a11yMotionLabel": {
+    "message": "Vähennä liikettä"
+  },
+  "a11yMotionDesc": {
+    "message": "Ei animaatioita eikä pehmeää vieritystä."
+  },
+  "a11yTargetsLabel": {
+    "message": "Suuremmat painikkeet ja rivit"
+  },
+  "a11yTargetsDesc": {
+    "message": "Helpompi osua hiirellä tai sormella."
+  },
+  "tourAgainButton": {
+    "message": "Näytä esittelykierros uudelleen"
+  },
+  "closeTitle": {
+    "message": "Sulje"
+  },
+  "welcomeTitle": {
+    "message": "Tervetuloa käyttämään Media Grabber -laajennusta"
+  },
+  "welcomeText": {
+    "message": "Tee käytöstä ensin mukavaa. Voit muuttaa näitä milloin tahansa asetuksissa."
+  },
+  "tourFiltersTitle": {
+    "message": "Suodata näkymää"
+  },
+  "tourFiltersText": {
+    "message": "Vaihda kaiken median, kuvien ja videoiden välillä. Alempana voit piilottaa liian pienet tai liian suuret koon mukaan."
+  },
+  "tourTableTitle": {
+    "message": "Valitse tallennettavat"
+  },
+  "tourTableText": {
+    "message": "Napsauta riviä valitaksesi sen tai poistaaksesi valinnan, Shift+napsautus valitsee alueen, vetämällä rivien yli valitset useita. Kaksoisnapsautus avaa esikatselun, hiiren oikea painike näyttää lisää toimintoja. Kun viet osoittimen rivin päälle, kohde kehystetään sivulla."
+  },
+  "tourDownloadTitle": {
+    "message": "Lataa"
+  },
+  "tourDownloadText": {
+    "message": "Tallentaa kaikki valitut. Pikanäppäin tekee saman avaamatta tätä ikkunaa."
+  },
+  "tourToolbarTitle": {
+    "message": "Työkalupalkki"
+  },
+  "tourToolbarText": {
+    "message": "Avaa sivupaneelissa, vaihda teemaa, avaa asetukset (tiedostojen tallennuspaikka, suoratoistovideon nauhoitus, esteettömyys) ja skannaa sivu uudelleen."
+  },
+  "tourNext": {
+    "message": "Seuraava"
+  },
+  "tourBack": {
+    "message": "Takaisin"
+  },
+  "tourDone": {
+    "message": "Valmis"
+  },
+  "tourSkip": {
+    "message": "Ohita kierros"
+  },
+  "tourStart": {
+    "message": "Jatka"
+  },
+  "tourStep": {
+    "message": "$N$/$TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

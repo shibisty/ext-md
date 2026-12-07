@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — حفظ الصور والفيديوهات"
+  },
+  "appDesc": {
+    "message": "يعثر على كل الصور ومقاطع الفيديو في الصفحة ويتيح لك تنزيل ما تختاره منها."
+  },
+  "tabAll": {
+    "message": "الكل"
+  },
+  "tabImages": {
+    "message": "الصور"
+  },
+  "tabVideos": {
+    "message": "الفيديو"
+  },
+  "refreshTitle": {
+    "message": "إعادة فحص الصفحة"
+  },
+  "themeToggleTitle": {
+    "message": "تبديل السمة"
+  },
+  "selectAllTitle": {
+    "message": "تحديد/إلغاء تحديد الكل"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+نقرة أو السحب لتحديد عدة عناصر"
+  },
+  "colPicture": {
+    "message": "الصورة"
+  },
+  "colSize": {
+    "message": "الحجم"
+  },
+  "colFormat": {
+    "message": "الصيغة"
+  },
+  "selectedLabel": {
+    "message": "المحدَّد: $SELECTED$ من $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "جارٍ فحص الصفحة…"
+  },
+  "emptyDefault": {
+    "message": "لم يُعثر على صور أو مقاطع فيديو في هذه الصفحة."
+  },
+  "emptyUnavailable": {
+    "message": "لا يمكن فحص هذه الصفحة."
+  },
+  "scanFailed": {
+    "message": "تعذّر فحص الصفحة."
+  },
+  "scanErrorPrefix": {
+    "message": "خطأ في الفحص: "
+  },
+  "noActiveTab": {
+    "message": "تعذّر تحديد علامة التبويب النشطة."
+  },
+  "askSaveLocation": {
+    "message": "السؤال عن مكان حفظ كل ملف"
+  },
+  "downloadButton": {
+    "message": "تنزيل المحدَّد ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "جارٍ تنزيل الملفات ($COUNT$)…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "تعذّر بدء التنزيل."
+  },
+  "statusSuccess": {
+    "message": "تم: حُفظت الملفات ($COUNT$) في Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "حُفظ: $OK$، فشل: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "خطأ: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "فتح في اللوحة الجانبية"
+  },
+  "openSettingsTitle": {
+    "message": "الإعدادات"
+  },
+  "sizeFrom": {
+    "message": "من، px"
+  },
+  "sizeTo": {
+    "message": "إلى، px"
+  },
+  "sizeFilterClear": {
+    "message": "إعادة ضبط"
+  },
+  "expandTitle": {
+    "message": "فتح بحجم أكبر"
+  },
+  "commandDownloadAllDesc": {
+    "message": "تنزيل كل الملفات التي عُثر عليها/المحدَّدة فورًا"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — الإعدادات"
+  },
+  "settingsLanguage": {
+    "message": "اللغة"
+  },
+  "langAuto": {
+    "message": "النظام (لغة المتصفح)"
+  },
+  "settingsTheme": {
+    "message": "السمة"
+  },
+  "themeSystem": {
+    "message": "النظام (افتراضي)"
+  },
+  "themeLight": {
+    "message": "فاتحة"
+  },
+  "themeDark": {
+    "message": "داكنة"
+  },
+  "settingsDownload": {
+    "message": "مكان حفظ الملفات"
+  },
+  "modeDownloadsTitle": {
+    "message": "مجلد التنزيلات"
+  },
+  "modeDownloadsDesc": {
+    "message": "يُحفظ كل ملف في Downloads/<المجلد>/<الموقع>/… ولا يظهر أي مربع حوار إطلاقًا."
+  },
+  "subfolderLabel": {
+    "message": "اسم المجلد الفرعي:"
+  },
+  "modeZipTitle": {
+    "message": "أرشيف .zip واحد"
+  },
+  "modeZipDesc": {
+    "message": "تُجمع كل الملفات المحدَّدة في ملف .zip واحد يُنزَّل مرة واحدة."
+  },
+  "modeDirTitle": {
+    "message": "مجلد أختاره (يُسأل مرة واحدة)"
+  },
+  "modeDirDesc": {
+    "message": "اختر مجلدًا مرة واحدة، وبعدها يُحفظ كل تنزيل فيه مباشرةً دون تكرار مربعات الحوار."
+  },
+  "pickDirButton": {
+    "message": "اختيار مجلد…"
+  },
+  "clearDirButton": {
+    "message": "نسيان المجلد"
+  },
+  "dirUnsupportedNote": {
+    "message": "يتطلب هذا الوضع متصفحًا مبنيًا على Chromium (Chrome/Edge) — وهو غير متاح هنا."
+  },
+  "noFolderChosen": {
+    "message": "لم يُختر مجلد بعد"
+  },
+  "settingsHotkey": {
+    "message": "اختصار لوحة المفاتيح"
+  },
+  "changeHotkeyButton": {
+    "message": "تغيير…"
+  },
+  "hotkeyNotSet": {
+    "message": "غير معيَّن"
+  },
+  "hotkeyNote": {
+    "message": "ينزّل كل ما هو محدَّد حاليًا (أو كل العناصر التي عُثر عليها عند أول فحص) دون فتح النافذة المنبثقة، إلا إذا كان وضع اختيار المجلد مفعّلًا."
+  },
+  "settingsCache": {
+    "message": "تذكّر التحديد لكل صفحة"
+  },
+  "clearCacheButton": {
+    "message": "مسح التحديدات المحفوظة"
+  },
+  "cacheNote": {
+    "message": "يتذكر Media Grabber مربعات الاختيار التي تركتها محدَّدة أو غير محدَّدة لكل عنوان URL بعينه، ويستعيدها عند فتح الصفحة في المرة القادمة."
+  },
+  "savedText": {
+    "message": "تم الحفظ"
+  },
+  "ctxSaveThis": {
+    "message": "حفظ هذا العنصر"
+  },
+  "ctxSelectOnly": {
+    "message": "تحديد هذا فقط"
+  },
+  "ctxOpenLarge": {
+    "message": "فتح بحجم أكبر"
+  },
+  "ctxOpenTab": {
+    "message": "فتح في علامة تبويب جديدة"
+  },
+  "ctxCopyLink": {
+    "message": "نسخ الرابط"
+  },
+  "ctxLinkCopied": {
+    "message": "تم نسخ الرابط"
+  },
+  "statusStreamWarning": {
+    "message": "حُفظ: $OK$، بثوث لم يُسجَّل منها شيء: $STREAMFAILED$. يُسجَّل فيديو البث أثناء تشغيله — أعد تحميل الصفحة وشغّل الفيديو ثم نزّله مجددًا.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "فيديو بث لم يُسجَّل منه شيء بعد. أعد تحميل الصفحة وشغّل الفيديو — يُحفظ ما يحمّله المشغّل فقط."
+  },
+  "streamPreviewUnavailable": {
+    "message": "لا توجد معاينة: لم يُسجَّل البث، أو الملف أكبر من أن يُعرض هنا. يُعرض آخر إطار مُلتقَط."
+  },
+  "ctrlHint": {
+    "message": "نقرة — تحديد/إلغاء تحديد، Shift+نقرة — نطاق، سحب — عدة عناصر"
+  },
+  "modeDownloadsDescShort": {
+    "message": "بلا أي مربعات حوار."
+  },
+  "modeZipDescShort": {
+    "message": "أرشيف واحد، تنزيل واحد."
+  },
+  "modeDirDescShort": {
+    "message": "يسأل مرة واحدة ثم لا يسأل بعدها."
+  },
+  "permNeeded": {
+    "message": "لم يمنح Firefox إضافة Media Grabber إذن الوصول إلى المواقع بعد — ومن دونه تتعذّر قراءة ملفات CSS الخارجية والوسائط من مواقع أخرى."
+  },
+  "permGrant": {
+    "message": "سماح"
+  },
+  "captureHint": {
+    "message": "سُجِّل $DONE$ من $TOTAL$. لا يُحفظ إلا الجزء الذي حمّله المشغّل — شغّل الفيديو أو تخطَّ حتى النهاية، ثم اضغط ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "سُجِّل $DONE$ حتى الآن (بث مباشر أو مدة غير معروفة). اضغط ⟳ للتحديث.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "توقف التسجيل: بلغ حد الذاكرة لعلامة التبويب الواحدة (2 غيغابايت)."
+  },
+  "drmHint": {
+    "message": "فيديو محمي بتقنية DRM — لا يمكن حفظه."
+  },
+  "settingsCapture": {
+    "message": "فيديو البث"
+  },
+  "captureToggleLabel": {
+    "message": "تسجيل فيديو البث"
+  },
+  "captureNote": {
+    "message": "بعض المواقع لا تقدّم الفيديو كملف (يبدأ عنوانه بـ blob:) — بل يتلقاه المشغّل على أجزاء. يحتفظ Media Grabber بهذه الأجزاء أثناء تشغيل الفيديو ويدمجها مع الصوت عند التنزيل. لهذا الغرض يُضاف برنامج نصي صغير إلى كل صفحة عند تحميلها، ويُحفظ التسجيل في ذاكرة علامة التبويب. يسري التغيير بعد إعادة تحميل الصفحة."
+  },
+  "captureNoteShort": {
+    "message": "للفيديوهات التي بلا ملف (blob:). يسري بعد إعادة تحميل الصفحة."
+  },
+  "settingsA11y": {
+    "message": "تسهيلات الاستخدام"
+  },
+  "a11yScaleLabel": {
+    "message": "حجم الواجهة"
+  },
+  "a11yContrastLabel": {
+    "message": "تباين عالٍ"
+  },
+  "a11yContrastDesc": {
+    "message": "نصوص وحدود أوضح."
+  },
+  "a11yMotionLabel": {
+    "message": "تقليل الحركة"
+  },
+  "a11yMotionDesc": {
+    "message": "بلا حركات أو تمرير سلس."
+  },
+  "a11yTargetsLabel": {
+    "message": "أزرار وصفوف أكبر"
+  },
+  "a11yTargetsDesc": {
+    "message": "أسهل للنقر بالفأرة أو اللمس بالإصبع."
+  },
+  "tourAgainButton": {
+    "message": "عرض الجولة التعريفية مجددًا"
+  },
+  "closeTitle": {
+    "message": "إغلاق"
+  },
+  "welcomeTitle": {
+    "message": "مرحبًا بك في Media Grabber"
+  },
+  "welcomeText": {
+    "message": "أولًا، اضبط الواجهة بما يريحك. يمكنك تغيير هذه الخيارات في أي وقت من الإعدادات."
+  },
+  "tourFiltersTitle": {
+    "message": "تصفية ما تراه"
+  },
+  "tourFiltersText": {
+    "message": "بدّل بين كل الوسائط والصور والفيديو. وفي الأسفل، أخفِ ما هو صغير جدًا أو كبير جدًا بحسب الحجم."
+  },
+  "tourTableTitle": {
+    "message": "اختر ما تريد حفظه"
+  },
+  "tourTableText": {
+    "message": "انقر صفًّا لتحديده أو إلغاء تحديده، واستخدم Shift+نقرة لتحديد نطاق، واسحب عبر الصفوف لتحديد عدة عناصر. النقر المزدوج يفتح معاينة، والنقر بالزر الأيمن يعرض إجراءات أخرى. عند المرور فوق صف يُحدَّد إطاره في الصفحة."
+  },
+  "tourDownloadTitle": {
+    "message": "التنزيل"
+  },
+  "tourDownloadText": {
+    "message": "يحفظ كل ما هو محدَّد. واختصار لوحة المفاتيح يفعل الشيء نفسه دون فتح هذه النافذة."
+  },
+  "tourToolbarTitle": {
+    "message": "شريط الأدوات"
+  },
+  "tourToolbarText": {
+    "message": "الفتح في اللوحة الجانبية، وتبديل السمة، وفتح الإعدادات (مكان حفظ الملفات، وتسجيل فيديو البث، وتسهيلات الاستخدام)، وإعادة فحص الصفحة."
+  },
+  "tourNext": {
+    "message": "التالي"
+  },
+  "tourBack": {
+    "message": "السابق"
+  },
+  "tourDone": {
+    "message": "تم"
+  },
+  "tourSkip": {
+    "message": "تخطي الجولة"
+  },
+  "tourStart": {
+    "message": "متابعة"
+  },
+  "tourStep": {
+    "message": "$N$ من $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

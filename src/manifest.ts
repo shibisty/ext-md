@@ -17,7 +17,7 @@ export function buildManifest(target: Target, version: string): Record<string, u
     name: '__MSG_appName__',
     version,
     description: '__MSG_appDesc__',
-    default_locale: 'ru',
+    default_locale: 'en',
     permissions: ['activeTab', 'scripting', 'downloads', 'storage'],
     host_permissions: ['<all_urls>'],
     action: {

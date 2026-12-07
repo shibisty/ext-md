@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — છબીઓ અને વીડિયો સાચવો"
+  },
+  "appDesc": {
+    "message": "પેજ પરની બધી છબીઓ અને વીડિયો શોધે છે અને તમે પસંદ કરેલી ફાઇલો ડાઉનલોડ કરવા દે છે."
+  },
+  "tabAll": {
+    "message": "બધું"
+  },
+  "tabImages": {
+    "message": "છબીઓ"
+  },
+  "tabVideos": {
+    "message": "વીડિયો"
+  },
+  "refreshTitle": {
+    "message": "પેજ ફરીથી સ્કૅન કરો"
+  },
+  "themeToggleTitle": {
+    "message": "થીમ બદલો"
+  },
+  "selectAllTitle": {
+    "message": "બધું પસંદ કરો/નાપસંદ કરો"
+  },
+  "shiftHint": {
+    "message": "એકથી વધુ પસંદ કરવા Shift/Ctrl+ક્લિક કરો અથવા ખેંચો"
+  },
+  "colPicture": {
+    "message": "ચિત્ર"
+  },
+  "colSize": {
+    "message": "કદ"
+  },
+  "colFormat": {
+    "message": "ફૉર્મેટ"
+  },
+  "selectedLabel": {
+    "message": "$TOTAL$માંથી $SELECTED$ પસંદ કર્યા",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "પેજ સ્કૅન થઈ રહ્યું છે…"
+  },
+  "emptyDefault": {
+    "message": "આ પેજ પર કોઈ છબી કે વીડિયો મળ્યા નથી."
+  },
+  "emptyUnavailable": {
+    "message": "આ પેજ સ્કૅન કરી શકાતું નથી."
+  },
+  "scanFailed": {
+    "message": "પેજ સ્કૅન કરી શકાયું નથી."
+  },
+  "scanErrorPrefix": {
+    "message": "સ્કૅનમાં ભૂલ: "
+  },
+  "noActiveTab": {
+    "message": "સક્રિય ટૅબ શોધી શકાયું નથી."
+  },
+  "askSaveLocation": {
+    "message": "દરેક ફાઇલ ક્યાં સાચવવી તે પૂછો"
+  },
+  "downloadButton": {
+    "message": "પસંદ કરેલી ડાઉનલોડ કરો ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "$COUNT$ ફાઇલ ડાઉનલોડ થઈ રહી છે…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "ડાઉનલોડ શરૂ કરી શકાયું નથી."
+  },
+  "statusSuccess": {
+    "message": "થઈ ગયું: $COUNT$ ફાઇલ Downloads/MediaGrabberમાં સાચવી.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "સાચવી: $OK$, નિષ્ફળ: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "ભૂલ: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "સાઇડ પૅનલમાં ખોલો"
+  },
+  "openSettingsTitle": {
+    "message": "સેટિંગ"
+  },
+  "sizeFrom": {
+    "message": "થી, px"
+  },
+  "sizeTo": {
+    "message": "સુધી, px"
+  },
+  "sizeFilterClear": {
+    "message": "રીસેટ કરો"
+  },
+  "expandTitle": {
+    "message": "મોટું કરીને ખોલો"
+  },
+  "commandDownloadAllDesc": {
+    "message": "મળેલી/પસંદ કરેલી બધી ફાઇલો તરત ડાઉનલોડ કરો"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — સેટિંગ"
+  },
+  "settingsLanguage": {
+    "message": "ભાષા"
+  },
+  "langAuto": {
+    "message": "સિસ્ટમ (બ્રાઉઝરની ભાષા)"
+  },
+  "settingsTheme": {
+    "message": "થીમ"
+  },
+  "themeSystem": {
+    "message": "સિસ્ટમ (ડિફૉલ્ટ)"
+  },
+  "themeLight": {
+    "message": "આછી"
+  },
+  "themeDark": {
+    "message": "ઘેરી"
+  },
+  "settingsDownload": {
+    "message": "ફાઇલો ક્યાં સચવાય છે"
+  },
+  "modeDownloadsTitle": {
+    "message": "ડાઉનલોડ ફોલ્ડર"
+  },
+  "modeDownloadsDesc": {
+    "message": "દરેક ફાઇલ Downloads/<ફોલ્ડર>/<સાઇટ>/…માં જાય છે. ક્યારેય કોઈ ડાયલૉગ બતાવવામાં આવતો નથી."
+  },
+  "subfolderLabel": {
+    "message": "સબફોલ્ડરનું નામ:"
+  },
+  "modeZipTitle": {
+    "message": "એક જ .zip આર્કાઇવ"
+  },
+  "modeZipDesc": {
+    "message": "પસંદ કરેલી બધી ફાઇલો એક .zipમાં ભેગી કરીને એક જ વારમાં ડાઉનલોડ થાય છે."
+  },
+  "modeDirTitle": {
+    "message": "મેં પસંદ કરેલું ફોલ્ડર (એક વાર પૂછાશે)"
+  },
+  "modeDirDesc": {
+    "message": "એક વાર ફોલ્ડર પસંદ કરો — તે પછી દરેક ડાઉનલોડ સીધું ત્યાં જ સચવાશે, વારંવાર ડાયલૉગ નહીં આવે."
+  },
+  "pickDirButton": {
+    "message": "ફોલ્ડર પસંદ કરો…"
+  },
+  "clearDirButton": {
+    "message": "ફોલ્ડર ભૂલી જાઓ"
+  },
+  "dirUnsupportedNote": {
+    "message": "આ મોડ માટે Chromium આધારિત બ્રાઉઝર (Chrome/Edge) જરૂરી છે — અહીં ઉપલબ્ધ નથી."
+  },
+  "noFolderChosen": {
+    "message": "હજી કોઈ ફોલ્ડર પસંદ કર્યું નથી"
+  },
+  "settingsHotkey": {
+    "message": "કીબોર્ડ શૉર્ટકટ"
+  },
+  "changeHotkeyButton": {
+    "message": "બદલો…"
+  },
+  "hotkeyNotSet": {
+    "message": "સેટ કરેલો નથી"
+  },
+  "hotkeyNote": {
+    "message": "પૉપ-અપ ખોલ્યા વિના હાલમાં પસંદ કરેલું બધું (અથવા પહેલા સ્કૅનમાં મળેલી બધી આઇટમ) ડાઉનલોડ કરે છે — સિવાય કે ફોલ્ડર પસંદ કરવાનો મોડ ચાલુ હોય."
+  },
+  "settingsCache": {
+    "message": "દરેક પેજ માટે પસંદગી યાદ રાખવી"
+  },
+  "clearCacheButton": {
+    "message": "સાચવેલી પસંદગીઓ સાફ કરો"
+  },
+  "cacheNote": {
+    "message": "દરેક પેજના ચોક્કસ URL માટે તમે કયા ચેકબૉક્સ ચાલુ/બંધ રાખ્યા હતા તે Media Grabber યાદ રાખે છે અને તમે તે પેજ ફરી ખોલો ત્યારે તેને પાછા લાવે છે."
+  },
+  "savedText": {
+    "message": "સાચવ્યું"
+  },
+  "ctxSaveThis": {
+    "message": "આ સાચવો"
+  },
+  "ctxSelectOnly": {
+    "message": "માત્ર આ પસંદ કરો"
+  },
+  "ctxOpenLarge": {
+    "message": "મોટું કરીને ખોલો"
+  },
+  "ctxOpenTab": {
+    "message": "નવા ટૅબમાં ખોલો"
+  },
+  "ctxCopyLink": {
+    "message": "લિંક કૉપિ કરો"
+  },
+  "ctxLinkCopied": {
+    "message": "લિંક કૉપિ કરી"
+  },
+  "statusStreamWarning": {
+    "message": "સાચવી: $OK$, કંઈ રેકોર્ડ ન થયેલી સ્ટ્રીમ: $STREAMFAILED$. સ્ટ્રીમ વીડિયો ચાલતો હોય ત્યારે રેકોર્ડ થાય છે — પેજ ફરીથી લોડ કરો, વીડિયો ચલાવો, પછી ફરી ડાઉનલોડ કરો.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "સ્ટ્રીમ વીડિયો, હજી કંઈ રેકોર્ડ થયું નથી. પેજ ફરીથી લોડ કરો અને વીડિયો ચલાવો — પ્લેયર જેટલું લોડ કરે છે તેટલું જ સચવાય છે."
+  },
+  "streamPreviewUnavailable": {
+    "message": "પ્રીવ્યૂ નથી: સ્ટ્રીમ રેકોર્ડ થઈ નથી અથવા ફાઇલ અહીં બતાવવા માટે ઘણી મોટી છે. છેલ્લે કૅપ્ચર કરેલી ફ્રેમ બતાવી રહ્યાં છીએ."
+  },
+  "ctrlHint": {
+    "message": "ક્લિક — પસંદ/નાપસંદ કરો, Shift+ક્લિક — રેંજ, ખેંચો — એકથી વધુ"
+  },
+  "modeDownloadsDescShort": {
+    "message": "કોઈ ડાયલૉગ નહીં."
+  },
+  "modeZipDescShort": {
+    "message": "એક આર્કાઇવ, એક ડાઉનલોડ."
+  },
+  "modeDirDescShort": {
+    "message": "એક વાર પૂછે છે, પછી નહીં."
+  },
+  "permNeeded": {
+    "message": "Firefoxએ હજી Media Grabberને વેબસાઇટનો ઍક્સેસ આપ્યો નથી — તેના વિના બહારની CSS ફાઇલો અને અન્ય સાઇટનું મીડિયા વાંચી શકાતું નથી."
+  },
+  "permGrant": {
+    "message": "મંજૂરી આપો"
+  },
+  "captureHint": {
+    "message": "$TOTAL$માંથી $DONE$ રેકોર્ડ થયું. પ્લેયરે લોડ કરેલો ભાગ જ સચવાય છે — અંત સુધી ચલાવો અથવા આગળ વધારો, પછી ⟳ દબાવો.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "અત્યાર સુધી $DONE$ રેકોર્ડ થયું (લાઇવ સ્ટ્રીમ અથવા અવધિ અજાણ). અપડેટ કરવા ⟳ દબાવો.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "રેકોર્ડિંગ બંધ થયું: એક ટૅબ માટેની મેમરીની મર્યાદા (2 GB) પૂરી થઈ."
+  },
+  "drmHint": {
+    "message": "DRMથી સુરક્ષિત વીડિયો — તેને સાચવી શકાતો નથી."
+  },
+  "settingsCapture": {
+    "message": "સ્ટ્રીમ વીડિયો"
+  },
+  "captureToggleLabel": {
+    "message": "સ્ટ્રીમ વીડિયો રેકોર્ડ કરો"
+  },
+  "captureNote": {
+    "message": "કેટલીક સાઇટ વીડિયોને ક્યારેય ફાઇલ તરીકે આપતી નથી (તેનું સરનામું blob:થી શરૂ થાય છે) — પ્લેયરને તે ટુકડાઓમાં મળે છે. વીડિયો ચાલતો હોય ત્યારે Media Grabber તે ટુકડા સાચવી રાખે છે અને તમે ડાઉનલોડ કરો ત્યારે તેને અવાજ સાથે જોડી દે છે. આ માટે દરેક પેજ લોડ થતી વખતે તેમાં એક નાની સ્ક્રિપ્ટ ઉમેરાય છે અને રેકોર્ડિંગ ટૅબની મેમરીમાં રખાય છે. પેજ ફરીથી લોડ કર્યા પછી લાગુ થાય છે."
+  },
+  "captureNoteShort": {
+    "message": "ફાઇલ વિનાના વીડિયો (blob:) માટે. પેજ ફરીથી લોડ કર્યા પછી લાગુ થાય છે."
+  },
+  "settingsA11y": {
+    "message": "ઍક્સેસિબિલિટી"
+  },
+  "a11yScaleLabel": {
+    "message": "ઇન્ટરફેસનું કદ"
+  },
+  "a11yContrastLabel": {
+    "message": "ઉચ્ચ કૉન્ટ્રાસ્ટ"
+  },
+  "a11yContrastDesc": {
+    "message": "વધુ સ્પષ્ટ ટેક્સ્ટ અને બૉર્ડર."
+  },
+  "a11yMotionLabel": {
+    "message": "મોશન ઘટાડો"
+  },
+  "a11yMotionDesc": {
+    "message": "ઍનિમેશન કે સ્મૂધ સ્ક્રોલિંગ નહીં."
+  },
+  "a11yTargetsLabel": {
+    "message": "મોટાં બટન અને પંક્તિઓ"
+  },
+  "a11yTargetsDesc": {
+    "message": "માઉસ કે આંગળીથી દબાવવું સરળ."
+  },
+  "tourAgainButton": {
+    "message": "વેલકમ ટૂર ફરીથી બતાવો"
+  },
+  "closeTitle": {
+    "message": "બંધ કરો"
+  },
+  "welcomeTitle": {
+    "message": "Media Grabberમાં સ્વાગત છે"
+  },
+  "welcomeText": {
+    "message": "પહેલા, તેને તમારી સગવડ મુજબ ગોઠવો. તમે આ ગમે ત્યારે સેટિંગમાં બદલી શકો છો."
+  },
+  "tourFiltersTitle": {
+    "message": "જે દેખાય છે તેને ફિલ્ટર કરો"
+  },
+  "tourFiltersText": {
+    "message": "બધા મીડિયા, છબીઓ અને વીડિયો વચ્ચે સ્વિચ કરો. નીચે, કદ મુજબ બહુ નાની કે બહુ મોટી આઇટમ છુપાવો."
+  },
+  "tourTableTitle": {
+    "message": "શું સાચવવું તે પસંદ કરો"
+  },
+  "tourTableText": {
+    "message": "પંક્તિ પર ક્લિક કરીને તેને પસંદ કરો કે નાપસંદ કરો, રેંજ માટે Shift+ક્લિક કરો, એકથી વધુ માટે પંક્તિઓ પર ખેંચો. ડબલ-ક્લિકથી પ્રીવ્યૂ ખૂલે છે, રાઇટ-ક્લિકથી વધુ ક્રિયાઓ દેખાય છે. પંક્તિ પર કર્સર લઈ જવાથી તે પેજ પર હાઇલાઇટ થાય છે."
+  },
+  "tourDownloadTitle": {
+    "message": "ડાઉનલોડ કરો"
+  },
+  "tourDownloadText": {
+    "message": "પસંદ કરેલું બધું સાચવે છે. કીબોર્ડ શૉર્ટકટ આ વિન્ડો ખોલ્યા વિના એ જ કામ કરે છે."
+  },
+  "tourToolbarTitle": {
+    "message": "ટૂલબાર"
+  },
+  "tourToolbarText": {
+    "message": "સાઇડ પૅનલમાં ખોલો, થીમ બદલો, સેટિંગ ખોલો (ફાઇલો ક્યાં સચવાય છે, સ્ટ્રીમ વીડિયોનું રેકોર્ડિંગ, ઍક્સેસિબિલિટી) અને પેજ ફરીથી સ્કૅન કરો."
+  },
+  "tourNext": {
+    "message": "આગળ"
+  },
+  "tourBack": {
+    "message": "પાછળ"
+  },
+  "tourDone": {
+    "message": "થઈ ગયું"
+  },
+  "tourSkip": {
+    "message": "ટૂર છોડો"
+  },
+  "tourStart": {
+    "message": "ચાલુ રાખો"
+  },
+  "tourStep": {
+    "message": "$TOTAL$માંથી $N$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

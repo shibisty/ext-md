@@ -75,7 +75,7 @@
 
     <footer class="footer">
       <button id="downloadBtn" class="primary-btn" disabled>—</button>
-      <p id="statusLine" class="status-line"></p>
+      <p id="statusLine" class="status-line" role="status" aria-live="polite"></p>
     </footer>
   </div>
 
@@ -85,9 +85,6 @@
         <h3 data-i18n="settingsLanguage">Language</h3>
         <select id="langSelect">
           <option value="auto" data-i18n="langAuto">System</option>
-          <option value="ru">Русский</option>
-          <option value="en">English</option>
-          <option value="uk">Українська</option>
         </select>
       </section>
 
@@ -161,12 +158,18 @@
         <button id="clearCacheBtn" class="secondary-btn" data-i18n="clearCacheButton">Clear saved selections</button>
       </section>
 
+      <section class="s-section">
+        <h3 data-i18n="settingsA11y">Accessibility</h3>
+        <div id="a11yControls"></div>
+        <button id="tourBtn" class="secondary-btn" data-i18n="tourAgainButton">Show the welcome tour again</button>
+      </section>
+
       <p id="savedNote" class="saved-note"></p>
     </div>
   </div>
 
-  <div class="lightbox hidden" id="lightbox">
-    <button class="lightbox-close" id="lightboxClose">✕</button>
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxClose" data-i18n-title="closeTitle">✕</button>
     <div class="lightbox-content" id="lightboxContent"></div>
   </div>
 

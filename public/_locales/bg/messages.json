@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – запазване на изображения и видео"
+  },
+  "appDesc": {
+    "message": "Намира всички изображения и видеоклипове на страницата и ви позволява да изтеглите избраните."
+  },
+  "tabAll": {
+    "message": "Всички"
+  },
+  "tabImages": {
+    "message": "Изображения"
+  },
+  "tabVideos": {
+    "message": "Видео"
+  },
+  "refreshTitle": {
+    "message": "Повторно сканиране на страницата"
+  },
+  "themeToggleTitle": {
+    "message": "Смяна на темата"
+  },
+  "selectAllTitle": {
+    "message": "Избиране/отмяна на всички"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+щракване или плъзгане – избор на няколко"
+  },
+  "colPicture": {
+    "message": "Изображение"
+  },
+  "colSize": {
+    "message": "Размер"
+  },
+  "colFormat": {
+    "message": "Формат"
+  },
+  "selectedLabel": {
+    "message": "Избрани: $SELECTED$ от $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Страницата се сканира…"
+  },
+  "emptyDefault": {
+    "message": "На тази страница не са намерени изображения или видеоклипове."
+  },
+  "emptyUnavailable": {
+    "message": "Тази страница не може да бъде сканирана."
+  },
+  "scanFailed": {
+    "message": "Страницата не можа да бъде сканирана."
+  },
+  "scanErrorPrefix": {
+    "message": "Грешка при сканиране: "
+  },
+  "noActiveTab": {
+    "message": "Активният раздел не можа да бъде открит."
+  },
+  "askSaveLocation": {
+    "message": "Запитване къде да се запази всеки файл"
+  },
+  "downloadButton": {
+    "message": "Изтегляне на избраните ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Изтегляне на файлове: $COUNT$…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Изтеглянето не можа да започне."
+  },
+  "statusSuccess": {
+    "message": "Готово. Брой файлове, запазени в Downloads/MediaGrabber: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Запазени: $OK$, неуспешни: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Грешка: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Отваряне в страничния панел"
+  },
+  "openSettingsTitle": {
+    "message": "Настройки"
+  },
+  "sizeFrom": {
+    "message": "От, px"
+  },
+  "sizeTo": {
+    "message": "До, px"
+  },
+  "sizeFilterClear": {
+    "message": "Нулиране"
+  },
+  "expandTitle": {
+    "message": "Отваряне в по-голям размер"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Незабавно изтегляне на всички намерени/избрани файлове"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – настройки"
+  },
+  "settingsLanguage": {
+    "message": "Език"
+  },
+  "langAuto": {
+    "message": "Системен (езикът на браузъра)"
+  },
+  "settingsTheme": {
+    "message": "Тема"
+  },
+  "themeSystem": {
+    "message": "Системна (по подразбиране)"
+  },
+  "themeLight": {
+    "message": "Светла"
+  },
+  "themeDark": {
+    "message": "Тъмна"
+  },
+  "settingsDownload": {
+    "message": "Къде се запазват файловете"
+  },
+  "modeDownloadsTitle": {
+    "message": "Папка „Изтегляния“"
+  },
+  "modeDownloadsDesc": {
+    "message": "Всеки файл отива в Downloads/<папка>/<сайт>/… Никога не се показва диалогов прозорец."
+  },
+  "subfolderLabel": {
+    "message": "Име на подпапката:"
+  },
+  "modeZipTitle": {
+    "message": "Един архив .zip"
+  },
+  "modeZipDesc": {
+    "message": "Всички избрани файлове се пакетират в един .zip и се изтеглят наведнъж."
+  },
+  "modeDirTitle": {
+    "message": "Избрана от мен папка (пита се веднъж)"
+  },
+  "modeDirDesc": {
+    "message": "Изберете папка веднъж – след това всяко изтегляне се записва направо в нея, без повторни диалогови прозорци."
+  },
+  "pickDirButton": {
+    "message": "Избор на папка…"
+  },
+  "clearDirButton": {
+    "message": "Забравяне на папката"
+  },
+  "dirUnsupportedNote": {
+    "message": "Този режим изисква браузър, базиран на Chromium (Chrome/Edge) – тук не е наличен."
+  },
+  "noFolderChosen": {
+    "message": "Все още няма избрана папка"
+  },
+  "settingsHotkey": {
+    "message": "Клавишна комбинация"
+  },
+  "changeHotkeyButton": {
+    "message": "Промяна…"
+  },
+  "hotkeyNotSet": {
+    "message": "не е зададена"
+  },
+  "hotkeyNote": {
+    "message": "Изтегля всичко избрано в момента (или всичко намерено при първото сканиране), без да отваря изскачащия прозорец – освен когато е активен режимът с избор на папка."
+  },
+  "settingsCache": {
+    "message": "Запомняне на избора по страници"
+  },
+  "clearCacheButton": {
+    "message": "Изчистване на запазените избори"
+  },
+  "cacheNote": {
+    "message": "Media Grabber запомня кои отметки сте оставили поставени или махнати за всеки точен URL адрес на страница и ги възстановява при следващото ѝ отваряне."
+  },
+  "savedText": {
+    "message": "Запазено"
+  },
+  "ctxSaveThis": {
+    "message": "Запазване на това"
+  },
+  "ctxSelectOnly": {
+    "message": "Избиране само на това"
+  },
+  "ctxOpenLarge": {
+    "message": "Отваряне в по-голям размер"
+  },
+  "ctxOpenTab": {
+    "message": "Отваряне в нов раздел"
+  },
+  "ctxCopyLink": {
+    "message": "Копиране на връзката"
+  },
+  "ctxLinkCopied": {
+    "message": "Връзката е копирана"
+  },
+  "statusStreamWarning": {
+    "message": "Запазени: $OK$, потоци без запис: $STREAMFAILED$. Поточното видео се записва, докато се възпроизвежда – презаредете страницата, пуснете видеото и изтеглете отново.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Поточно видео, от което все още няма запис. Презаредете страницата и пуснете видеото – запазва се това, което плейърът е заредил."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Няма визуализация: потокът не е записан или файлът е твърде голям, за да се покаже тук. Показва се последният заснет кадър."
+  },
+  "ctrlHint": {
+    "message": "Щракване – избор/отмяна, Shift+щракване – диапазон, плъзгане – няколко"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Без никакви диалогови прозорци."
+  },
+  "modeZipDescShort": {
+    "message": "Един архив, едно изтегляне."
+  },
+  "modeDirDescShort": {
+    "message": "Пита веднъж, после вече не."
+  },
+  "permNeeded": {
+    "message": "Firefox все още не е дал на Media Grabber достъп до уебсайтовете – без него не могат да се четат външни CSS файлове и мултимедия от други сайтове."
+  },
+  "permGrant": {
+    "message": "Разрешаване"
+  },
+  "captureHint": {
+    "message": "Записано: $DONE$ от $TOTAL$. Запазва се само частта, която плейърът е заредил – пуснете или превъртете видеото до края, след което натиснете ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Записано досега: $DONE$ (предаване на живо или неизвестна дължина). Натиснете ⟳, за да обновите.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Записът е спрян: достигнат е лимитът на паметта за един раздел (2 GB)."
+  },
+  "drmHint": {
+    "message": "Видео, защитено с DRM – не може да бъде запазено."
+  },
+  "settingsCapture": {
+    "message": "Поточно видео"
+  },
+  "captureToggleLabel": {
+    "message": "Записване на поточно видео"
+  },
+  "captureNote": {
+    "message": "Някои сайтове изобщо не предоставят видеото като файл (адресът му започва с blob:) – плейърът го получава на части. Media Grabber пази тези части, докато видеото се възпроизвежда, и при изтегляне ги обединява заедно със звука. За целта към всяка страница при зареждането ѝ се добавя малък скрипт, а записът се пази в паметта на раздела. Влиза в сила след презареждане на страницата."
+  },
+  "captureNoteShort": {
+    "message": "За видео без файл (blob:). Прилага се след презареждане на страницата."
+  },
+  "settingsA11y": {
+    "message": "Достъпност"
+  },
+  "a11yScaleLabel": {
+    "message": "Размер на интерфейса"
+  },
+  "a11yContrastLabel": {
+    "message": "Висок контраст"
+  },
+  "a11yContrastDesc": {
+    "message": "По-отчетливи текст и рамки."
+  },
+  "a11yMotionLabel": {
+    "message": "Намаляване на движението"
+  },
+  "a11yMotionDesc": {
+    "message": "Без анимации и плавно превъртане."
+  },
+  "a11yTargetsLabel": {
+    "message": "По-големи бутони и редове"
+  },
+  "a11yTargetsDesc": {
+    "message": "По-лесно се уцелват с мишка или пръст."
+  },
+  "tourAgainButton": {
+    "message": "Показване на началната обиколка отново"
+  },
+  "closeTitle": {
+    "message": "Затваряне"
+  },
+  "welcomeTitle": {
+    "message": "Добре дошли в Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Първо настройте всичко така, че да ви е удобно. Можете да промените това по всяко време в „Настройки“."
+  },
+  "tourFiltersTitle": {
+    "message": "Филтриране на показаното"
+  },
+  "tourFiltersText": {
+    "message": "Превключвайте между всички медийни файлове, изображения и видеоклипове. По-долу можете да скриете по размер твърде малките или твърде големите."
+  },
+  "tourTableTitle": {
+    "message": "Изберете какво да запазите"
+  },
+  "tourTableText": {
+    "message": "Щракнете върху ред, за да поставите или махнете отметката, Shift+щракване избира диапазон, а плъзгане през редовете – няколко наведнъж. Двойното щракване отваря визуализация, а щракването с десния бутон показва още действия. При посочване на ред елементът се очертава на страницата."
+  },
+  "tourDownloadTitle": {
+    "message": "Изтегляне"
+  },
+  "tourDownloadText": {
+    "message": "Запазва всичко, което е отметнато. Клавишната комбинация прави същото, без да отваря този прозорец."
+  },
+  "tourToolbarTitle": {
+    "message": "Лента с инструменти"
+  },
+  "tourToolbarText": {
+    "message": "Отваряне в страничния панел, смяна на темата, отваряне на „Настройки“ (къде се запазват файловете, записване на поточно видео, достъпност) и повторно сканиране на страницата."
+  },
+  "tourNext": {
+    "message": "Напред"
+  },
+  "tourBack": {
+    "message": "Назад"
+  },
+  "tourDone": {
+    "message": "Готово"
+  },
+  "tourSkip": {
+    "message": "Пропускане на обиколката"
+  },
+  "tourStart": {
+    "message": "Продължаване"
+  },
+  "tourStep": {
+    "message": "$N$ от $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

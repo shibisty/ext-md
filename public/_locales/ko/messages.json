@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — 이미지 및 동영상 저장"
+  },
+  "appDesc": {
+    "message": "페이지의 모든 이미지와 동영상을 찾아 선택한 항목을 다운로드할 수 있습니다."
+  },
+  "tabAll": {
+    "message": "전체"
+  },
+  "tabImages": {
+    "message": "이미지"
+  },
+  "tabVideos": {
+    "message": "동영상"
+  },
+  "refreshTitle": {
+    "message": "페이지 다시 스캔"
+  },
+  "themeToggleTitle": {
+    "message": "테마 전환"
+  },
+  "selectAllTitle": {
+    "message": "전체 선택/해제"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+클릭 또는 드래그로 여러 개 선택"
+  },
+  "colPicture": {
+    "message": "이미지"
+  },
+  "colSize": {
+    "message": "크기"
+  },
+  "colFormat": {
+    "message": "형식"
+  },
+  "selectedLabel": {
+    "message": "선택됨: $TOTAL$개 중 $SELECTED$개",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "페이지 스캔 중…"
+  },
+  "emptyDefault": {
+    "message": "이 페이지에서 이미지나 동영상을 찾지 못했습니다."
+  },
+  "emptyUnavailable": {
+    "message": "이 페이지는 스캔할 수 없습니다."
+  },
+  "scanFailed": {
+    "message": "페이지를 스캔하지 못했습니다."
+  },
+  "scanErrorPrefix": {
+    "message": "스캔 오류: "
+  },
+  "noActiveTab": {
+    "message": "활성 탭을 확인하지 못했습니다."
+  },
+  "askSaveLocation": {
+    "message": "파일마다 저장 위치 확인"
+  },
+  "downloadButton": {
+    "message": "선택 항목 다운로드($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "파일 $COUNT$개 다운로드 중…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "다운로드를 시작하지 못했습니다."
+  },
+  "statusSuccess": {
+    "message": "완료: 파일 $COUNT$개를 Downloads/MediaGrabber에 저장했습니다.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "저장됨: $OK$개, 실패: $FAIL$개.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "오류: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "측면 패널에서 열기"
+  },
+  "openSettingsTitle": {
+    "message": "설정"
+  },
+  "sizeFrom": {
+    "message": "최소, px"
+  },
+  "sizeTo": {
+    "message": "최대, px"
+  },
+  "sizeFilterClear": {
+    "message": "초기화"
+  },
+  "expandTitle": {
+    "message": "크게 보기"
+  },
+  "commandDownloadAllDesc": {
+    "message": "찾은/선택한 파일을 모두 바로 다운로드"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — 설정"
+  },
+  "settingsLanguage": {
+    "message": "언어"
+  },
+  "langAuto": {
+    "message": "시스템(브라우저 언어)"
+  },
+  "settingsTheme": {
+    "message": "테마"
+  },
+  "themeSystem": {
+    "message": "시스템(기본값)"
+  },
+  "themeLight": {
+    "message": "밝게"
+  },
+  "themeDark": {
+    "message": "어둡게"
+  },
+  "settingsDownload": {
+    "message": "파일 저장 위치"
+  },
+  "modeDownloadsTitle": {
+    "message": "다운로드 폴더"
+  },
+  "modeDownloadsDesc": {
+    "message": "모든 파일이 Downloads/<폴더>/<사이트>/…에 저장됩니다. 대화상자는 전혀 표시되지 않습니다."
+  },
+  "subfolderLabel": {
+    "message": "하위 폴더 이름:"
+  },
+  "modeZipTitle": {
+    "message": ".zip 압축 파일 하나"
+  },
+  "modeZipDesc": {
+    "message": "선택한 파일을 모두 .zip 하나로 묶어 한 번에 다운로드합니다."
+  },
+  "modeDirTitle": {
+    "message": "직접 선택한 폴더(한 번만 확인)"
+  },
+  "modeDirDesc": {
+    "message": "폴더를 한 번만 선택하면 이후 모든 다운로드가 그 폴더에 바로 저장되며, 대화상자가 다시 표시되지 않습니다."
+  },
+  "pickDirButton": {
+    "message": "폴더 선택…"
+  },
+  "clearDirButton": {
+    "message": "폴더 선택 해제"
+  },
+  "dirUnsupportedNote": {
+    "message": "이 모드는 Chromium 기반 브라우저(Chrome/Edge)가 필요하며, 이 브라우저에서는 사용할 수 없습니다."
+  },
+  "noFolderChosen": {
+    "message": "아직 선택한 폴더가 없습니다"
+  },
+  "settingsHotkey": {
+    "message": "단축키"
+  },
+  "changeHotkeyButton": {
+    "message": "변경…"
+  },
+  "hotkeyNotSet": {
+    "message": "설정 안 됨"
+  },
+  "hotkeyNote": {
+    "message": "팝업을 열지 않고 현재 선택된 항목(첫 스캔 시에는 찾은 항목 전체)을 모두 다운로드합니다. 단, 폴더 선택 모드가 켜져 있으면 예외입니다."
+  },
+  "settingsCache": {
+    "message": "페이지별 선택 기억"
+  },
+  "clearCacheButton": {
+    "message": "저장된 선택 지우기"
+  },
+  "cacheNote": {
+    "message": "Media Grabber는 정확한 페이지 URL별로 체크박스를 켜고 끈 상태를 기억했다가 다음에 그 페이지를 열 때 복원합니다."
+  },
+  "savedText": {
+    "message": "저장됨"
+  },
+  "ctxSaveThis": {
+    "message": "이 항목 저장"
+  },
+  "ctxSelectOnly": {
+    "message": "이 항목만 선택"
+  },
+  "ctxOpenLarge": {
+    "message": "크게 보기"
+  },
+  "ctxOpenTab": {
+    "message": "새 탭에서 열기"
+  },
+  "ctxCopyLink": {
+    "message": "링크 복사"
+  },
+  "ctxLinkCopied": {
+    "message": "링크가 복사됨"
+  },
+  "statusStreamWarning": {
+    "message": "저장됨: $OK$개, 녹화된 내용이 없는 스트림: $STREAMFAILED$개. 스트리밍 동영상은 재생되는 동안 녹화됩니다. 페이지를 새로고침하고 동영상을 재생한 다음 다시 다운로드하세요.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "아직 녹화된 내용이 없는 스트리밍 동영상입니다. 페이지를 새로고침하고 동영상을 재생하세요. 플레이어가 로드한 부분이 저장됩니다."
+  },
+  "streamPreviewUnavailable": {
+    "message": "미리보기 없음: 스트림이 녹화되지 않았거나 파일이 너무 커서 여기에 표시할 수 없습니다. 마지막으로 캡처한 프레임을 표시합니다."
+  },
+  "ctrlHint": {
+    "message": "클릭 — 선택/해제, Shift+클릭 — 범위, 드래그 — 여러 개"
+  },
+  "modeDownloadsDescShort": {
+    "message": "대화상자가 전혀 없습니다."
+  },
+  "modeZipDescShort": {
+    "message": "압축 파일 하나, 다운로드 한 번."
+  },
+  "modeDirDescShort": {
+    "message": "한 번만 묻고 이후에는 묻지 않습니다."
+  },
+  "permNeeded": {
+    "message": "Firefox가 아직 Media Grabber에 웹사이트 액세스 권한을 부여하지 않았습니다. 권한이 없으면 외부 CSS 파일과 다른 사이트의 미디어를 읽을 수 없습니다."
+  },
+  "permGrant": {
+    "message": "허용"
+  },
+  "captureHint": {
+    "message": "$TOTAL$ 중 $DONE$ 녹화됨. 플레이어가 로드한 부분만 저장됩니다. 끝까지 재생하거나 건너뛴 다음 ⟳ 버튼을 누르세요.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "지금까지 $DONE$ 녹화됨(실시간 스트림이거나 길이를 알 수 없음). 업데이트하려면 ⟳ 버튼을 누르세요.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "녹화 중지됨: 탭 하나의 메모리 한도(2GB)에 도달했습니다."
+  },
+  "drmHint": {
+    "message": "DRM으로 보호된 동영상은 저장할 수 없습니다."
+  },
+  "settingsCapture": {
+    "message": "스트리밍 동영상"
+  },
+  "captureToggleLabel": {
+    "message": "스트리밍 동영상 녹화"
+  },
+  "captureNote": {
+    "message": "일부 사이트는 동영상을 파일로 제공하지 않으며(주소가 blob:으로 시작) 플레이어가 조각 단위로 받습니다. Media Grabber는 동영상이 재생되는 동안 이 조각들을 보관했다가 다운로드할 때 소리와 함께 하나로 합칩니다. 이를 위해 모든 페이지가 로드될 때 작은 스크립트가 추가되고, 녹화 내용은 탭의 메모리에 보관됩니다. 페이지를 새로고침한 후에 적용됩니다."
+  },
+  "captureNoteShort": {
+    "message": "파일이 없는 동영상(blob:)용. 페이지를 새로고침하면 적용됩니다."
+  },
+  "settingsA11y": {
+    "message": "접근성"
+  },
+  "a11yScaleLabel": {
+    "message": "인터페이스 크기"
+  },
+  "a11yContrastLabel": {
+    "message": "고대비"
+  },
+  "a11yContrastDesc": {
+    "message": "텍스트와 테두리를 더 뚜렷하게 표시합니다."
+  },
+  "a11yMotionLabel": {
+    "message": "동작 줄이기"
+  },
+  "a11yMotionDesc": {
+    "message": "애니메이션과 부드러운 스크롤을 사용하지 않습니다."
+  },
+  "a11yTargetsLabel": {
+    "message": "버튼과 행 크게"
+  },
+  "a11yTargetsDesc": {
+    "message": "마우스나 손가락으로 누르기 쉬워집니다."
+  },
+  "tourAgainButton": {
+    "message": "시작 둘러보기 다시 보기"
+  },
+  "closeTitle": {
+    "message": "닫기"
+  },
+  "welcomeTitle": {
+    "message": "Media Grabber에 오신 것을 환영합니다"
+  },
+  "welcomeText": {
+    "message": "먼저 사용하기 편하게 설정해 보세요. 설정에서 언제든지 변경할 수 있습니다."
+  },
+  "tourFiltersTitle": {
+    "message": "표시할 항목 필터링"
+  },
+  "tourFiltersText": {
+    "message": "모든 미디어, 이미지, 동영상 간에 전환합니다. 그 아래에서 너무 작거나 큰 항목을 크기 기준으로 숨길 수 있습니다."
+  },
+  "tourTableTitle": {
+    "message": "저장할 항목 선택"
+  },
+  "tourTableText": {
+    "message": "행을 클릭하면 선택하거나 해제하고, Shift+클릭으로 범위를, 행을 드래그해 여러 개를 선택합니다. 더블클릭하면 미리보기가 열리고, 마우스 오른쪽 버튼을 클릭하면 추가 작업이 표시됩니다. 행에 마우스를 올리면 페이지에서 해당 항목에 윤곽선이 표시됩니다."
+  },
+  "tourDownloadTitle": {
+    "message": "다운로드"
+  },
+  "tourDownloadText": {
+    "message": "체크한 항목을 모두 저장합니다. 단축키를 사용하면 이 창을 열지 않고도 같은 작업을 할 수 있습니다."
+  },
+  "tourToolbarTitle": {
+    "message": "툴바"
+  },
+  "tourToolbarText": {
+    "message": "측면 패널에서 열기, 테마 전환, 설정 열기(파일 저장 위치, 스트리밍 동영상 녹화, 접근성), 페이지 다시 스캔을 할 수 있습니다."
+  },
+  "tourNext": {
+    "message": "다음"
+  },
+  "tourBack": {
+    "message": "뒤로"
+  },
+  "tourDone": {
+    "message": "완료"
+  },
+  "tourSkip": {
+    "message": "둘러보기 건너뛰기"
+  },
+  "tourStart": {
+    "message": "계속"
+  },
+  "tourStep": {
+    "message": "$N$/$TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

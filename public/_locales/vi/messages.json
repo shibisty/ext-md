@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — lưu hình ảnh và video"
+  },
+  "appDesc": {
+    "message": "Tìm mọi hình ảnh và video trên trang, cho phép bạn tải xuống những mục đã chọn."
+  },
+  "tabAll": {
+    "message": "Tất cả"
+  },
+  "tabImages": {
+    "message": "Hình ảnh"
+  },
+  "tabVideos": {
+    "message": "Video"
+  },
+  "refreshTitle": {
+    "message": "Quét lại trang"
+  },
+  "themeToggleTitle": {
+    "message": "Đổi chủ đề"
+  },
+  "selectAllTitle": {
+    "message": "Chọn/bỏ chọn tất cả"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+nhấp hoặc kéo để chọn nhiều mục"
+  },
+  "colPicture": {
+    "message": "Hình ảnh"
+  },
+  "colSize": {
+    "message": "Kích thước"
+  },
+  "colFormat": {
+    "message": "Định dạng"
+  },
+  "selectedLabel": {
+    "message": "Đã chọn: $SELECTED$/$TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Đang quét trang…"
+  },
+  "emptyDefault": {
+    "message": "Không tìm thấy hình ảnh hay video nào trên trang này."
+  },
+  "emptyUnavailable": {
+    "message": "Không thể quét trang này."
+  },
+  "scanFailed": {
+    "message": "Không quét được trang."
+  },
+  "scanErrorPrefix": {
+    "message": "Lỗi quét: "
+  },
+  "noActiveTab": {
+    "message": "Không xác định được thẻ đang hoạt động."
+  },
+  "askSaveLocation": {
+    "message": "Hỏi vị trí lưu từng tệp"
+  },
+  "downloadButton": {
+    "message": "Tải xuống mục đã chọn ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Đang tải xuống $COUNT$ tệp…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Không bắt đầu tải xuống được."
+  },
+  "statusSuccess": {
+    "message": "Xong: đã lưu $COUNT$ tệp vào Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Đã lưu: $OK$, lỗi: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Lỗi: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Mở trong bảng điều khiển bên"
+  },
+  "openSettingsTitle": {
+    "message": "Cài đặt"
+  },
+  "sizeFrom": {
+    "message": "Từ, px"
+  },
+  "sizeTo": {
+    "message": "Đến, px"
+  },
+  "sizeFilterClear": {
+    "message": "Đặt lại"
+  },
+  "expandTitle": {
+    "message": "Mở lớn hơn"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Tải xuống ngay tất cả tệp tìm thấy/đã chọn"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — Cài đặt"
+  },
+  "settingsLanguage": {
+    "message": "Ngôn ngữ"
+  },
+  "langAuto": {
+    "message": "Hệ thống (ngôn ngữ trình duyệt)"
+  },
+  "settingsTheme": {
+    "message": "Chủ đề"
+  },
+  "themeSystem": {
+    "message": "Hệ thống (mặc định)"
+  },
+  "themeLight": {
+    "message": "Sáng"
+  },
+  "themeDark": {
+    "message": "Tối"
+  },
+  "settingsDownload": {
+    "message": "Nơi lưu tệp"
+  },
+  "modeDownloadsTitle": {
+    "message": "Thư mục Tải xuống"
+  },
+  "modeDownloadsDesc": {
+    "message": "Mọi tệp được lưu vào Downloads/<thư mục>/<trang web>/… Không bao giờ hiện hộp thoại."
+  },
+  "subfolderLabel": {
+    "message": "Tên thư mục con:"
+  },
+  "modeZipTitle": {
+    "message": "Một tệp nén .zip"
+  },
+  "modeZipDesc": {
+    "message": "Tất cả tệp đã chọn được gói vào một tệp .zip và tải xuống một lần."
+  },
+  "modeDirTitle": {
+    "message": "Thư mục do tôi chọn (chỉ hỏi một lần)"
+  },
+  "modeDirDesc": {
+    "message": "Chọn thư mục một lần — sau đó mọi lượt tải xuống đều được ghi thẳng vào đó, không hiện lại hộp thoại."
+  },
+  "pickDirButton": {
+    "message": "Chọn thư mục…"
+  },
+  "clearDirButton": {
+    "message": "Quên thư mục"
+  },
+  "dirUnsupportedNote": {
+    "message": "Chế độ này cần trình duyệt dựa trên Chromium (Chrome/Edge) — không dùng được ở đây."
+  },
+  "noFolderChosen": {
+    "message": "Chưa chọn thư mục"
+  },
+  "settingsHotkey": {
+    "message": "Phím tắt"
+  },
+  "changeHotkeyButton": {
+    "message": "Thay đổi…"
+  },
+  "hotkeyNotSet": {
+    "message": "chưa đặt"
+  },
+  "hotkeyNote": {
+    "message": "Tải xuống mọi mục đang được chọn (hoặc tất cả mục tìm thấy ở lần quét đầu tiên) mà không cần mở cửa sổ bật lên, trừ khi đang bật chế độ chọn thư mục."
+  },
+  "settingsCache": {
+    "message": "Ghi nhớ lựa chọn theo từng trang"
+  },
+  "clearCacheButton": {
+    "message": "Xóa các lựa chọn đã lưu"
+  },
+  "cacheNote": {
+    "message": "Media Grabber ghi nhớ những hộp kiểm bạn đã bật/tắt cho từng URL chính xác của trang và khôi phục chúng vào lần tới bạn mở trang đó."
+  },
+  "savedText": {
+    "message": "Đã lưu"
+  },
+  "ctxSaveThis": {
+    "message": "Lưu mục này"
+  },
+  "ctxSelectOnly": {
+    "message": "Chỉ chọn mục này"
+  },
+  "ctxOpenLarge": {
+    "message": "Mở lớn hơn"
+  },
+  "ctxOpenTab": {
+    "message": "Mở trong thẻ mới"
+  },
+  "ctxCopyLink": {
+    "message": "Sao chép liên kết"
+  },
+  "ctxLinkCopied": {
+    "message": "Đã sao chép liên kết"
+  },
+  "statusStreamWarning": {
+    "message": "Đã lưu: $OK$, luồng chưa ghi được gì: $STREAMFAILED$. Video phát trực tuyến chỉ được ghi trong khi phát — hãy tải lại trang, phát video rồi tải xuống lại.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Video phát trực tuyến chưa được ghi. Hãy tải lại trang và phát video — trình phát tải được phần nào thì phần đó được lưu."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Không có bản xem trước: luồng chưa được ghi hoặc tệp quá lớn để hiển thị ở đây. Đang hiển thị khung hình cuối cùng đã chụp."
+  },
+  "ctrlHint": {
+    "message": "Nhấp — chọn/bỏ chọn, Shift+nhấp — chọn dải, kéo — chọn nhiều mục"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Không có hộp thoại nào."
+  },
+  "modeZipDescShort": {
+    "message": "Một tệp nén, một lần tải xuống."
+  },
+  "modeDirDescShort": {
+    "message": "Hỏi một lần, sau đó không hỏi nữa."
+  },
+  "permNeeded": {
+    "message": "Firefox chưa cấp cho Media Grabber quyền truy cập các trang web — nếu không có quyền này thì không đọc được tệp CSS bên ngoài và nội dung đa phương tiện từ trang web khác."
+  },
+  "permGrant": {
+    "message": "Cho phép"
+  },
+  "captureHint": {
+    "message": "Đã ghi $DONE$ trên $TOTAL$. Chỉ phần trình phát đã tải mới được lưu — hãy phát hoặc tua đến hết video rồi nhấn ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Đã ghi được $DONE$ (phát trực tiếp hoặc không rõ thời lượng). Nhấn ⟳ để cập nhật.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Đã dừng ghi: đã đạt giới hạn bộ nhớ cho một thẻ (2 GB)."
+  },
+  "drmHint": {
+    "message": "Video được bảo vệ bằng DRM — không thể lưu."
+  },
+  "settingsCapture": {
+    "message": "Video phát trực tuyến"
+  },
+  "captureToggleLabel": {
+    "message": "Ghi video phát trực tuyến"
+  },
+  "captureNote": {
+    "message": "Một số trang web không cung cấp video dưới dạng tệp (địa chỉ bắt đầu bằng blob:) — trình phát nhận video theo từng đoạn. Media Grabber giữ lại các đoạn đó trong khi video phát và ghép chúng lại, kèm âm thanh, khi bạn tải xuống. Để làm vậy, một tập lệnh nhỏ được thêm vào mọi trang khi trang tải, còn bản ghi được giữ trong bộ nhớ của thẻ. Có hiệu lực sau khi tải lại trang."
+  },
+  "captureNoteShort": {
+    "message": "Dành cho video không có tệp (blob:). Áp dụng sau khi tải lại trang."
+  },
+  "settingsA11y": {
+    "message": "Trợ năng"
+  },
+  "a11yScaleLabel": {
+    "message": "Kích thước giao diện"
+  },
+  "a11yContrastLabel": {
+    "message": "Độ tương phản cao"
+  },
+  "a11yContrastDesc": {
+    "message": "Chữ và đường viền rõ nét hơn."
+  },
+  "a11yMotionLabel": {
+    "message": "Giảm chuyển động"
+  },
+  "a11yMotionDesc": {
+    "message": "Không có hiệu ứng động hay cuộn mượt."
+  },
+  "a11yTargetsLabel": {
+    "message": "Nút và hàng lớn hơn"
+  },
+  "a11yTargetsDesc": {
+    "message": "Dễ bấm hơn bằng chuột hoặc ngón tay."
+  },
+  "tourAgainButton": {
+    "message": "Xem lại phần hướng dẫn chào mừng"
+  },
+  "closeTitle": {
+    "message": "Đóng"
+  },
+  "welcomeTitle": {
+    "message": "Chào mừng bạn đến với Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Trước tiên, hãy điều chỉnh sao cho dễ dùng với bạn. Bạn có thể thay đổi các mục này bất cứ lúc nào trong phần Cài đặt."
+  },
+  "tourFiltersTitle": {
+    "message": "Lọc nội dung hiển thị"
+  },
+  "tourFiltersText": {
+    "message": "Chuyển giữa tất cả nội dung, hình ảnh và video. Bên dưới, ẩn những mục quá nhỏ hoặc quá lớn theo kích thước."
+  },
+  "tourTableTitle": {
+    "message": "Chọn mục cần lưu"
+  },
+  "tourTableText": {
+    "message": "Nhấp vào một hàng để đánh dấu hoặc bỏ đánh dấu, Shift+nhấp để chọn một dải, kéo qua các hàng để chọn nhiều mục. Nhấp đúp để mở bản xem trước, nhấp chuột phải để xem thêm thao tác. Khi di chuột qua một hàng, mục đó được viền nổi bật trên trang."
+  },
+  "tourDownloadTitle": {
+    "message": "Tải xuống"
+  },
+  "tourDownloadText": {
+    "message": "Lưu mọi mục đã đánh dấu. Phím tắt cũng làm như vậy mà không cần mở cửa sổ này."
+  },
+  "tourToolbarTitle": {
+    "message": "Thanh công cụ"
+  },
+  "tourToolbarText": {
+    "message": "Mở trong bảng điều khiển bên, đổi chủ đề, mở Cài đặt (nơi lưu tệp, ghi video phát trực tuyến, trợ năng) và quét lại trang."
+  },
+  "tourNext": {
+    "message": "Tiếp"
+  },
+  "tourBack": {
+    "message": "Quay lại"
+  },
+  "tourDone": {
+    "message": "Xong"
+  },
+  "tourSkip": {
+    "message": "Bỏ qua hướng dẫn"
+  },
+  "tourStart": {
+    "message": "Tiếp tục"
+  },
+  "tourStep": {
+    "message": "$N$/$TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

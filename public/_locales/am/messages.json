@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — ምስሎችን እና ቪዲዮዎችን ያስቀምጡ"
+  },
+  "appDesc": {
+    "message": "በገጹ ላይ ያሉትን ምስሎች እና ቪዲዮዎች ሁሉ ያገኛል፤ የመረጧቸውንም እንዲያወርዱ ያስችልዎታል።"
+  },
+  "tabAll": {
+    "message": "ሁሉም"
+  },
+  "tabImages": {
+    "message": "ምስሎች"
+  },
+  "tabVideos": {
+    "message": "ቪዲዮዎች"
+  },
+  "refreshTitle": {
+    "message": "ገጹን እንደገና ቃኝ"
+  },
+  "themeToggleTitle": {
+    "message": "ገጽታ ቀይር"
+  },
+  "selectAllTitle": {
+    "message": "ሁሉንም ምረጥ/አትምረጥ"
+  },
+  "shiftHint": {
+    "message": "ብዙ ለመምረጥ Shift/Ctrl+ጠቅ ያድርጉ ወይም ይጎትቱ"
+  },
+  "colPicture": {
+    "message": "ምስል"
+  },
+  "colSize": {
+    "message": "መጠን"
+  },
+  "colFormat": {
+    "message": "ቅርጸት"
+  },
+  "selectedLabel": {
+    "message": "ከ$TOTAL$ ውስጥ $SELECTED$ ተመርጠዋል",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "ገጹን በመቃኘት ላይ…"
+  },
+  "emptyDefault": {
+    "message": "በዚህ ገጽ ላይ ምንም ምስል ወይም ቪዲዮ አልተገኘም።"
+  },
+  "emptyUnavailable": {
+    "message": "ይህን ገጽ መቃኘት አይቻልም።"
+  },
+  "scanFailed": {
+    "message": "ገጹን መቃኘት አልተቻለም።"
+  },
+  "scanErrorPrefix": {
+    "message": "የቅኝት ስህተት: "
+  },
+  "noActiveTab": {
+    "message": "ገባሪውን ትር ማወቅ አልተቻለም።"
+  },
+  "askSaveLocation": {
+    "message": "እያንዳንዱ ፋይል የት እንደሚቀመጥ ጠይቅ"
+  },
+  "downloadButton": {
+    "message": "የተመረጡትን አውርድ ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "$COUNT$ ፋይል(ሎች) በመውረድ ላይ…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "ማውረዱን መጀመር አልተቻለም።"
+  },
+  "statusSuccess": {
+    "message": "ተከናውኗል: $COUNT$ ፋይል(ሎች) ወደ Downloads/MediaGrabber ተቀምጠዋል።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "የተቀመጡ: $OK$፣ ያልተሳኩ: $FAIL$።",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "ስህተት: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "በጎን ፓነል ክፈት"
+  },
+  "openSettingsTitle": {
+    "message": "ቅንብሮች"
+  },
+  "sizeFrom": {
+    "message": "ከ፣ px"
+  },
+  "sizeTo": {
+    "message": "እስከ፣ px"
+  },
+  "sizeFilterClear": {
+    "message": "ዳግም አስጀምር"
+  },
+  "expandTitle": {
+    "message": "በትልቁ ክፈት"
+  },
+  "commandDownloadAllDesc": {
+    "message": "የተገኙትን/የተመረጡትን ፋይሎች ሁሉ ወዲያውኑ አውርድ"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — ቅንብሮች"
+  },
+  "settingsLanguage": {
+    "message": "ቋንቋ"
+  },
+  "langAuto": {
+    "message": "የሥርዓት (የአሳሹ ቋንቋ)"
+  },
+  "settingsTheme": {
+    "message": "ገጽታ"
+  },
+  "themeSystem": {
+    "message": "የሥርዓት (ነባሪ)"
+  },
+  "themeLight": {
+    "message": "ብሩህ"
+  },
+  "themeDark": {
+    "message": "ጨለማ"
+  },
+  "settingsDownload": {
+    "message": "ፋይሎች የሚቀመጡበት ቦታ"
+  },
+  "modeDownloadsTitle": {
+    "message": "የውርዶች አቃፊ"
+  },
+  "modeDownloadsDesc": {
+    "message": "እያንዳንዱ ፋይል ወደ Downloads/<አቃፊ>/<ጣቢያ>/… ይገባል። ምንም መገናኛ ፈጽሞ አይታይም።"
+  },
+  "subfolderLabel": {
+    "message": "የንዑስ አቃፊ ስም:"
+  },
+  "modeZipTitle": {
+    "message": "አንድ .zip ማህደር"
+  },
+  "modeZipDesc": {
+    "message": "የተመረጡት ፋይሎች ሁሉ በአንድ .zip ውስጥ ተጠቃለው በአንድ ጊዜ ይወርዳሉ።"
+  },
+  "modeDirTitle": {
+    "message": "እኔ የምመርጠው አቃፊ (አንድ ጊዜ ይጠየቃል)"
+  },
+  "modeDirDesc": {
+    "message": "አቃፊ አንድ ጊዜ ይምረጡ — ከዚያ በኋላ እያንዳንዱ ውርድ በቀጥታ እዚያ ይቀመጣል፤ ተደጋጋሚ መገናኛዎች አይኖሩም።"
+  },
+  "pickDirButton": {
+    "message": "አቃፊ ምረጥ…"
+  },
+  "clearDirButton": {
+    "message": "አቃፊውን እርሳ"
+  },
+  "dirUnsupportedNote": {
+    "message": "ይህ ሁነታ በChromium ላይ የተመሠረተ አሳሽ (Chrome/Edge) ይፈልጋል — እዚህ አይገኝም።"
+  },
+  "noFolderChosen": {
+    "message": "እስካሁን ምንም አቃፊ አልተመረጠም"
+  },
+  "settingsHotkey": {
+    "message": "የቁልፍ ሰሌዳ አቋራጭ"
+  },
+  "changeHotkeyButton": {
+    "message": "ቀይር…"
+  },
+  "hotkeyNotSet": {
+    "message": "አልተቀናበረም"
+  },
+  "hotkeyNote": {
+    "message": "የአቃፊ መምረጫ ሁነታ ገባሪ ካልሆነ በስተቀር፣ ብቅ-ባዩን ሳይከፍት አሁን የተመረጡትን ሁሉ (ወይም በመጀመሪያ ቅኝት የተገኙትን ሁሉ) ያወርዳል።"
+  },
+  "settingsCache": {
+    "message": "የየገጹ ምርጫ ማስታወሻ"
+  },
+  "clearCacheButton": {
+    "message": "የተቀመጡ ምርጫዎችን አጽዳ"
+  },
+  "cacheNote": {
+    "message": "Media Grabber ለእያንዳንዱ ትክክለኛ የገጽ URL የትኞቹን አመልካች ሳጥኖች እንደመረጡ ወይም እንዳልመረጡ ያስታውሳል፤ ገጹን በሚቀጥለው ጊዜ ሲከፍቱም ይመልሳቸዋል።"
+  },
+  "savedText": {
+    "message": "ተቀምጧል"
+  },
+  "ctxSaveThis": {
+    "message": "ይህን አስቀምጥ"
+  },
+  "ctxSelectOnly": {
+    "message": "ይህን ብቻ ምረጥ"
+  },
+  "ctxOpenLarge": {
+    "message": "በትልቁ ክፈት"
+  },
+  "ctxOpenTab": {
+    "message": "በአዲስ ትር ክፈት"
+  },
+  "ctxCopyLink": {
+    "message": "አገናኝ ቅዳ"
+  },
+  "ctxLinkCopied": {
+    "message": "አገናኙ ተቀድቷል"
+  },
+  "statusStreamWarning": {
+    "message": "የተቀመጡ: $OK$፣ ምንም ያልተቀረጸባቸው ዥረቶች: $STREAMFAILED$። የዥረት ቪዲዮ የሚቀረጸው በሚጫወትበት ጊዜ ነው — ገጹን ዳግም ይጫኑ፣ ቪዲዮውን ያጫውቱ፣ ከዚያ እንደገና ያውርዱ።",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "እስካሁን ምንም ያልተቀረጸበት የዥረት ቪዲዮ። ገጹን ዳግም ይጫኑ እና ቪዲዮውን ያጫውቱ — የሚቀመጠው ማጫወቻው የጫነው ነው።"
+  },
+  "streamPreviewUnavailable": {
+    "message": "ቅድመ-ዕይታ የለም: ዥረቱ አልተቀረጸም፣ ወይም ፋይሉ እዚህ ለማሳየት በጣም ትልቅ ነው። የመጨረሻው የተያዘ ክፈፍ እየታየ ነው።"
+  },
+  "ctrlHint": {
+    "message": "ጠቅ ማድረግ — መምረጥ/አለመምረጥ፣ Shift+ጠቅ ማድረግ — ክልል፣ መጎተት — ብዙ"
+  },
+  "modeDownloadsDescShort": {
+    "message": "ምንም መገናኛ የለም።"
+  },
+  "modeZipDescShort": {
+    "message": "አንድ ማህደር፣ አንድ ውርድ።"
+  },
+  "modeDirDescShort": {
+    "message": "አንድ ጊዜ ይጠይቃል፣ ከዚያ አይጠይቅም።"
+  },
+  "permNeeded": {
+    "message": "Firefox ለMedia Grabber የድር ጣቢያዎች መዳረሻ ገና አልሰጠም — ያለዚያ ውጫዊ የCSS ፋይሎችን እና የሌሎች ጣቢያዎችን ሚዲያ ማንበብ አይቻልም።"
+  },
+  "permGrant": {
+    "message": "ፍቀድ"
+  },
+  "captureHint": {
+    "message": "ከ$TOTAL$ ውስጥ $DONE$ ተቀርጿል። የሚቀመጠው ማጫወቻው የጫነው ክፍል ብቻ ነው — እስከ መጨረሻው ያጫውቱ ወይም ያሳልፉ፣ ከዚያ ⟳ ይጫኑ።",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "እስካሁን $DONE$ ተቀርጿል (የቀጥታ ስርጭት ወይም ያልታወቀ ርዝመት)። ለማዘመን ⟳ ይጫኑ።",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "ቀረጻው ቆሟል: የአንድ ትር የማህደረ ትውስታ ገደብ (2 ጊባ) ላይ ተደርሷል።"
+  },
+  "drmHint": {
+    "message": "በDRM የተጠበቀ ቪዲዮ — ሊቀመጥ አይችልም።"
+  },
+  "settingsCapture": {
+    "message": "የዥረት ቪዲዮ"
+  },
+  "captureToggleLabel": {
+    "message": "የዥረት ቪዲዮ ቅረጽ"
+  },
+  "captureNote": {
+    "message": "አንዳንድ ጣቢያዎች ቪዲዮውን እንደ ፋይል አይሰጡም (አድራሻው በ blob: ይጀምራል) — ማጫወቻው በቁርጥራጮች ይቀበለዋል። Media Grabber ቪዲዮው በሚጫወትበት ጊዜ እነዚህን ቁርጥራጮች ይይዛል፤ ሲያወርዱም ከድምፅ ጋር ያገጣጥማቸዋል። ለዚህም እያንዳንዱ ገጽ ሲጫን ትንሽ ስክሪፕት ይታከልበታል፤ ቀረጻውም በትሩ ማህደረ ትውስታ ውስጥ ይቀመጣል። ገጹ ዳግም ከተጫነ በኋላ ተግባራዊ ይሆናል።"
+  },
+  "captureNoteShort": {
+    "message": "ፋይል ለሌላቸው ቪዲዮዎች (blob:)። ገጹ ዳግም ከተጫነ በኋላ ይተገበራል።"
+  },
+  "settingsA11y": {
+    "message": "ተደራሽነት"
+  },
+  "a11yScaleLabel": {
+    "message": "የበይነገጽ መጠን"
+  },
+  "a11yContrastLabel": {
+    "message": "ከፍተኛ ንፅፅር"
+  },
+  "a11yContrastDesc": {
+    "message": "ይበልጥ ጎልተው የሚታዩ ጽሑፍ እና ድንበሮች።"
+  },
+  "a11yMotionLabel": {
+    "message": "እንቅስቃሴን ቀንስ"
+  },
+  "a11yMotionDesc": {
+    "message": "እነማዎች ወይም ለስላሳ ማሸብለል የለም።"
+  },
+  "a11yTargetsLabel": {
+    "message": "ትላልቅ አዝራሮች እና ረድፎች"
+  },
+  "a11yTargetsDesc": {
+    "message": "በመዳፊት ወይም በጣት ለመንካት ይቀላል።"
+  },
+  "tourAgainButton": {
+    "message": "የመግቢያ ጉብኝቱን እንደገና አሳይ"
+  },
+  "closeTitle": {
+    "message": "ዝጋ"
+  },
+  "welcomeTitle": {
+    "message": "እንኳን ወደ Media Grabber በደህና መጡ"
+  },
+  "welcomeText": {
+    "message": "በመጀመሪያ ለአጠቃቀም እንዲመችዎ ያድርጉት። እነዚህን በማንኛውም ጊዜ በቅንብሮች ውስጥ መቀየር ይችላሉ።"
+  },
+  "tourFiltersTitle": {
+    "message": "የሚያዩትን ያጣሩ"
+  },
+  "tourFiltersText": {
+    "message": "በሁሉም ሚዲያ፣ በምስሎች እና በቪዲዮዎች መካከል ይቀያይሩ። ከታች፣ በጣም ትንሽ ወይም በጣም ትልቅ የሆኑትን በመጠን ይደብቁ።"
+  },
+  "tourTableTitle": {
+    "message": "የሚቀመጠውን ይምረጡ"
+  },
+  "tourTableText": {
+    "message": "ረድፍን ለመምረጥ ወይም ምርጫውን ለማንሳት ጠቅ ያድርጉ፣ ለክልል Shift+ጠቅ ያድርጉ፣ ብዙ ለመምረጥ በረድፎች ላይ ይጎትቱ። ሁለቴ ጠቅ ማድረግ ቅድመ-ዕይታ ይከፍታል፣ ቀኝ ጠቅ ማድረግ ተጨማሪ እርምጃዎችን ያሳያል። በረድፍ ላይ ማንዣበብ በገጹ ላይ ያለውን ንጥል ያደምቃል።"
+  },
+  "tourDownloadTitle": {
+    "message": "ማውረድ"
+  },
+  "tourDownloadText": {
+    "message": "ምልክት የተደረገባቸውን ሁሉ ያስቀምጣል። የቁልፍ ሰሌዳ አቋራጩ ይህን መስኮት ሳይከፍት ይህንኑ ያደርጋል።"
+  },
+  "tourToolbarTitle": {
+    "message": "የመሣሪያ አሞሌ"
+  },
+  "tourToolbarText": {
+    "message": "በጎን ፓነል መክፈት፣ ገጽታ መቀየር፣ ቅንብሮችን መክፈት (ፋይሎች የሚቀመጡበት ቦታ፣ የዥረት ቪዲዮ ቀረጻ፣ ተደራሽነት) እና ገጹን እንደገና መቃኘት።"
+  },
+  "tourNext": {
+    "message": "ቀጣይ"
+  },
+  "tourBack": {
+    "message": "ተመለስ"
+  },
+  "tourDone": {
+    "message": "ተከናውኗል"
+  },
+  "tourSkip": {
+    "message": "ጉብኝቱን ዝለል"
+  },
+  "tourStart": {
+    "message": "ቀጥል"
+  },
+  "tourStep": {
+    "message": "$N$ ከ$TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

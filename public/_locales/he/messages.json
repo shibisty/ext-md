@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — שמירת תמונות וסרטונים"
+  },
+  "appDesc": {
+    "message": "מוצא את כל התמונות והסרטונים בדף ומאפשר להוריד את אלה שבחרתם."
+  },
+  "tabAll": {
+    "message": "הכול"
+  },
+  "tabImages": {
+    "message": "תמונות"
+  },
+  "tabVideos": {
+    "message": "סרטונים"
+  },
+  "refreshTitle": {
+    "message": "סריקה חוזרת של הדף"
+  },
+  "themeToggleTitle": {
+    "message": "החלפת ערכת הנושא"
+  },
+  "selectAllTitle": {
+    "message": "בחירת הכול/ביטול הבחירה"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+לחיצה או גרירה לבחירת כמה פריטים"
+  },
+  "colPicture": {
+    "message": "תמונה"
+  },
+  "colSize": {
+    "message": "גודל"
+  },
+  "colFormat": {
+    "message": "פורמט"
+  },
+  "selectedLabel": {
+    "message": "נבחרו: $SELECTED$ מתוך $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "הדף נסרק…"
+  },
+  "emptyDefault": {
+    "message": "לא נמצאו תמונות או סרטונים בדף הזה."
+  },
+  "emptyUnavailable": {
+    "message": "אי אפשר לסרוק את הדף הזה."
+  },
+  "scanFailed": {
+    "message": "לא ניתן היה לסרוק את הדף."
+  },
+  "scanErrorPrefix": {
+    "message": "שגיאת סריקה: "
+  },
+  "noActiveTab": {
+    "message": "לא ניתן היה לזהות את הכרטיסייה הפעילה."
+  },
+  "askSaveLocation": {
+    "message": "לשאול היכן לשמור כל קובץ"
+  },
+  "downloadButton": {
+    "message": "הורדת הנבחרים ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "מתבצעת הורדה של $COUNT$ קבצים…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "לא ניתן היה להתחיל את ההורדה."
+  },
+  "statusSuccess": {
+    "message": "בוצע: $COUNT$ קבצים נשמרו ב־Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "נשמרו: $OK$, נכשלו: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "שגיאה: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "פתיחה בחלונית הצד"
+  },
+  "openSettingsTitle": {
+    "message": "הגדרות"
+  },
+  "sizeFrom": {
+    "message": "מגודל, px"
+  },
+  "sizeTo": {
+    "message": "עד גודל, px"
+  },
+  "sizeFilterClear": {
+    "message": "איפוס"
+  },
+  "expandTitle": {
+    "message": "פתיחה בגדול"
+  },
+  "commandDownloadAllDesc": {
+    "message": "הורדה מיידית של כל הקבצים שנמצאו/נבחרו"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — הגדרות"
+  },
+  "settingsLanguage": {
+    "message": "שפה"
+  },
+  "langAuto": {
+    "message": "מערכת (שפת הדפדפן)"
+  },
+  "settingsTheme": {
+    "message": "ערכת נושא"
+  },
+  "themeSystem": {
+    "message": "מערכת (ברירת מחדל)"
+  },
+  "themeLight": {
+    "message": "בהירה"
+  },
+  "themeDark": {
+    "message": "כהה"
+  },
+  "settingsDownload": {
+    "message": "היכן נשמרים הקבצים"
+  },
+  "modeDownloadsTitle": {
+    "message": "תיקיית ההורדות"
+  },
+  "modeDownloadsDesc": {
+    "message": "כל קובץ נשמר ב־Downloads/<תיקייה>/<אתר>/… אף פעם לא מוצגת תיבת דו־שיח."
+  },
+  "subfolderLabel": {
+    "message": "שם תיקיית המשנה:"
+  },
+  "modeZipTitle": {
+    "message": "ארכיון .zip יחיד"
+  },
+  "modeZipDesc": {
+    "message": "כל הקבצים שנבחרו נארזים לקובץ .zip אחד ומורדים בבת אחת."
+  },
+  "modeDirTitle": {
+    "message": "תיקייה לבחירתי (שאלה חד־פעמית)"
+  },
+  "modeDirDesc": {
+    "message": "בוחרים תיקייה פעם אחת — מכאן והלאה כל הורדה נשמרת ישירות בה, בלי תיבות דו־שיח חוזרות."
+  },
+  "pickDirButton": {
+    "message": "בחירת תיקייה…"
+  },
+  "clearDirButton": {
+    "message": "שכחת התיקייה"
+  },
+  "dirUnsupportedNote": {
+    "message": "המצב הזה דורש דפדפן מבוסס Chromium (Chrome/Edge) — הוא לא זמין כאן."
+  },
+  "noFolderChosen": {
+    "message": "עדיין לא נבחרה תיקייה"
+  },
+  "settingsHotkey": {
+    "message": "מקש קיצור"
+  },
+  "changeHotkeyButton": {
+    "message": "שינוי…"
+  },
+  "hotkeyNotSet": {
+    "message": "לא הוגדר"
+  },
+  "hotkeyNote": {
+    "message": "מוריד את כל מה שנבחר כרגע (או את כל הפריטים שנמצאו, בסריקה הראשונה) בלי לפתוח את החלון הקופץ, אלא אם מצב בחירת התיקייה פעיל."
+  },
+  "settingsCache": {
+    "message": "זיכרון בחירה לכל דף"
+  },
+  "clearCacheButton": {
+    "message": "ניקוי הבחירות השמורות"
+  },
+  "cacheNote": {
+    "message": "Media Grabber זוכר אילו תיבות סימון השארתם מסומנות או לא מסומנות בכל כתובת URL מדויקת של דף, ומשחזר אותן בפעם הבאה שתפתחו את הדף."
+  },
+  "savedText": {
+    "message": "נשמר"
+  },
+  "ctxSaveThis": {
+    "message": "שמירת הפריט הזה"
+  },
+  "ctxSelectOnly": {
+    "message": "בחירת הפריט הזה בלבד"
+  },
+  "ctxOpenLarge": {
+    "message": "פתיחה בגדול"
+  },
+  "ctxOpenTab": {
+    "message": "פתיחה בכרטיסייה חדשה"
+  },
+  "ctxCopyLink": {
+    "message": "העתקת הקישור"
+  },
+  "ctxLinkCopied": {
+    "message": "הקישור הועתק"
+  },
+  "statusStreamWarning": {
+    "message": "נשמרו: $OK$, סטרימים שלא הוקלט מהם דבר: $STREAMFAILED$. וידאו בסטרימינג מוקלט בזמן הניגון — יש לטעון מחדש את הדף, לנגן את הסרטון ולהוריד שוב.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "וידאו בסטרימינג שעדיין לא הוקלט ממנו דבר. יש לטעון מחדש את הדף ולנגן את הסרטון — נשמר מה שהנגן טוען."
+  },
+  "streamPreviewUnavailable": {
+    "message": "אין תצוגה מקדימה: הסטרים לא הוקלט, או שהקובץ גדול מדי להצגה כאן. מוצג הפריים האחרון שנלכד."
+  },
+  "ctrlHint": {
+    "message": "לחיצה — בחירה/ביטול, Shift+לחיצה — טווח, גרירה — כמה פריטים"
+  },
+  "modeDownloadsDescShort": {
+    "message": "בלי תיבות דו־שיח בכלל."
+  },
+  "modeZipDescShort": {
+    "message": "ארכיון אחד, הורדה אחת."
+  },
+  "modeDirDescShort": {
+    "message": "שואל פעם אחת, ואז שקט."
+  },
+  "permNeeded": {
+    "message": "Firefox עדיין לא העניק ל־Media Grabber גישה לאתרים — בלעדיה אי אפשר לקרוא קובצי CSS חיצוניים ומדיה מאתרים אחרים."
+  },
+  "permGrant": {
+    "message": "אישור"
+  },
+  "captureHint": {
+    "message": "הוקלטו $DONE$ מתוך $TOTAL$. נשמר רק החלק שהנגן טען — יש לנגן או לדלג עד הסוף ואז ללחוץ על ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "הוקלטו $DONE$ עד כה (שידור חי או אורך לא ידוע). יש ללחוץ על ⟳ לעדכון.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "ההקלטה נעצרה: הושגה מגבלת הזיכרון לכרטיסייה אחת (2 ג״ב)."
+  },
+  "drmHint": {
+    "message": "סרטון מוגן ב־DRM — אי אפשר לשמור אותו."
+  },
+  "settingsCapture": {
+    "message": "וידאו בסטרימינג"
+  },
+  "captureToggleLabel": {
+    "message": "הקלטת וידאו בסטרימינג"
+  },
+  "captureNote": {
+    "message": "יש אתרים שלא מספקים את הסרטון כקובץ (הכתובת שלו מתחילה ב־blob:) — הנגן מקבל אותו בחלקים. Media Grabber שומר את החלקים האלה בזמן שהסרטון מתנגן ומחבר אותם, עם הקול, בעת ההורדה. לשם כך מתווסף סקריפט קטן לכל דף בזמן הטעינה, וההקלטה נשמרת בזיכרון של הכרטיסייה. השינוי נכנס לתוקף אחרי טעינה מחדש של הדף."
+  },
+  "captureNoteShort": {
+    "message": "לסרטונים ללא קובץ (blob:). חל אחרי טעינה מחדש של הדף."
+  },
+  "settingsA11y": {
+    "message": "נגישות"
+  },
+  "a11yScaleLabel": {
+    "message": "גודל הממשק"
+  },
+  "a11yContrastLabel": {
+    "message": "ניגודיות גבוהה"
+  },
+  "a11yContrastDesc": {
+    "message": "טקסט וגבולות מודגשים יותר."
+  },
+  "a11yMotionLabel": {
+    "message": "הפחתת תנועה"
+  },
+  "a11yMotionDesc": {
+    "message": "בלי אנימציות ובלי גלילה חלקה."
+  },
+  "a11yTargetsLabel": {
+    "message": "לחצנים ושורות גדולים יותר"
+  },
+  "a11yTargetsDesc": {
+    "message": "קל יותר ללחוץ בעכבר או באצבע."
+  },
+  "tourAgainButton": {
+    "message": "הצגת סיור ההיכרות שוב"
+  },
+  "closeTitle": {
+    "message": "סגירה"
+  },
+  "welcomeTitle": {
+    "message": "ברוכים הבאים אל Media Grabber"
+  },
+  "welcomeText": {
+    "message": "קודם כול, כדאי להתאים את הממשק כך שיהיה נוח לשימוש. אפשר לשנות זאת בכל שלב בהגדרות."
+  },
+  "tourFiltersTitle": {
+    "message": "סינון התצוגה"
+  },
+  "tourFiltersText": {
+    "message": "אפשר לעבור בין כל המדיה, תמונות וסרטונים. למטה אפשר להסתיר לפי גודל את מה שקטן מדי או גדול מדי."
+  },
+  "tourTableTitle": {
+    "message": "בחירת מה לשמור"
+  },
+  "tourTableText": {
+    "message": "לחיצה על שורה מסמנת אותה או מבטלת את הסימון, Shift+לחיצה בוחרת טווח, וגרירה על פני שורות בוחרת כמה פריטים. לחיצה כפולה פותחת תצוגה מקדימה, ולחיצה ימנית מציגה פעולות נוספות. ריחוף מעל שורה מדגיש את הפריט בדף."
+  },
+  "tourDownloadTitle": {
+    "message": "הורדה"
+  },
+  "tourDownloadText": {
+    "message": "שומר את כל מה שמסומן. מקש הקיצור עושה אותו דבר בלי לפתוח את החלון הזה."
+  },
+  "tourToolbarTitle": {
+    "message": "סרגל הכלים"
+  },
+  "tourToolbarText": {
+    "message": "פתיחה בחלונית הצד, החלפת ערכת הנושא, פתיחת ההגדרות (היכן נשמרים הקבצים, הקלטת וידאו בסטרימינג, נגישות) וסריקה חוזרת של הדף."
+  },
+  "tourNext": {
+    "message": "הבא"
+  },
+  "tourBack": {
+    "message": "הקודם"
+  },
+  "tourDone": {
+    "message": "סיום"
+  },
+  "tourSkip": {
+    "message": "דילוג על הסיור"
+  },
+  "tourStart": {
+    "message": "המשך"
+  },
+  "tourStep": {
+    "message": "$N$ מתוך $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

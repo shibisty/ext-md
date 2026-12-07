@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – képek és videók mentése"
+  },
+  "appDesc": {
+    "message": "Megkeresi az oldalon található összes képet és videót, és letöltheti közülük a kiválasztottakat."
+  },
+  "tabAll": {
+    "message": "Összes"
+  },
+  "tabImages": {
+    "message": "Képek"
+  },
+  "tabVideos": {
+    "message": "Videók"
+  },
+  "refreshTitle": {
+    "message": "Oldal újbóli beolvasása"
+  },
+  "themeToggleTitle": {
+    "message": "Témaváltás"
+  },
+  "selectAllTitle": {
+    "message": "Összes kijelölése/kijelölés megszüntetése"
+  },
+  "shiftHint": {
+    "message": "Több elem kijelölése: Shift/Ctrl+kattintás vagy húzás"
+  },
+  "colPicture": {
+    "message": "Kép"
+  },
+  "colSize": {
+    "message": "Méret"
+  },
+  "colFormat": {
+    "message": "Formátum"
+  },
+  "selectedLabel": {
+    "message": "Kijelölve: $SELECTED$ / $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Oldal beolvasása…"
+  },
+  "emptyDefault": {
+    "message": "Ezen az oldalon nem található kép vagy videó."
+  },
+  "emptyUnavailable": {
+    "message": "Ez az oldal nem olvasható be."
+  },
+  "scanFailed": {
+    "message": "Nem sikerült beolvasni az oldalt."
+  },
+  "scanErrorPrefix": {
+    "message": "Beolvasási hiba: "
+  },
+  "noActiveTab": {
+    "message": "Nem sikerült megállapítani az aktív lapot."
+  },
+  "askSaveLocation": {
+    "message": "Rákérdezés a mentés helyére minden fájlnál"
+  },
+  "downloadButton": {
+    "message": "Kijelöltek letöltése ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "$COUNT$ fájl letöltése…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Nem sikerült elindítani a letöltést."
+  },
+  "statusSuccess": {
+    "message": "Kész: $COUNT$ fájl mentve ide: Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Mentve: $OK$, sikertelen: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Hiba: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Megnyitás az oldalsó panelen"
+  },
+  "openSettingsTitle": {
+    "message": "Beállítások"
+  },
+  "sizeFrom": {
+    "message": "Legalább, px"
+  },
+  "sizeTo": {
+    "message": "Legfeljebb, px"
+  },
+  "sizeFilterClear": {
+    "message": "Visszaállítás"
+  },
+  "expandTitle": {
+    "message": "Megnyitás nagyobb méretben"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Az összes talált/kijelölt fájl azonnali letöltése"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – Beállítások"
+  },
+  "settingsLanguage": {
+    "message": "Nyelv"
+  },
+  "langAuto": {
+    "message": "Rendszer (a böngésző nyelve)"
+  },
+  "settingsTheme": {
+    "message": "Téma"
+  },
+  "themeSystem": {
+    "message": "Rendszer (alapértelmezett)"
+  },
+  "themeLight": {
+    "message": "Világos"
+  },
+  "themeDark": {
+    "message": "Sötét"
+  },
+  "settingsDownload": {
+    "message": "A fájlok mentési helye"
+  },
+  "modeDownloadsTitle": {
+    "message": "Letöltések mappa"
+  },
+  "modeDownloadsDesc": {
+    "message": "Minden fájl ide kerül: Downloads/<mappa>/<webhely>/… Párbeszédablak soha nem jelenik meg."
+  },
+  "subfolderLabel": {
+    "message": "Almappa neve:"
+  },
+  "modeZipTitle": {
+    "message": "Egyetlen .zip archívum"
+  },
+  "modeZipDesc": {
+    "message": "Az összes kijelölt fájl egyetlen .zip fájlba kerül, és egyszerre töltődik le."
+  },
+  "modeDirTitle": {
+    "message": "Általam választott mappa (egyszer kérdez rá)"
+  },
+  "modeDirDesc": {
+    "message": "Válasszon mappát egyszer – ezután minden letöltés közvetlenül oda kerül, ismételt párbeszédablakok nélkül."
+  },
+  "pickDirButton": {
+    "message": "Mappa kiválasztása…"
+  },
+  "clearDirButton": {
+    "message": "Mappa elfelejtése"
+  },
+  "dirUnsupportedNote": {
+    "message": "Ehhez a módhoz Chromium-alapú böngésző (Chrome/Edge) szükséges – itt nem érhető el."
+  },
+  "noFolderChosen": {
+    "message": "Még nincs mappa kiválasztva"
+  },
+  "settingsHotkey": {
+    "message": "Billentyűparancs"
+  },
+  "changeHotkeyButton": {
+    "message": "Módosítás…"
+  },
+  "hotkeyNotSet": {
+    "message": "nincs beállítva"
+  },
+  "hotkeyNote": {
+    "message": "A felugró ablak megnyitása nélkül letölt minden éppen kijelölt elemet (első beolvasáskor az összes találatot), kivéve, ha a mappaválasztós mód aktív."
+  },
+  "settingsCache": {
+    "message": "Kijelölések megjegyzése oldalanként"
+  },
+  "clearCacheButton": {
+    "message": "Mentett kijelölések törlése"
+  },
+  "cacheNote": {
+    "message": "A Media Grabber minden pontos oldal-URL-hez megjegyzi, mely jelölőnégyzeteket hagyta be- vagy kikapcsolva, és az oldal következő megnyitásakor visszaállítja őket."
+  },
+  "savedText": {
+    "message": "Mentve"
+  },
+  "ctxSaveThis": {
+    "message": "Ennek mentése"
+  },
+  "ctxSelectOnly": {
+    "message": "Csak ennek kijelölése"
+  },
+  "ctxOpenLarge": {
+    "message": "Megnyitás nagyobb méretben"
+  },
+  "ctxOpenTab": {
+    "message": "Megnyitás új lapon"
+  },
+  "ctxCopyLink": {
+    "message": "Hivatkozás másolása"
+  },
+  "ctxLinkCopied": {
+    "message": "Hivatkozás másolva"
+  },
+  "statusStreamWarning": {
+    "message": "Mentve: $OK$, rögzítés nélküli streamek: $STREAMFAILED$. A streamelt videó lejátszás közben rögzül – töltse újra az oldalt, játssza le a videót, majd töltse le újra.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Streamelt videó, amelyből még semmi nincs rögzítve. Töltse újra az oldalt, és játssza le a videót – az kerül mentésre, amit a lejátszó betölt."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Nincs előnézet: a stream nincs rögzítve, vagy a fájl túl nagy az itteni megjelenítéshez. Az utolsó rögzített képkocka látható."
+  },
+  "ctrlHint": {
+    "message": "Kattintás – kijelölés/megszüntetés, Shift+kattintás – tartomány, húzás – több elem"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Egyáltalán nincs párbeszédablak."
+  },
+  "modeZipDescShort": {
+    "message": "Egy archívum, egy letöltés."
+  },
+  "modeDirDescShort": {
+    "message": "Egyszer kérdez, utána nem."
+  },
+  "permNeeded": {
+    "message": "A Firefox még nem adott hozzáférést a Media Grabber számára a webhelyekhez – enélkül a külső CSS-fájlok és a más webhelyekről származó médiafájlok nem olvashatók."
+  },
+  "permGrant": {
+    "message": "Engedélyezés"
+  },
+  "captureHint": {
+    "message": "Rögzítve: $DONE$ / $TOTAL$. Csak a lejátszó által betöltött rész kerül mentésre – játssza le vagy tekerje végig a videót, majd nyomja meg a ⟳ gombot.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Eddig rögzítve: $DONE$ (élő adás vagy ismeretlen hossz). A frissítéshez nyomja meg a ⟳ gombot.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "A rögzítés leállt: elérte az egy lapra vonatkozó memóriakorlátot (2 GB)."
+  },
+  "drmHint": {
+    "message": "DRM-védett videó – nem menthető."
+  },
+  "settingsCapture": {
+    "message": "Streamelt videó"
+  },
+  "captureToggleLabel": {
+    "message": "Streamelt videó rögzítése"
+  },
+  "captureNote": {
+    "message": "Egyes webhelyek a videót soha nem adják át fájlként (a címe blob: előtaggal kezdődik) – a lejátszó darabokban kapja meg. A Media Grabber a videó lejátszása közben megőrzi ezeket a darabokat, és letöltéskor hanggal együtt összefűzi őket. Ehhez minden oldal betöltésekor egy kis szkript kerül az oldalra, a felvételt pedig a lap memóriája tárolja. Az oldal újratöltése után lép érvénybe."
+  },
+  "captureNoteShort": {
+    "message": "Fájl nélküli videókhoz (blob:). Az oldal újratöltése után érvényes."
+  },
+  "settingsA11y": {
+    "message": "Kisegítő lehetőségek"
+  },
+  "a11yScaleLabel": {
+    "message": "Felület mérete"
+  },
+  "a11yContrastLabel": {
+    "message": "Nagy kontraszt"
+  },
+  "a11yContrastDesc": {
+    "message": "Erőteljesebb szöveg és szegélyek."
+  },
+  "a11yMotionLabel": {
+    "message": "Mozgás csökkentése"
+  },
+  "a11yMotionDesc": {
+    "message": "Nincsenek animációk és nincs finom görgetés."
+  },
+  "a11yTargetsLabel": {
+    "message": "Nagyobb gombok és sorok"
+  },
+  "a11yTargetsDesc": {
+    "message": "Könnyebb eltalálni egérrel vagy ujjal."
+  },
+  "tourAgainButton": {
+    "message": "Bemutató megjelenítése újra"
+  },
+  "closeTitle": {
+    "message": "Bezárás"
+  },
+  "welcomeTitle": {
+    "message": "Üdvözli a Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Először állítsa be úgy, hogy kényelmes legyen használni. Ezeket a Beállításokban bármikor módosíthatja."
+  },
+  "tourFiltersTitle": {
+    "message": "A látottak szűrése"
+  },
+  "tourFiltersText": {
+    "message": "Váltson az összes média, a képek és a videók között. Alatta méret szerint elrejtheti a túl kicsi vagy túl nagy elemeket."
+  },
+  "tourTableTitle": {
+    "message": "Válassza ki, mit szeretne menteni"
+  },
+  "tourTableText": {
+    "message": "Kattintson egy sorra a bejelöléséhez vagy a jelölés törléséhez, Shift+kattintással tartományt, a sorokon áthúzva több sort jelölhet ki. A dupla kattintás előnézetet nyit, a jobb kattintás további műveleteket mutat. Ha az egérmutatót egy sor fölé viszi, az elem körvonalat kap az oldalon."
+  },
+  "tourDownloadTitle": {
+    "message": "Letöltés"
+  },
+  "tourDownloadText": {
+    "message": "Minden bejelölt elemet ment. A billentyűparancs ugyanezt teszi az ablak megnyitása nélkül."
+  },
+  "tourToolbarTitle": {
+    "message": "Eszköztár"
+  },
+  "tourToolbarText": {
+    "message": "Megnyitás az oldalsó panelen, témaváltás, a Beállítások megnyitása (mentési hely, streamelt videó rögzítése, kisegítő lehetőségek) és az oldal újbóli beolvasása."
+  },
+  "tourNext": {
+    "message": "Tovább"
+  },
+  "tourBack": {
+    "message": "Vissza"
+  },
+  "tourDone": {
+    "message": "Kész"
+  },
+  "tourSkip": {
+    "message": "Bemutató kihagyása"
+  },
+  "tourStart": {
+    "message": "Folytatás"
+  },
+  "tourStep": {
+    "message": "$N$ / $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

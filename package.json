@@ -1,6 +1,6 @@
 {
   "name": "media-grabber",
-  "version": "1.4.0",
+  "version": "1.6.0",
   "private": true,
   "description": "Media Grabber \u2014 find and download images and videos from the current page (Chrome + Firefox)",
   "type": "module",
@@ -16,7 +16,9 @@
     "test:watch": "vitest",
     "test:e2e": "npm run build:chrome && playwright test",
     "zip": "npm run build && npm run build:chrome:store && node scripts/pack.mjs",
-    "check": "npm run typecheck && npm test && npm run build"
+    "check": "npm run typecheck && npm run check:locales && npm test && npm run build",
+    "check:locales": "node scripts/check-locales.mjs",
+    "screenshots": "npm run build:chrome && node scripts/screenshots.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.56.1",

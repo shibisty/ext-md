@@ -37,7 +37,8 @@ export function highlightByMgId(mgId: string, doc: Document = document): boolean
   if (!el) return false;
   highlighted = el;
   mark(el);
-  el.scrollIntoView?.({ block: 'nearest', behavior: 'smooth' });
+  const calm = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  el.scrollIntoView?.({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' });
   return true;
 }
 

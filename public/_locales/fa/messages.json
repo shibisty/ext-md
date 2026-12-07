@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — ذخیرهٔ تصاویر و ویدیوها"
+  },
+  "appDesc": {
+    "message": "همهٔ تصاویر و ویدیوهای صفحه را پیدا می‌کند و امکان می‌دهد موارد دلخواه را بارگیری کنید."
+  },
+  "tabAll": {
+    "message": "همه"
+  },
+  "tabImages": {
+    "message": "تصاویر"
+  },
+  "tabVideos": {
+    "message": "ویدیوها"
+  },
+  "refreshTitle": {
+    "message": "اسکن دوبارهٔ صفحه"
+  },
+  "themeToggleTitle": {
+    "message": "تغییر زمینه"
+  },
+  "selectAllTitle": {
+    "message": "انتخاب/لغو انتخاب همه"
+  },
+  "shiftHint": {
+    "message": "برای انتخاب چند مورد، Shift/Ctrl+کلیک کنید یا بکشید"
+  },
+  "colPicture": {
+    "message": "تصویر"
+  },
+  "colSize": {
+    "message": "اندازه"
+  },
+  "colFormat": {
+    "message": "قالب"
+  },
+  "selectedLabel": {
+    "message": "انتخاب‌شده: $SELECTED$ از $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "در حال اسکن صفحه…"
+  },
+  "emptyDefault": {
+    "message": "هیچ تصویر یا ویدیویی در این صفحه پیدا نشد."
+  },
+  "emptyUnavailable": {
+    "message": "این صفحه را نمی‌توان اسکن کرد."
+  },
+  "scanFailed": {
+    "message": "اسکن صفحه انجام نشد."
+  },
+  "scanErrorPrefix": {
+    "message": "خطای اسکن: "
+  },
+  "noActiveTab": {
+    "message": "برگهٔ فعال شناسایی نشد."
+  },
+  "askSaveLocation": {
+    "message": "محل ذخیرهٔ هر فایل پرسیده شود"
+  },
+  "downloadButton": {
+    "message": "بارگیری موارد انتخابی ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "در حال بارگیری $COUNT$ فایل…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "بارگیری شروع نشد."
+  },
+  "statusSuccess": {
+    "message": "انجام شد: $COUNT$ فایل در Downloads/MediaGrabber ذخیره شد.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "ذخیره‌شده: $OK$، ناموفق: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "خطا: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "باز کردن در پنل کناری"
+  },
+  "openSettingsTitle": {
+    "message": "تنظیمات"
+  },
+  "sizeFrom": {
+    "message": "از، px"
+  },
+  "sizeTo": {
+    "message": "تا، px"
+  },
+  "sizeFilterClear": {
+    "message": "بازنشانی"
+  },
+  "expandTitle": {
+    "message": "نمایش بزرگ‌تر"
+  },
+  "commandDownloadAllDesc": {
+    "message": "بارگیری فوری همهٔ فایل‌های پیداشده/انتخابی"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — تنظیمات"
+  },
+  "settingsLanguage": {
+    "message": "زبان"
+  },
+  "langAuto": {
+    "message": "سیستم (زبان مرورگر)"
+  },
+  "settingsTheme": {
+    "message": "زمینه"
+  },
+  "themeSystem": {
+    "message": "سیستم (پیش‌فرض)"
+  },
+  "themeLight": {
+    "message": "روشن"
+  },
+  "themeDark": {
+    "message": "تیره"
+  },
+  "settingsDownload": {
+    "message": "محل ذخیرهٔ فایل‌ها"
+  },
+  "modeDownloadsTitle": {
+    "message": "پوشهٔ بارگیری‌ها"
+  },
+  "modeDownloadsDesc": {
+    "message": "هر فایل در Downloads/<پوشه>/<سایت>/… ذخیره می‌شود. هیچ‌گاه پنجرهٔ گفت‌وگویی نمایش داده نمی‌شود."
+  },
+  "subfolderLabel": {
+    "message": "نام زیرپوشه:"
+  },
+  "modeZipTitle": {
+    "message": "یک بایگانی .zip"
+  },
+  "modeZipDesc": {
+    "message": "همهٔ فایل‌های انتخابی در یک فایل .zip جمع و یک‌جا بارگیری می‌شوند."
+  },
+  "modeDirTitle": {
+    "message": "پوشهٔ دلخواه من (یک بار پرسیده می‌شود)"
+  },
+  "modeDirDesc": {
+    "message": "یک بار پوشه‌ای انتخاب کنید — پس از آن همهٔ بارگیری‌ها مستقیماً همان‌جا ذخیره می‌شوند، بدون پنجره‌های تکراری."
+  },
+  "pickDirButton": {
+    "message": "انتخاب پوشه…"
+  },
+  "clearDirButton": {
+    "message": "فراموش کردن پوشه"
+  },
+  "dirUnsupportedNote": {
+    "message": "این حالت به مرورگری بر پایهٔ Chromium (Chrome/Edge) نیاز دارد — اینجا در دسترس نیست."
+  },
+  "noFolderChosen": {
+    "message": "هنوز پوشه‌ای انتخاب نشده است"
+  },
+  "settingsHotkey": {
+    "message": "میان‌بر صفحه‌کلید"
+  },
+  "changeHotkeyButton": {
+    "message": "تغییر…"
+  },
+  "hotkeyNotSet": {
+    "message": "تنظیم نشده"
+  },
+  "hotkeyNote": {
+    "message": "هرچه اکنون انتخاب شده (یا در اولین اسکن، همهٔ موارد پیداشده) را بدون باز کردن پنجرهٔ بازشو بارگیری می‌کند، مگر اینکه حالت انتخاب پوشه فعال باشد."
+  },
+  "settingsCache": {
+    "message": "به‌خاطرسپاری انتخاب‌ها برای هر صفحه"
+  },
+  "clearCacheButton": {
+    "message": "پاک کردن انتخاب‌های ذخیره‌شده"
+  },
+  "cacheNote": {
+    "message": "Media Grabber به خاطر می‌سپارد که برای هر نشانی دقیق صفحه (URL) کدام کادرهای انتخاب را علامت‌دار یا بی‌علامت گذاشته‌اید و بار بعد که آن صفحه را باز کنید، آن‌ها را بازمی‌گرداند."
+  },
+  "savedText": {
+    "message": "ذخیره شد"
+  },
+  "ctxSaveThis": {
+    "message": "ذخیرهٔ این مورد"
+  },
+  "ctxSelectOnly": {
+    "message": "فقط همین انتخاب شود"
+  },
+  "ctxOpenLarge": {
+    "message": "نمایش بزرگ‌تر"
+  },
+  "ctxOpenTab": {
+    "message": "باز کردن در برگهٔ جدید"
+  },
+  "ctxCopyLink": {
+    "message": "کپی پیوند"
+  },
+  "ctxLinkCopied": {
+    "message": "پیوند کپی شد"
+  },
+  "statusStreamWarning": {
+    "message": "ذخیره‌شده: $OK$، جریان‌های بدون ضبط: $STREAMFAILED$. ویدیوی جریانی هنگام پخش ضبط می‌شود — صفحه را دوباره بار کنید، ویدیو را پخش کنید و سپس دوباره بارگیری کنید.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "ویدیوی جریانی که هنوز چیزی از آن ضبط نشده است. صفحه را دوباره بار کنید و ویدیو را پخش کنید — همان چیزی ذخیره می‌شود که پخش‌کننده بار می‌کند."
+  },
+  "streamPreviewUnavailable": {
+    "message": "پیش‌نمایش ندارد: جریان ضبط نشده یا فایل برای نمایش در اینجا بیش از حد بزرگ است. آخرین فریم ضبط‌شده نمایش داده می‌شود."
+  },
+  "ctrlHint": {
+    "message": "کلیک — انتخاب/لغو انتخاب، Shift+کلیک — محدوده، کشیدن — چند مورد"
+  },
+  "modeDownloadsDescShort": {
+    "message": "بدون هیچ پنجرهٔ گفت‌وگو."
+  },
+  "modeZipDescShort": {
+    "message": "یک بایگانی، یک بارگیری."
+  },
+  "modeDirDescShort": {
+    "message": "یک بار می‌پرسد و دیگر نمی‌پرسد."
+  },
+  "permNeeded": {
+    "message": "Firefox هنوز به Media Grabber اجازهٔ دسترسی به وب‌سایت‌ها را نداده است — بدون آن، فایل‌های CSS خارجی و رسانه‌های سایت‌های دیگر خوانده نمی‌شوند."
+  },
+  "permGrant": {
+    "message": "اجازه دادن"
+  },
+  "captureHint": {
+    "message": "$DONE$ از $TOTAL$ ضبط شده است. فقط بخشی که پخش‌کننده بار کرده ذخیره می‌شود — ویدیو را تا پایان پخش کنید یا جلو ببرید، سپس ⟳ را بزنید.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "تاکنون $DONE$ ضبط شده است (پخش زنده یا مدت نامعلوم). برای به‌روزرسانی ⟳ را بزنید.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "ضبط متوقف شد: سقف حافظهٔ یک برگه (۲ گیگابایت) پر شد."
+  },
+  "drmHint": {
+    "message": "ویدیو با DRM محافظت شده است — نمی‌توان آن را ذخیره کرد."
+  },
+  "settingsCapture": {
+    "message": "ویدیوی جریانی"
+  },
+  "captureToggleLabel": {
+    "message": "ضبط ویدیوی جریانی"
+  },
+  "captureNote": {
+    "message": "برخی سایت‌ها ویدیو را به‌صورت فایل ارائه نمی‌کنند (نشانی آن با blob: شروع می‌شود) — پخش‌کننده آن را تکه‌تکه دریافت می‌کند. Media Grabber این تکه‌ها را هنگام پخش ویدیو نگه می‌دارد و موقع بارگیری آن‌ها را همراه با صدا به هم می‌چسباند. برای این کار، اسکریپت کوچکی هنگام بار شدن هر صفحه به آن افزوده می‌شود و ضبط در حافظهٔ برگه نگه داشته می‌شود. این تغییر پس از بار کردن دوبارهٔ صفحه اعمال می‌شود."
+  },
+  "captureNoteShort": {
+    "message": "برای ویدیوهای بدون فایل (blob:). پس از بار کردن دوبارهٔ صفحه اعمال می‌شود."
+  },
+  "settingsA11y": {
+    "message": "دسترس‌پذیری"
+  },
+  "a11yScaleLabel": {
+    "message": "اندازهٔ رابط کاربری"
+  },
+  "a11yContrastLabel": {
+    "message": "کنتراست بالا"
+  },
+  "a11yContrastDesc": {
+    "message": "متن و حاشیه‌های پررنگ‌تر."
+  },
+  "a11yMotionLabel": {
+    "message": "کاهش حرکت"
+  },
+  "a11yMotionDesc": {
+    "message": "بدون پویانمایی و پیمایش نرم."
+  },
+  "a11yTargetsLabel": {
+    "message": "دکمه‌ها و ردیف‌های بزرگ‌تر"
+  },
+  "a11yTargetsDesc": {
+    "message": "زدن با ماوس یا انگشت آسان‌تر می‌شود."
+  },
+  "tourAgainButton": {
+    "message": "نمایش دوبارهٔ راهنمای آشنایی"
+  },
+  "closeTitle": {
+    "message": "بستن"
+  },
+  "welcomeTitle": {
+    "message": "به Media Grabber خوش آمدید"
+  },
+  "welcomeText": {
+    "message": "ابتدا آن را طوری تنظیم کنید که کار با آن راحت باشد. این موارد را هر زمان می‌توانید در «تنظیمات» تغییر دهید."
+  },
+  "tourFiltersTitle": {
+    "message": "فیلتر کردن موارد"
+  },
+  "tourFiltersText": {
+    "message": "بین همهٔ رسانه‌ها، تصاویر و ویدیوها جابه‌جا شوید. در پایین، موارد خیلی کوچک یا خیلی بزرگ را بر اساس اندازه پنهان کنید."
+  },
+  "tourTableTitle": {
+    "message": "انتخاب موارد برای ذخیره"
+  },
+  "tourTableText": {
+    "message": "برای علامت زدن یا برداشتن علامت روی ردیف کلیک کنید، برای انتخاب محدوده Shift+کلیک کنید و برای انتخاب چند مورد روی ردیف‌ها بکشید. دوبار کلیک پیش‌نمایش را باز می‌کند و کلیک راست کارهای بیشتری نشان می‌دهد. با بردن نشانگر روی ردیف، آن مورد در صفحه مشخص می‌شود."
+  },
+  "tourDownloadTitle": {
+    "message": "بارگیری"
+  },
+  "tourDownloadText": {
+    "message": "همهٔ موارد علامت‌خورده را ذخیره می‌کند. میان‌بر صفحه‌کلید همین کار را بدون باز کردن این پنجره انجام می‌دهد."
+  },
+  "tourToolbarTitle": {
+    "message": "نوار ابزار"
+  },
+  "tourToolbarText": {
+    "message": "باز کردن در پنل کناری، تغییر زمینه، باز کردن «تنظیمات» (محل ذخیرهٔ فایل‌ها، ضبط ویدیوی جریانی، دسترس‌پذیری) و اسکن دوبارهٔ صفحه."
+  },
+  "tourNext": {
+    "message": "بعدی"
+  },
+  "tourBack": {
+    "message": "قبلی"
+  },
+  "tourDone": {
+    "message": "پایان"
+  },
+  "tourSkip": {
+    "message": "رد کردن راهنما"
+  },
+  "tourStart": {
+    "message": "ادامه"
+  },
+  "tourStep": {
+    "message": "$N$ از $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

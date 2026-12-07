@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — ছবি ও ভিডিও সেভ করুন"
+  },
+  "appDesc": {
+    "message": "পৃষ্ঠার সব ছবি ও ভিডিও খুঁজে বের করে এবং আপনার বেছে নেওয়াগুলি ডাউনলোড করতে দেয়।"
+  },
+  "tabAll": {
+    "message": "সব"
+  },
+  "tabImages": {
+    "message": "ছবি"
+  },
+  "tabVideos": {
+    "message": "ভিডিও"
+  },
+  "refreshTitle": {
+    "message": "পৃষ্ঠা আবার স্ক্যান করুন"
+  },
+  "themeToggleTitle": {
+    "message": "থিম পরিবর্তন করুন"
+  },
+  "selectAllTitle": {
+    "message": "সব বেছে নিন/বাদ দিন"
+  },
+  "shiftHint": {
+    "message": "একাধিক বেছে নিতে Shift/Ctrl+ক্লিক করুন বা টানুন"
+  },
+  "colPicture": {
+    "message": "ছবি"
+  },
+  "colSize": {
+    "message": "সাইজ"
+  },
+  "colFormat": {
+    "message": "ফর্ম্যাট"
+  },
+  "selectedLabel": {
+    "message": "$TOTAL$টির মধ্যে $SELECTED$টি বেছে নেওয়া হয়েছে",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "পৃষ্ঠা স্ক্যান করা হচ্ছে…"
+  },
+  "emptyDefault": {
+    "message": "এই পৃষ্ঠায় কোনও ছবি বা ভিডিও পাওয়া যায়নি।"
+  },
+  "emptyUnavailable": {
+    "message": "এই পৃষ্ঠা স্ক্যান করা যাবে না।"
+  },
+  "scanFailed": {
+    "message": "পৃষ্ঠা স্ক্যান করা যায়নি।"
+  },
+  "scanErrorPrefix": {
+    "message": "স্ক্যানে সমস্যা: "
+  },
+  "noActiveTab": {
+    "message": "সক্রিয় ট্যাব শনাক্ত করা যায়নি।"
+  },
+  "askSaveLocation": {
+    "message": "প্রতিটি ফাইল কোথায় সেভ হবে জিজ্ঞাসা করুন"
+  },
+  "downloadButton": {
+    "message": "বাছাই করা ডাউনলোড করুন ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "$COUNT$টি ফাইল ডাউনলোড হচ্ছে…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "ডাউনলোড শুরু করা যায়নি।"
+  },
+  "statusSuccess": {
+    "message": "হয়ে গেছে: $COUNT$টি ফাইল Downloads/MediaGrabber-এ সেভ হয়েছে।",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "সেভ হয়েছে: $OK$, ব্যর্থ: $FAIL$।",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "সমস্যা: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "সাইড প্যানেলে খুলুন"
+  },
+  "openSettingsTitle": {
+    "message": "সেটিংস"
+  },
+  "sizeFrom": {
+    "message": "থেকে, px"
+  },
+  "sizeTo": {
+    "message": "পর্যন্ত, px"
+  },
+  "sizeFilterClear": {
+    "message": "রিসেট করুন"
+  },
+  "expandTitle": {
+    "message": "বড় করে খুলুন"
+  },
+  "commandDownloadAllDesc": {
+    "message": "খুঁজে পাওয়া/বাছাই করা সব ফাইল এখনই ডাউনলোড করুন"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — সেটিংস"
+  },
+  "settingsLanguage": {
+    "message": "ভাষা"
+  },
+  "langAuto": {
+    "message": "সিস্টেম (ব্রাউজারের ভাষা)"
+  },
+  "settingsTheme": {
+    "message": "থিম"
+  },
+  "themeSystem": {
+    "message": "সিস্টেম (ডিফল্ট)"
+  },
+  "themeLight": {
+    "message": "হালকা"
+  },
+  "themeDark": {
+    "message": "গাঢ়"
+  },
+  "settingsDownload": {
+    "message": "ফাইল কোথায় সেভ হবে"
+  },
+  "modeDownloadsTitle": {
+    "message": "ডাউনলোড ফোল্ডার"
+  },
+  "modeDownloadsDesc": {
+    "message": "প্রতিটি ফাইল Downloads/<ফোল্ডার>/<সাইট>/…-এ যায়। কখনও কোনও ডায়ালগ দেখানো হয় না।"
+  },
+  "subfolderLabel": {
+    "message": "সাবফোল্ডারের নাম:"
+  },
+  "modeZipTitle": {
+    "message": "একটিমাত্র .zip আর্কাইভ"
+  },
+  "modeZipDesc": {
+    "message": "বাছাই করা সব ফাইল একটি .zip-এ একসাথে করে একবারে ডাউনলোড করা হয়।"
+  },
+  "modeDirTitle": {
+    "message": "আমার বেছে নেওয়া ফোল্ডার (একবার জিজ্ঞাসা করা হবে)"
+  },
+  "modeDirDesc": {
+    "message": "একবার একটি ফোল্ডার বেছে নিন — এরপর প্রতিটি ডাউনলোড সরাসরি সেখানেই সেভ হবে, বারবার ডায়ালগ দেখাবে না।"
+  },
+  "pickDirButton": {
+    "message": "ফোল্ডার বেছে নিন…"
+  },
+  "clearDirButton": {
+    "message": "ফোল্ডার ভুলে যান"
+  },
+  "dirUnsupportedNote": {
+    "message": "এই মোডের জন্য Chromium-ভিত্তিক ব্রাউজার (Chrome/Edge) প্রয়োজন — এখানে উপলভ্য নয়।"
+  },
+  "noFolderChosen": {
+    "message": "এখনও কোনও ফোল্ডার বেছে নেওয়া হয়নি"
+  },
+  "settingsHotkey": {
+    "message": "কীবোর্ড শর্টকাট"
+  },
+  "changeHotkeyButton": {
+    "message": "পরিবর্তন করুন…"
+  },
+  "hotkeyNotSet": {
+    "message": "সেট করা নেই"
+  },
+  "hotkeyNote": {
+    "message": "পপ-আপ না খুলেই বর্তমানে বাছাই করা সবকিছু (বা প্রথম স্ক্যানে পাওয়া সব আইটেম) ডাউনলোড করে — যদি না ফোল্ডার বেছে নেওয়ার মোড চালু থাকে।"
+  },
+  "settingsCache": {
+    "message": "প্রতি পৃষ্ঠার বাছাই মনে রাখা"
+  },
+  "clearCacheButton": {
+    "message": "সেভ করা বাছাই মুছুন"
+  },
+  "cacheNote": {
+    "message": "প্রতিটি পৃষ্ঠার নির্দিষ্ট URL-এর জন্য আপনি কোন চেকবক্সগুলি চালু/বন্ধ রেখেছিলেন তা Media Grabber মনে রাখে এবং পরের বার সেই পৃষ্ঠা খুললে সেগুলি ফিরিয়ে আনে।"
+  },
+  "savedText": {
+    "message": "সেভ হয়েছে"
+  },
+  "ctxSaveThis": {
+    "message": "এটি সেভ করুন"
+  },
+  "ctxSelectOnly": {
+    "message": "শুধু এটি বেছে নিন"
+  },
+  "ctxOpenLarge": {
+    "message": "বড় করে খুলুন"
+  },
+  "ctxOpenTab": {
+    "message": "নতুন ট্যাবে খুলুন"
+  },
+  "ctxCopyLink": {
+    "message": "লিঙ্ক কপি করুন"
+  },
+  "ctxLinkCopied": {
+    "message": "লিঙ্ক কপি করা হয়েছে"
+  },
+  "statusStreamWarning": {
+    "message": "সেভ হয়েছে: $OK$, কিছুই রেকর্ড হয়নি এমন স্ট্রিম: $STREAMFAILED$। স্ট্রিম ভিডিও চলার সময় রেকর্ড হয় — পৃষ্ঠা আবার লোড করুন, ভিডিও চালান, তারপর আবার ডাউনলোড করুন।",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "স্ট্রিম ভিডিও, এখনও কিছু রেকর্ড হয়নি। পৃষ্ঠা আবার লোড করে ভিডিও চালান — প্লেয়ার যতটা লোড করে ততটাই সেভ হয়।"
+  },
+  "streamPreviewUnavailable": {
+    "message": "প্রিভিউ নেই: স্ট্রিম রেকর্ড হয়নি অথবা ফাইলটি এখানে দেখানোর পক্ষে খুব বড়। সর্বশেষ ক্যাপচার করা ফ্রেম দেখানো হচ্ছে।"
+  },
+  "ctrlHint": {
+    "message": "ক্লিক — বেছে নিন/বাদ দিন, Shift+ক্লিক — রেঞ্জ, টানুন — একাধিক"
+  },
+  "modeDownloadsDescShort": {
+    "message": "কোনও ডায়ালগ নেই।"
+  },
+  "modeZipDescShort": {
+    "message": "একটি আর্কাইভ, একটি ডাউনলোড।"
+  },
+  "modeDirDescShort": {
+    "message": "একবার জিজ্ঞাসা করে, তারপর আর নয়।"
+  },
+  "permNeeded": {
+    "message": "Firefox এখনও Media Grabber-কে ওয়েবসাইটের অ্যাক্সেস দেয়নি — এটি ছাড়া বাইরের CSS ফাইল ও অন্য সাইটের মিডিয়া পড়া যায় না।"
+  },
+  "permGrant": {
+    "message": "অনুমতি দিন"
+  },
+  "captureHint": {
+    "message": "$TOTAL$-এর মধ্যে $DONE$ রেকর্ড হয়েছে। প্লেয়ার যতটুকু লোড করেছে শুধু ততটুকুই সেভ হয় — শেষ পর্যন্ত চালান বা এগিয়ে নিন, তারপর ⟳ চাপুন।",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "এখনও পর্যন্ত $DONE$ রেকর্ড হয়েছে (লাইভ স্ট্রিম বা দৈর্ঘ্য অজানা)। আপডেট করতে ⟳ চাপুন।",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "রেকর্ডিং থেমে গেছে: একটি ট্যাবের মেমরির সীমা (2 GB) পূর্ণ হয়েছে।"
+  },
+  "drmHint": {
+    "message": "DRM-সুরক্ষিত ভিডিও — এটি সেভ করা যাবে না।"
+  },
+  "settingsCapture": {
+    "message": "স্ট্রিম ভিডিও"
+  },
+  "captureToggleLabel": {
+    "message": "স্ট্রিম ভিডিও রেকর্ড করুন"
+  },
+  "captureNote": {
+    "message": "কিছু সাইট ভিডিওকে কখনও ফাইল হিসেবে দেয় না (এর ঠিকানা blob: দিয়ে শুরু হয়) — প্লেয়ার এটি টুকরো টুকরো করে পায়। ভিডিও চলার সময় Media Grabber সেই টুকরোগুলি জমিয়ে রাখে এবং ডাউনলোড করার সময় সাউন্ড সহ জুড়ে দেয়। এর জন্য প্রতিটি পৃষ্ঠা লোড হওয়ার সময় তাতে একটি ছোট স্ক্রিপ্ট যোগ করা হয় এবং রেকর্ডিং ট্যাবের মেমরিতে রাখা হয়। পৃষ্ঠা আবার লোড করার পরে কার্যকর হয়।"
+  },
+  "captureNoteShort": {
+    "message": "ফাইল ছাড়া ভিডিওর (blob:) জন্য। পৃষ্ঠা আবার লোড করার পরে কার্যকর হয়।"
+  },
+  "settingsA11y": {
+    "message": "অ্যাক্সেসিবিলিটি"
+  },
+  "a11yScaleLabel": {
+    "message": "ইন্টারফেসের সাইজ"
+  },
+  "a11yContrastLabel": {
+    "message": "হাই কনট্রাস্ট"
+  },
+  "a11yContrastDesc": {
+    "message": "আরও স্পষ্ট টেক্সট ও বর্ডার।"
+  },
+  "a11yMotionLabel": {
+    "message": "মোশন কমান"
+  },
+  "a11yMotionDesc": {
+    "message": "অ্যানিমেশন বা স্মুথ স্ক্রলিং নেই।"
+  },
+  "a11yTargetsLabel": {
+    "message": "বড় বোতাম ও সারি"
+  },
+  "a11yTargetsDesc": {
+    "message": "মাউস বা আঙুল দিয়ে চাপা সহজ।"
+  },
+  "tourAgainButton": {
+    "message": "ওয়েলকাম ট্যুর আবার দেখান"
+  },
+  "closeTitle": {
+    "message": "বন্ধ করুন"
+  },
+  "welcomeTitle": {
+    "message": "Media Grabber-এ স্বাগত"
+  },
+  "welcomeText": {
+    "message": "প্রথমে এটিকে নিজের সুবিধামতো সাজিয়ে নিন। সেটিংস থেকে যেকোনও সময় এগুলি পরিবর্তন করতে পারবেন।"
+  },
+  "tourFiltersTitle": {
+    "message": "যা দেখছেন তা ফিল্টার করুন"
+  },
+  "tourFiltersText": {
+    "message": "সব মিডিয়া, ছবি ও ভিডিওর মধ্যে পাল্টান। নিচে, সাইজ অনুযায়ী খুব ছোট বা খুব বড় আইটেম লুকান।"
+  },
+  "tourTableTitle": {
+    "message": "কী সেভ করবেন বেছে নিন"
+  },
+  "tourTableText": {
+    "message": "কোনও সারিতে ক্লিক করে টিক দিন বা তুলে নিন, রেঞ্জের জন্য Shift+ক্লিক করুন, একাধিকের জন্য সারিগুলির উপর দিয়ে টানুন। ডাবল-ক্লিক করলে প্রিভিউ খোলে, রাইট-ক্লিক করলে আরও অ্যাকশন দেখায়। সারির উপর কার্সর রাখলে পৃষ্ঠায় সেটি চিহ্নিত হয়।"
+  },
+  "tourDownloadTitle": {
+    "message": "ডাউনলোড করুন"
+  },
+  "tourDownloadText": {
+    "message": "টিক দেওয়া সবকিছু সেভ করে। কীবোর্ড শর্টকাট এই উইন্ডো না খুলেই একই কাজ করে।"
+  },
+  "tourToolbarTitle": {
+    "message": "টুলবার"
+  },
+  "tourToolbarText": {
+    "message": "সাইড প্যানেলে খুলুন, থিম পরিবর্তন করুন, সেটিংস খুলুন (ফাইল কোথায় সেভ হবে, স্ট্রিম ভিডিও রেকর্ডিং, অ্যাক্সেসিবিলিটি) এবং পৃষ্ঠা আবার স্ক্যান করুন।"
+  },
+  "tourNext": {
+    "message": "পরবর্তী"
+  },
+  "tourBack": {
+    "message": "ফিরে যান"
+  },
+  "tourDone": {
+    "message": "হয়ে গেছে"
+  },
+  "tourSkip": {
+    "message": "ট্যুর এড়িয়ে যান"
+  },
+  "tourStart": {
+    "message": "চালিয়ে যান"
+  },
+  "tourStep": {
+    "message": "$TOTAL$-এর মধ্যে $N$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

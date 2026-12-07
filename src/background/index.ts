@@ -26,8 +26,10 @@ chrome.commands.onCommand.addListener((command) => {
 
 // Stream recorder: (re)register on install/update and browser start, and
 // whenever the setting is flipped.
-chrome.runtime.onInstalled.addListener(() => {
+chrome.runtime.onInstalled.addListener((details) => {
   void syncCaptureScript(true);
+  // First install (not an update): the popup greets with the welcome screen.
+  if (details.reason === 'install') void chrome.storage.local.set({ mg_onboarding_pending: true });
 });
 chrome.runtime.onStartup.addListener(() => {
   void syncCaptureScript();

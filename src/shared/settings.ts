@@ -1,4 +1,5 @@
-import type { DownloadMode, LangSetting, Settings, ThemeSetting } from './types';
+import { isLocaleCode } from './locales';
+import type { DownloadMode, Settings, ThemeSetting } from './types';
 
 export const DEFAULT_SETTINGS: Settings = {
   mg_download_mode: 'downloads',
@@ -6,10 +7,13 @@ export const DEFAULT_SETTINGS: Settings = {
   mg_lang: 'auto',
   mg_theme: 'system',
   mg_capture: true,
+  mg_a11y_scale: 100,
+  mg_a11y_contrast: false,
+  mg_a11y_motion: false,
+  mg_a11y_targets: false,
 };
 
 const MODES: DownloadMode[] = ['downloads', 'zip', 'directory'];
-const LANGS: LangSetting[] = ['auto', 'ru', 'en', 'uk'];
 const THEMES: ThemeSetting[] = ['system', 'light', 'dark'];
 
 /** Merges stored values over defaults, dropping anything invalid. */
@@ -17,9 +21,13 @@ export function normalizeSettings(stored: Record<string, unknown>): Settings {
   const s = { ...DEFAULT_SETTINGS };
   if (MODES.includes(stored.mg_download_mode as DownloadMode)) s.mg_download_mode = stored.mg_download_mode as DownloadMode;
   if (typeof stored.mg_subfolder === 'string' && stored.mg_subfolder.trim()) s.mg_subfolder = stored.mg_subfolder.trim();
-  if (LANGS.includes(stored.mg_lang as LangSetting)) s.mg_lang = stored.mg_lang as LangSetting;
+  if (stored.mg_lang === 'auto' || isLocaleCode(stored.mg_lang)) s.mg_lang = stored.mg_lang;
   if (THEMES.includes(stored.mg_theme as ThemeSetting)) s.mg_theme = stored.mg_theme as ThemeSetting;
   if (typeof stored.mg_capture === 'boolean') s.mg_capture = stored.mg_capture;
+  if (stored.mg_a11y_scale === 100 || stored.mg_a11y_scale === 115 || stored.mg_a11y_scale === 130) s.mg_a11y_scale = stored.mg_a11y_scale;
+  for (const key of ['mg_a11y_contrast', 'mg_a11y_motion', 'mg_a11y_targets'] as const) {
+    if (typeof stored[key] === 'boolean') s[key] = stored[key];
+  }
   return s;
 }
 

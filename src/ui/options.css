@@ -31,7 +31,7 @@ html.panel, body.options-body {
   margin-bottom: 6px;
 }
 
-.opt-row.indent { margin-left: 26px; margin-top: 4px; }
+.opt-row.indent { margin-inline-start: 26px; margin-top: 4px; }
 
 select, input[type="text"], input[type="number"] {
   background: var(--surface);
@@ -105,7 +105,8 @@ select, input[type="text"], input[type="number"] {
 .opt-note {
   font-size: 11.5px;
   color: var(--text-dim);
-  margin: 6px 0 0 26px;
+  margin: 6px 0 0;
+  margin-inline-start: 26px;
   line-height: 1.5;
 }
 

@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – spara bilder och videor"
+  },
+  "appDesc": {
+    "message": "Hittar alla bilder och videor på sidan och låter dig ladda ned dem du väljer."
+  },
+  "tabAll": {
+    "message": "Alla"
+  },
+  "tabImages": {
+    "message": "Bilder"
+  },
+  "tabVideos": {
+    "message": "Videor"
+  },
+  "refreshTitle": {
+    "message": "Skanna sidan igen"
+  },
+  "themeToggleTitle": {
+    "message": "Byt tema"
+  },
+  "selectAllTitle": {
+    "message": "Markera/avmarkera alla"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+klick eller dra för att markera flera"
+  },
+  "colPicture": {
+    "message": "Bild"
+  },
+  "colSize": {
+    "message": "Storlek"
+  },
+  "colFormat": {
+    "message": "Format"
+  },
+  "selectedLabel": {
+    "message": "Markerade: $SELECTED$ av $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Skannar sidan…"
+  },
+  "emptyDefault": {
+    "message": "Inga bilder eller videor hittades på den här sidan."
+  },
+  "emptyUnavailable": {
+    "message": "Den här sidan kan inte skannas."
+  },
+  "scanFailed": {
+    "message": "Det gick inte att skanna sidan."
+  },
+  "scanErrorPrefix": {
+    "message": "Skanningsfel: "
+  },
+  "noActiveTab": {
+    "message": "Det gick inte att hitta den aktiva fliken."
+  },
+  "askSaveLocation": {
+    "message": "Fråga var varje fil ska sparas"
+  },
+  "downloadButton": {
+    "message": "Ladda ned markerade ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Laddar ned $COUNT$ fil(er)…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Det gick inte att starta nedladdningen."
+  },
+  "statusSuccess": {
+    "message": "Klart: $COUNT$ fil(er) sparades i Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Sparade: $OK$, misslyckade: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Fel: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Öppna i sidopanelen"
+  },
+  "openSettingsTitle": {
+    "message": "Inställningar"
+  },
+  "sizeFrom": {
+    "message": "Från, px"
+  },
+  "sizeTo": {
+    "message": "Till, px"
+  },
+  "sizeFilterClear": {
+    "message": "Återställ"
+  },
+  "expandTitle": {
+    "message": "Öppna större"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Ladda ned alla hittade/markerade filer direkt"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – Inställningar"
+  },
+  "settingsLanguage": {
+    "message": "Språk"
+  },
+  "langAuto": {
+    "message": "System (webbläsarens språk)"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "System (standard)"
+  },
+  "themeLight": {
+    "message": "Ljust"
+  },
+  "themeDark": {
+    "message": "Mörkt"
+  },
+  "settingsDownload": {
+    "message": "Var filerna sparas"
+  },
+  "modeDownloadsTitle": {
+    "message": "Mappen Nedladdningar"
+  },
+  "modeDownloadsDesc": {
+    "message": "Varje fil hamnar i Downloads/<mapp>/<webbplats>/… Ingen dialogruta visas någonsin."
+  },
+  "subfolderLabel": {
+    "message": "Namn på undermapp:"
+  },
+  "modeZipTitle": {
+    "message": "Ett enda .zip-arkiv"
+  },
+  "modeZipDesc": {
+    "message": "Alla markerade filer packas i en .zip och laddas ned på en gång."
+  },
+  "modeDirTitle": {
+    "message": "En mapp jag väljer (frågar en gång)"
+  },
+  "modeDirDesc": {
+    "message": "Välj en mapp en gång – därefter sparas alla nedladdningar direkt där, utan fler dialogrutor."
+  },
+  "pickDirButton": {
+    "message": "Välj mapp…"
+  },
+  "clearDirButton": {
+    "message": "Glöm mappen"
+  },
+  "dirUnsupportedNote": {
+    "message": "Det här läget kräver en Chromium-baserad webbläsare (Chrome/Edge) – inte tillgängligt här."
+  },
+  "noFolderChosen": {
+    "message": "Ingen mapp har valts ännu"
+  },
+  "settingsHotkey": {
+    "message": "Kortkommando"
+  },
+  "changeHotkeyButton": {
+    "message": "Ändra…"
+  },
+  "hotkeyNotSet": {
+    "message": "inte angivet"
+  },
+  "hotkeyNote": {
+    "message": "Laddar ned allt som är markerat just nu (eller allt som hittades vid första skanningen) utan att öppna popup-fönstret, såvida inte läget med egen mapp är aktivt."
+  },
+  "settingsCache": {
+    "message": "Kom ihåg markeringar per sida"
+  },
+  "clearCacheButton": {
+    "message": "Rensa sparade markeringar"
+  },
+  "cacheNote": {
+    "message": "Media Grabber kommer ihåg vilka kryssrutor du lämnade på/av för varje exakt sidadress och återställer dem nästa gång du öppnar sidan."
+  },
+  "savedText": {
+    "message": "Sparat"
+  },
+  "ctxSaveThis": {
+    "message": "Spara den här"
+  },
+  "ctxSelectOnly": {
+    "message": "Markera bara den här"
+  },
+  "ctxOpenLarge": {
+    "message": "Öppna större"
+  },
+  "ctxOpenTab": {
+    "message": "Öppna i ny flik"
+  },
+  "ctxCopyLink": {
+    "message": "Kopiera länk"
+  },
+  "ctxLinkCopied": {
+    "message": "Länken har kopierats"
+  },
+  "statusStreamWarning": {
+    "message": "Sparade: $OK$, strömmar utan inspelning: $STREAMFAILED$. Strömmande video spelas in medan den spelas upp – läs in sidan igen, spela upp videon och ladda sedan ned igen.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Strömmande video där inget har spelats in ännu. Läs in sidan igen och spela upp videon – det som spelaren läser in är det som sparas."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Ingen förhandsvisning: strömmen har inte spelats in eller så är filen för stor för att visas här. Visar den senast fångade bildrutan."
+  },
+  "ctrlHint": {
+    "message": "Klick – markera/avmarkera, Shift+klick – intervall, dra – flera"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Inga dialogrutor alls."
+  },
+  "modeZipDescShort": {
+    "message": "Ett arkiv, en nedladdning."
+  },
+  "modeDirDescShort": {
+    "message": "Frågar en gång, sedan aldrig mer."
+  },
+  "permNeeded": {
+    "message": "Firefox har ännu inte gett Media Grabber åtkomst till webbplatser – utan den kan externa CSS-filer och media från andra webbplatser inte läsas."
+  },
+  "permGrant": {
+    "message": "Tillåt"
+  },
+  "captureHint": {
+    "message": "Spelat in $DONE$ av $TOTAL$. Bara den del som spelaren har läst in sparas – spela upp eller spola till slutet och tryck sedan på ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Spelat in $DONE$ hittills (direktsändning eller okänd längd). Tryck på ⟳ för att uppdatera.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Inspelningen stoppades: minnesgränsen för en flik (2 GB) har nåtts."
+  },
+  "drmHint": {
+    "message": "DRM-skyddad video – den kan inte sparas."
+  },
+  "settingsCapture": {
+    "message": "Strömmande video"
+  },
+  "captureToggleLabel": {
+    "message": "Spela in strömmande video"
+  },
+  "captureNote": {
+    "message": "Vissa webbplatser lämnar aldrig ut videon som en fil (adressen börjar med blob:) – spelaren tar emot den i delar. Media Grabber sparar delarna medan videon spelas upp och sätter ihop dem, med ljud, när du laddar ned. För det läggs ett litet skript till på varje sida när den läses in, och inspelningen lagras i flikens minne. Börjar gälla när sidan har lästs in igen."
+  },
+  "captureNoteShort": {
+    "message": "För videor utan fil (blob:). Gäller när sidan har lästs in igen."
+  },
+  "settingsA11y": {
+    "message": "Tillgänglighet"
+  },
+  "a11yScaleLabel": {
+    "message": "Gränssnittets storlek"
+  },
+  "a11yContrastLabel": {
+    "message": "Hög kontrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Tydligare text och kanter."
+  },
+  "a11yMotionLabel": {
+    "message": "Minska rörelser"
+  },
+  "a11yMotionDesc": {
+    "message": "Inga animationer eller mjuk rullning."
+  },
+  "a11yTargetsLabel": {
+    "message": "Större knappar och rader"
+  },
+  "a11yTargetsDesc": {
+    "message": "Lättare att träffa med mus eller finger."
+  },
+  "tourAgainButton": {
+    "message": "Visa välkomstrundturen igen"
+  },
+  "closeTitle": {
+    "message": "Stäng"
+  },
+  "welcomeTitle": {
+    "message": "Välkommen till Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Börja med att göra den bekväm att använda. Du kan när som helst ändra detta i Inställningar."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtrera det du ser"
+  },
+  "tourFiltersText": {
+    "message": "Växla mellan alla medier, bilder och videor. Nedanför kan du dölja det som är för litet eller för stort."
+  },
+  "tourTableTitle": {
+    "message": "Välj vad som ska sparas"
+  },
+  "tourTableText": {
+    "message": "Klicka på en rad för att bocka i eller ur den, Shift+klick för ett intervall, dra över rader för flera. Dubbelklick öppnar en förhandsvisning, högerklick visar fler åtgärder. När du håller pekaren över en rad ramas objektet in på sidan."
+  },
+  "tourDownloadTitle": {
+    "message": "Ladda ned"
+  },
+  "tourDownloadText": {
+    "message": "Sparar allt som är ibockat. Kortkommandot gör samma sak utan att öppna det här fönstret."
+  },
+  "tourToolbarTitle": {
+    "message": "Verktygsfält"
+  },
+  "tourToolbarText": {
+    "message": "Öppna i sidopanelen, byt tema, öppna Inställningar (var filerna sparas, inspelning av strömmande video, tillgänglighet) och skanna sidan igen."
+  },
+  "tourNext": {
+    "message": "Nästa"
+  },
+  "tourBack": {
+    "message": "Tillbaka"
+  },
+  "tourDone": {
+    "message": "Klar"
+  },
+  "tourSkip": {
+    "message": "Hoppa över rundturen"
+  },
+  "tourStart": {
+    "message": "Fortsätt"
+  },
+  "tourStep": {
+    "message": "$N$ av $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

@@ -4,6 +4,11 @@ An extension for Chrome and Firefox: it lists every image and video on the
 current page in a table, lets you pick the ones you want and download them —
 with one click, a keyboard shortcut, one by one or as an archive.
 
+<p>
+  <img src="docs/screenshots/list.png" width="400" alt="The Media Grabber window: a table of the page's images and videos with sizes and formats, five of ten rows ticked, and a “Download selected (5)” button">
+  <img src="docs/screenshots/preview.png" width="400" alt="A larger preview of one picture, opened over the table">
+</p>
+
 ## Features
 
 **Finding media**
@@ -40,6 +45,8 @@ with one click, a keyboard shortcut, one by one or as an archive.
 - The selection is **remembered per exact page URL** — come back to the same
   page and you'll see the checkboxes as you left them.
 
+![The page with a red outline around the picture whose row is under the pointer](docs/screenshots/highlight.png)
+
 **Downloading**
 - The "Download selected" button and a **keyboard shortcut** (`Ctrl+Shift+M` by
   default, `⌘+Shift+M` on Mac) download everything ticked in one action, with
@@ -65,7 +72,8 @@ with one click, a keyboard shortcut, one by one or as an archive.
   when you switch tabs and after a new page loads.
 
 **Settings** (the "⚙" icon or via `chrome://extensions`)
-- Interface language: system (the browser's language) or explicitly ru/en/uk.
+- Interface language: system (the browser's language) or one of 54 picked
+  explicitly — see "Languages" below.
 - Theme: system / light / dark (the quick 🌙/☀ toggle in the popup sets light
   or dark by hand; "system" can only be restored here; in "system" the theme
   follows the OS live).
@@ -75,6 +83,51 @@ with one click, a keyboard shortcut, one by one or as an archive.
   own shortcuts page — extensions can't change shortcuts any other way).
 - Clearing the remembered per-page selections (the last 300 pages are kept,
   older ones are evicted automatically).
+- Accessibility (see below) and a button to show the welcome tour again.
+
+<img src="docs/screenshots/settings.png" width="400" alt="Settings: language, theme, where files are saved, keyboard shortcut">
+
+**Accessibility**
+- **Interface size** — 100 %, 115 % or 130 %: the whole window is scaled,
+  text and controls together.
+- **High contrast** — stronger text and borders in both themes; the selected
+  rows get a marker bar, so selection doesn't depend on a background shade.
+- **Reduce motion** — no animations or smooth scrolling. The system setting
+  (`prefers-reduced-motion`) is always respected; this switch forces it.
+- **Larger buttons and rows** — bigger click targets for mouse and touch.
+- Always on: visible keyboard focus, names for icon-only buttons and row
+  checkboxes for screen readers, the status line is announced, table headers
+  can be sorted from the keyboard (Enter/Space), and the welcome tour is a
+  proper modal dialog (focus stays inside, Escape closes it).
+
+<img src="docs/screenshots/dark-contrast.png" width="400" alt="The window in the dark theme with high contrast and larger buttons and rows: selected rows carry a marker bar">
+
+**First run**
+- After the extension is installed, the first time the window is opened it
+  shows a welcome screen with the accessibility settings — so the rest is
+  displayed the way you need it — followed by a four-step tour of the window
+  (filters, the table, the download button, the toolbar). It can be skipped
+  at any point and is shown once; Settings → "Show the welcome tour again"
+  brings it back. An update of the extension does not trigger it.
+
+<p>
+  <img src="docs/screenshots/welcome.png" width="400" alt="The welcome screen with interface size, high contrast, reduce motion and larger buttons">
+  <img src="docs/screenshots/tour.png" width="400" alt="Step 3 of the tour, explaining how to pick rows in the table">
+</p>
+
+**Languages**
+- 54 interface languages: ar, am, bg, bn, ca, cs, da, de, el, en, en_GB,
+  en_US, es, es_419, et, fa, fi, fil, fr, gu, he, hi, hr, hu, id, it, ja, kn,
+  ko, lt, lv, ml, mr, ms, nl, no, pl, pt_BR, pt_PT, ro, ru, sk, sl, sr, sv, sw,
+  ta, te, th, tr, uk, vi, zh_CN, zh_TW.
+- "System" picks the closest one to the browser's language (`pt-AO` → pt_PT,
+  `es-MX` → es_419, `zh-HK` → zh_TW, `nb` → no, …); anything else falls back
+  to English, which is also the manifest's `default_locale`.
+- Arabic, Persian and Hebrew switch the whole window **right-to-left**; sizes,
+  formats, paths and number fields stay left-to-right.
+- Apart from en, ru and uk the translations are machine-made and have not
+  been reviewed by native speakers — corrections are welcome
+  (`public/_locales/<code>/messages.json`).
 
 ## Installation (for development)
 
@@ -107,7 +160,9 @@ npm run build          # dist/chrome and dist/firefox
 | `npm test` | unit tests (Vitest + jsdom); if `ffmpeg` is installed, the video files the muxer produces are also decoded by it end to end |
 | `npm run test:e2e` | e2e in a real Chromium with the extension loaded (Playwright); first time: `npx playwright install chromium` |
 | `npm run zip` | all builds + archives in `dist/`: the full Chrome version, the Chrome Web Store version, Firefox (AMO) and the source archive for AMO |
-| `npm run check` | typecheck + tests + build |
+| `npm run check:locales` | every `_locales/*/messages.json` against `en`: same keys, placeholders and `$TOKENS$`, store length limits |
+| `npm run screenshots` | regenerates `docs/screenshots/*.png` from the real extension on a generated demo page |
+| `npm run check` | typecheck + locale check + tests + build |
 
 How the code is organised, the decisions behind it and the roadmap are in
 [ARCHITECTURE.md](ARCHITECTURE.md).
@@ -136,6 +191,8 @@ receives them.
   cases). Nothing is re-encoded; the quality is whatever the player was
   showing, and if the player switched quality on the fly, the file switches
   too.
+
+<img src="docs/screenshots/videos.png" width="400" alt="The Videos tab: a regular MP4 file and a stream video being recorded, 4 of 6 seconds so far">
 - **Memory.** The recording is kept in the tab's memory, up to 2 GB per tab;
   when you move on to another video the old recording is released.
 - **DRM.** Protected video (Netflix and the like) is not saved — the row is

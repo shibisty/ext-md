@@ -71,7 +71,8 @@ export interface DownloadResult {
 
 export type DownloadMode = 'downloads' | 'zip' | 'directory';
 export type ThemeSetting = 'system' | 'light' | 'dark';
-export type LangSetting = 'auto' | 'ru' | 'en' | 'uk';
+/** 'auto' (follow the browser) or a locale code from shared/locales.ts. */
+export type LangSetting = string;
 
 export interface Settings {
   mg_download_mode: DownloadMode;
@@ -80,7 +81,17 @@ export interface Settings {
   mg_theme: ThemeSetting;
   /** Record stream videos (MediaSource) on pages as they play. */
   mg_capture: boolean;
+  /** Accessibility: interface size in percent. */
+  mg_a11y_scale: A11yScale;
+  /** Accessibility: stronger text and borders. */
+  mg_a11y_contrast: boolean;
+  /** Accessibility: no animations (on top of the system preference). */
+  mg_a11y_motion: boolean;
+  /** Accessibility: larger buttons, checkboxes and rows. */
+  mg_a11y_targets: boolean;
 }
+
+export type A11yScale = 100 | 115 | 130;
 
 /** Error code used across content/background/UI for blobs the browser won't hand over (MSE streams). */
 export const STREAM_UNAVAILABLE = 'stream-unavailable';

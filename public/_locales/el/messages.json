@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — αποθήκευση εικόνων και βίντεο"
+  },
+  "appDesc": {
+    "message": "Βρίσκει όλες τις εικόνες και τα βίντεο της σελίδας και σας επιτρέπει να κατεβάσετε όσα επιλέξετε."
+  },
+  "tabAll": {
+    "message": "Όλα"
+  },
+  "tabImages": {
+    "message": "Εικόνες"
+  },
+  "tabVideos": {
+    "message": "Βίντεο"
+  },
+  "refreshTitle": {
+    "message": "Νέα σάρωση σελίδας"
+  },
+  "themeToggleTitle": {
+    "message": "Αλλαγή θέματος"
+  },
+  "selectAllTitle": {
+    "message": "Επιλογή/αποεπιλογή όλων"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+κλικ ή σύρσιμο για επιλογή πολλών"
+  },
+  "colPicture": {
+    "message": "Εικόνα"
+  },
+  "colSize": {
+    "message": "Μέγεθος"
+  },
+  "colFormat": {
+    "message": "Μορφή"
+  },
+  "selectedLabel": {
+    "message": "Επιλεγμένα: $SELECTED$ από $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Σάρωση σελίδας…"
+  },
+  "emptyDefault": {
+    "message": "Δεν βρέθηκαν εικόνες ή βίντεο σε αυτήν τη σελίδα."
+  },
+  "emptyUnavailable": {
+    "message": "Δεν είναι δυνατή η σάρωση αυτής της σελίδας."
+  },
+  "scanFailed": {
+    "message": "Η σάρωση της σελίδας απέτυχε."
+  },
+  "scanErrorPrefix": {
+    "message": "Σφάλμα σάρωσης: "
+  },
+  "noActiveTab": {
+    "message": "Δεν ήταν δυνατός ο εντοπισμός της ενεργής καρτέλας."
+  },
+  "askSaveLocation": {
+    "message": "Ερώτηση για τη θέση αποθήκευσης κάθε αρχείου"
+  },
+  "downloadButton": {
+    "message": "Λήψη επιλεγμένων ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Λήψη $COUNT$ αρχείων…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Δεν ήταν δυνατή η έναρξη της λήψης."
+  },
+  "statusSuccess": {
+    "message": "Ολοκληρώθηκε: αποθηκεύτηκαν $COUNT$ αρχεία στο Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Αποθηκεύτηκαν $OK$, απέτυχαν: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Σφάλμα: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Άνοιγμα στο πλαϊνό πλαίσιο"
+  },
+  "openSettingsTitle": {
+    "message": "Ρυθμίσεις"
+  },
+  "sizeFrom": {
+    "message": "Από, px"
+  },
+  "sizeTo": {
+    "message": "Έως, px"
+  },
+  "sizeFilterClear": {
+    "message": "Επαναφορά"
+  },
+  "expandTitle": {
+    "message": "Άνοιγμα σε μεγέθυνση"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Άμεση λήψη όλων των αρχείων που βρέθηκαν/επιλέχθηκαν"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — Ρυθμίσεις"
+  },
+  "settingsLanguage": {
+    "message": "Γλώσσα"
+  },
+  "langAuto": {
+    "message": "Συστήματος (γλώσσα προγράμματος περιήγησης)"
+  },
+  "settingsTheme": {
+    "message": "Θέμα"
+  },
+  "themeSystem": {
+    "message": "Συστήματος (προεπιλογή)"
+  },
+  "themeLight": {
+    "message": "Φωτεινό"
+  },
+  "themeDark": {
+    "message": "Σκούρο"
+  },
+  "settingsDownload": {
+    "message": "Πού αποθηκεύονται τα αρχεία"
+  },
+  "modeDownloadsTitle": {
+    "message": "Φάκελος λήψεων"
+  },
+  "modeDownloadsDesc": {
+    "message": "Κάθε αρχείο αποθηκεύεται στο Downloads/<φάκελος>/<ιστότοπος>/… Δεν εμφανίζεται ποτέ παράθυρο διαλόγου."
+  },
+  "subfolderLabel": {
+    "message": "Όνομα υποφακέλου:"
+  },
+  "modeZipTitle": {
+    "message": "Ένα αρχείο .zip"
+  },
+  "modeZipDesc": {
+    "message": "Όλα τα επιλεγμένα αρχεία συμπιέζονται σε ένα .zip και γίνεται μία μόνο λήψη."
+  },
+  "modeDirTitle": {
+    "message": "Φάκελος της επιλογής μου (ερώτηση μία φορά)"
+  },
+  "modeDirDesc": {
+    "message": "Επιλέξτε έναν φάκελο μία φορά — κάθε επόμενη λήψη αποθηκεύεται απευθείας εκεί, χωρίς επαναλαμβανόμενα παράθυρα διαλόγου."
+  },
+  "pickDirButton": {
+    "message": "Επιλογή φακέλου…"
+  },
+  "clearDirButton": {
+    "message": "Κατάργηση φακέλου"
+  },
+  "dirUnsupportedNote": {
+    "message": "Αυτή η λειτουργία απαιτεί πρόγραμμα περιήγησης βασισμένο στο Chromium (Chrome/Edge) — δεν είναι διαθέσιμη εδώ."
+  },
+  "noFolderChosen": {
+    "message": "Δεν έχει επιλεγεί ακόμη φάκελος"
+  },
+  "settingsHotkey": {
+    "message": "Συντόμευση πληκτρολογίου"
+  },
+  "changeHotkeyButton": {
+    "message": "Αλλαγή…"
+  },
+  "hotkeyNotSet": {
+    "message": "δεν έχει οριστεί"
+  },
+  "hotkeyNote": {
+    "message": "Κατεβάζει όλα τα επιλεγμένα στοιχεία (ή όλα όσα βρέθηκαν στην πρώτη σάρωση) χωρίς να ανοίξει το αναδυόμενο παράθυρο, εκτός αν είναι ενεργή η λειτουργία επιλογής φακέλου."
+  },
+  "settingsCache": {
+    "message": "Απομνημόνευση επιλογών ανά σελίδα"
+  },
+  "clearCacheButton": {
+    "message": "Διαγραφή αποθηκευμένων επιλογών"
+  },
+  "cacheNote": {
+    "message": "Το Media Grabber θυμάται ποια πλαίσια ελέγχου αφήσατε ενεργά ή ανενεργά για κάθε ακριβές URL σελίδας και τα επαναφέρει την επόμενη φορά που θα ανοίξετε τη σελίδα."
+  },
+  "savedText": {
+    "message": "Αποθηκεύτηκε"
+  },
+  "ctxSaveThis": {
+    "message": "Αποθήκευση αυτού"
+  },
+  "ctxSelectOnly": {
+    "message": "Επιλογή μόνο αυτού"
+  },
+  "ctxOpenLarge": {
+    "message": "Άνοιγμα σε μεγέθυνση"
+  },
+  "ctxOpenTab": {
+    "message": "Άνοιγμα σε νέα καρτέλα"
+  },
+  "ctxCopyLink": {
+    "message": "Αντιγραφή συνδέσμου"
+  },
+  "ctxLinkCopied": {
+    "message": "Ο σύνδεσμος αντιγράφηκε"
+  },
+  "statusStreamWarning": {
+    "message": "Αποθηκεύτηκαν $OK$, ροές χωρίς εγγραφή: $STREAMFAILED$. Το βίντεο ροής εγγράφεται όσο αναπαράγεται — φορτώστε ξανά τη σελίδα, αναπαραγάγετε το βίντεο και κάντε ξανά λήψη.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Βίντεο ροής χωρίς εγγραφή ακόμη. Φορτώστε ξανά τη σελίδα και αναπαραγάγετε το βίντεο — αποθηκεύεται ό,τι φορτώνει το πρόγραμμα αναπαραγωγής."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Χωρίς προεπισκόπηση: η ροή δεν έχει εγγραφεί ή το αρχείο είναι πολύ μεγάλο για προβολή εδώ. Εμφανίζεται το τελευταίο καρέ που καταγράφηκε."
+  },
+  "ctrlHint": {
+    "message": "Κλικ — επιλογή/αποεπιλογή, Shift+κλικ — εύρος, σύρσιμο — πολλά"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Κανένα παράθυρο διαλόγου."
+  },
+  "modeZipDescShort": {
+    "message": "Ένα αρχείο, μία λήψη."
+  },
+  "modeDirDescShort": {
+    "message": "Ρωτά μία φορά και μετά όχι ξανά."
+  },
+  "permNeeded": {
+    "message": "Το Firefox δεν έχει δώσει ακόμη στο Media Grabber πρόσβαση σε ιστότοπους — χωρίς αυτήν δεν είναι δυνατή η ανάγνωση εξωτερικών αρχείων CSS και πολυμέσων από άλλους ιστότοπους."
+  },
+  "permGrant": {
+    "message": "Να επιτρέπεται"
+  },
+  "captureHint": {
+    "message": "Εγγράφηκαν $DONE$ από $TOTAL$. Αποθηκεύεται μόνο το τμήμα που έχει φορτώσει το πρόγραμμα αναπαραγωγής — αναπαραγάγετε ή προχωρήστε το βίντεο ως το τέλος και πατήστε ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Έχουν εγγραφεί $DONE$ μέχρι στιγμής (ζωντανή ροή ή άγνωστη διάρκεια). Πατήστε ⟳ για ενημέρωση.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Η εγγραφή σταμάτησε: συμπληρώθηκε το όριο μνήμης για μία καρτέλα (2 GB)."
+  },
+  "drmHint": {
+    "message": "Βίντεο με προστασία DRM — δεν είναι δυνατή η αποθήκευσή του."
+  },
+  "settingsCapture": {
+    "message": "Βίντεο ροής"
+  },
+  "captureToggleLabel": {
+    "message": "Εγγραφή βίντεο ροής"
+  },
+  "captureNote": {
+    "message": "Ορισμένοι ιστότοποι δεν παρέχουν ποτέ το βίντεο ως αρχείο (η διεύθυνσή του αρχίζει με blob:) — το πρόγραμμα αναπαραγωγής το λαμβάνει σε τμήματα. Το Media Grabber κρατά αυτά τα τμήματα όσο αναπαράγεται το βίντεο και τα ενώνει, μαζί με τον ήχο, κατά τη λήψη. Για τον σκοπό αυτό προστίθεται ένα μικρό σενάριο σε κάθε σελίδα κατά τη φόρτωσή της και η εγγραφή διατηρείται στη μνήμη της καρτέλας. Ισχύει μετά την επαναφόρτωση της σελίδας."
+  },
+  "captureNoteShort": {
+    "message": "Για βίντεο χωρίς αρχείο (blob:). Ισχύει μετά την επαναφόρτωση της σελίδας."
+  },
+  "settingsA11y": {
+    "message": "Προσβασιμότητα"
+  },
+  "a11yScaleLabel": {
+    "message": "Μέγεθος διεπαφής"
+  },
+  "a11yContrastLabel": {
+    "message": "Υψηλή αντίθεση"
+  },
+  "a11yContrastDesc": {
+    "message": "Πιο έντονο κείμενο και περιγράμματα."
+  },
+  "a11yMotionLabel": {
+    "message": "Μείωση κίνησης"
+  },
+  "a11yMotionDesc": {
+    "message": "Χωρίς κινούμενα εφέ και ομαλή κύλιση."
+  },
+  "a11yTargetsLabel": {
+    "message": "Μεγαλύτερα κουμπιά και γραμμές"
+  },
+  "a11yTargetsDesc": {
+    "message": "Πιο εύκολη στόχευση με ποντίκι ή δάχτυλο."
+  },
+  "tourAgainButton": {
+    "message": "Εμφάνιση της ξενάγησης ξανά"
+  },
+  "closeTitle": {
+    "message": "Κλείσιμο"
+  },
+  "welcomeTitle": {
+    "message": "Καλώς ορίσατε στο Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Πρώτα, προσαρμόστε το ώστε να σας βολεύει. Μπορείτε να αλλάξετε αυτές τις επιλογές οποιαδήποτε στιγμή από τις Ρυθμίσεις."
+  },
+  "tourFiltersTitle": {
+    "message": "Φιλτράρετε όσα βλέπετε"
+  },
+  "tourFiltersText": {
+    "message": "Εναλλαγή μεταξύ όλων των πολυμέσων, εικόνων και βίντεο. Πιο κάτω, αποκρύψτε ό,τι είναι πολύ μικρό ή πολύ μεγάλο σε μέγεθος."
+  },
+  "tourTableTitle": {
+    "message": "Επιλέξτε τι θα αποθηκευτεί"
+  },
+  "tourTableText": {
+    "message": "Κάντε κλικ σε μια γραμμή για να την επιλέξετε ή να την αποεπιλέξετε, Shift+κλικ για εύρος, σύρετε πάνω από γραμμές για πολλές. Το διπλό κλικ ανοίγει προεπισκόπηση, το δεξί κλικ εμφανίζει περισσότερες ενέργειες. Όταν ο δείκτης βρίσκεται πάνω από μια γραμμή, το στοιχείο επισημαίνεται στη σελίδα."
+  },
+  "tourDownloadTitle": {
+    "message": "Λήψη"
+  },
+  "tourDownloadText": {
+    "message": "Αποθηκεύει όλα τα επιλεγμένα. Η συντόμευση πληκτρολογίου κάνει το ίδιο χωρίς να ανοίξει αυτό το παράθυρο."
+  },
+  "tourToolbarTitle": {
+    "message": "Γραμμή εργαλείων"
+  },
+  "tourToolbarText": {
+    "message": "Άνοιγμα στο πλαϊνό πλαίσιο, αλλαγή θέματος, άνοιγμα των Ρυθμίσεων (θέση αποθήκευσης αρχείων, εγγραφή βίντεο ροής, προσβασιμότητα) και νέα σάρωση της σελίδας."
+  },
+  "tourNext": {
+    "message": "Επόμενο"
+  },
+  "tourBack": {
+    "message": "Πίσω"
+  },
+  "tourDone": {
+    "message": "Τέλος"
+  },
+  "tourSkip": {
+    "message": "Παράλειψη ξενάγησης"
+  },
+  "tourStart": {
+    "message": "Συνέχεια"
+  },
+  "tourStep": {
+    "message": "$N$ από $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

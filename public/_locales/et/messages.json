@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – salvesta pilte ja videoid"
+  },
+  "appDesc": {
+    "message": "Leiab lehelt kõik pildid ja videod ning laseb valitud failid alla laadida."
+  },
+  "tabAll": {
+    "message": "Kõik"
+  },
+  "tabImages": {
+    "message": "Pildid"
+  },
+  "tabVideos": {
+    "message": "Videod"
+  },
+  "refreshTitle": {
+    "message": "Skanni leht uuesti"
+  },
+  "themeToggleTitle": {
+    "message": "Vaheta teemat"
+  },
+  "selectAllTitle": {
+    "message": "Vali kõik / tühista valik"
+  },
+  "shiftHint": {
+    "message": "Mitme valimiseks Shift/Ctrl+klõps või lohista"
+  },
+  "colPicture": {
+    "message": "Pilt"
+  },
+  "colSize": {
+    "message": "Suurus"
+  },
+  "colFormat": {
+    "message": "Vorming"
+  },
+  "selectedLabel": {
+    "message": "Valitud: $SELECTED$/$TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Lehe skannimine…"
+  },
+  "emptyDefault": {
+    "message": "Sellelt lehelt ei leitud pilte ega videoid."
+  },
+  "emptyUnavailable": {
+    "message": "Seda lehte ei saa skannida."
+  },
+  "scanFailed": {
+    "message": "Lehe skannimine ebaõnnestus."
+  },
+  "scanErrorPrefix": {
+    "message": "Skannimisviga: "
+  },
+  "noActiveTab": {
+    "message": "Aktiivset vahekaarti ei õnnestunud tuvastada."
+  },
+  "askSaveLocation": {
+    "message": "Küsi iga faili salvestuskohta"
+  },
+  "downloadButton": {
+    "message": "Laadi valitud alla ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Laaditakse alla $COUNT$ fail(i)…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Allalaadimist ei õnnestunud alustada."
+  },
+  "statusSuccess": {
+    "message": "Valmis: $COUNT$ fail(i) salvestati kausta Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Salvestatud: $OK$, nurjus: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Viga: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Ava külgpaneelil"
+  },
+  "openSettingsTitle": {
+    "message": "Seaded"
+  },
+  "sizeFrom": {
+    "message": "Alates, px"
+  },
+  "sizeTo": {
+    "message": "Kuni, px"
+  },
+  "sizeFilterClear": {
+    "message": "Lähtesta"
+  },
+  "expandTitle": {
+    "message": "Ava suuremalt"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Laadi kõik leitud/valitud failid kohe alla"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – Seaded"
+  },
+  "settingsLanguage": {
+    "message": "Keel"
+  },
+  "langAuto": {
+    "message": "Süsteemi (brauseri keel)"
+  },
+  "settingsTheme": {
+    "message": "Teema"
+  },
+  "themeSystem": {
+    "message": "Süsteemi (vaikimisi)"
+  },
+  "themeLight": {
+    "message": "Hele"
+  },
+  "themeDark": {
+    "message": "Tume"
+  },
+  "settingsDownload": {
+    "message": "Failide salvestuskoht"
+  },
+  "modeDownloadsTitle": {
+    "message": "Allalaadimiste kaust"
+  },
+  "modeDownloadsDesc": {
+    "message": "Iga fail salvestatakse asukohta Downloads/<kaust>/<sait>/… Dialoogiakent ei kuvata kunagi."
+  },
+  "subfolderLabel": {
+    "message": "Alamkausta nimi:"
+  },
+  "modeZipTitle": {
+    "message": "Üks .zip-arhiiv"
+  },
+  "modeZipDesc": {
+    "message": "Kõik valitud failid pakitakse ühte .zip-faili ja laaditakse alla ühe korraga."
+  },
+  "modeDirTitle": {
+    "message": "Minu valitud kaust (küsitakse üks kord)"
+  },
+  "modeDirDesc": {
+    "message": "Vali kaust üks kord – edaspidi salvestatakse kõik allalaadimised otse sinna, ilma korduvate dialoogiakendeta."
+  },
+  "pickDirButton": {
+    "message": "Vali kaust…"
+  },
+  "clearDirButton": {
+    "message": "Unusta kaust"
+  },
+  "dirUnsupportedNote": {
+    "message": "See režiim vajab Chromiumil põhinevat brauserit (Chrome/Edge) – siin pole saadaval."
+  },
+  "noFolderChosen": {
+    "message": "Kausta pole veel valitud"
+  },
+  "settingsHotkey": {
+    "message": "Kiirklahv"
+  },
+  "changeHotkeyButton": {
+    "message": "Muuda…"
+  },
+  "hotkeyNotSet": {
+    "message": "määramata"
+  },
+  "hotkeyNote": {
+    "message": "Laadib alla kõik praegu valitud (või esimesel skannimisel kõik leitud) üksused hüpikakent avamata, välja arvatud juhul, kui kasutusel on enda valitud kausta režiim."
+  },
+  "settingsCache": {
+    "message": "Valikute meelespidamine lehe kaupa"
+  },
+  "clearCacheButton": {
+    "message": "Kustuta salvestatud valikud"
+  },
+  "cacheNote": {
+    "message": "Media Grabber jätab iga täpse lehe URL-i kohta meelde, millised märkeruudud jätsid sisse või välja, ja taastab need, kui lehe järgmine kord avad."
+  },
+  "savedText": {
+    "message": "Salvestatud"
+  },
+  "ctxSaveThis": {
+    "message": "Salvesta see"
+  },
+  "ctxSelectOnly": {
+    "message": "Vali ainult see"
+  },
+  "ctxOpenLarge": {
+    "message": "Ava suuremalt"
+  },
+  "ctxOpenTab": {
+    "message": "Ava uuel vahekaardil"
+  },
+  "ctxCopyLink": {
+    "message": "Kopeeri link"
+  },
+  "ctxLinkCopied": {
+    "message": "Link kopeeritud"
+  },
+  "statusStreamWarning": {
+    "message": "Salvestatud: $OK$, lindistamata vooge: $STREAMFAILED$. Voogvideot lindistatakse esitamise ajal – laadi leht uuesti, esita video ja laadi siis uuesti alla.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Voogvideo, millest pole veel midagi lindistatud. Laadi leht uuesti ja esita video – salvestatakse see, mille pleier laadib."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Eelvaadet pole: voogu pole lindistatud või on fail siin kuvamiseks liiga suur. Kuvatakse viimane jäädvustatud kaader."
+  },
+  "ctrlHint": {
+    "message": "Klõps – vali / tühista valik, Shift+klõps – vahemik, lohistamine – mitu"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Dialoogiaknaid pole üldse."
+  },
+  "modeZipDescShort": {
+    "message": "Üks arhiiv, üks allalaadimine."
+  },
+  "modeDirDescShort": {
+    "message": "Küsib korra, edaspidi enam mitte."
+  },
+  "permNeeded": {
+    "message": "Firefox pole laiendusele Media Grabber veel veebisaitidele juurdepääsu andnud – ilma selleta ei saa lugeda väliseid CSS-faile ega teiste saitide meediat."
+  },
+  "permGrant": {
+    "message": "Luba"
+  },
+  "captureHint": {
+    "message": "Lindistatud $DONE$/$TOTAL$. Salvestatakse ainult see osa, mille pleier on laadinud – esita või keri video lõpuni ja vajuta siis ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Seni lindistatud $DONE$ (otseülekanne või teadmata pikkus). Värskendamiseks vajuta ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Lindistamine peatati: ühe vahekaardi mälupiirang (2 GB) sai täis."
+  },
+  "drmHint": {
+    "message": "DRM-kaitsega video – seda ei saa salvestada."
+  },
+  "settingsCapture": {
+    "message": "Voogvideo"
+  },
+  "captureToggleLabel": {
+    "message": "Lindista voogvideot"
+  },
+  "captureNote": {
+    "message": "Mõni sait ei anna videot kunagi failina (selle aadress algab tekstiga blob:) – pleier saab selle tükkidena. Media Grabber hoiab need tükid video esitamise ajal alles ja ühendab need allalaadimisel koos heliga. Selleks lisatakse igale lehele laadimise ajal väike skript ja lindistust hoitakse vahekaardi mälus. Jõustub pärast lehe uuesti laadimist."
+  },
+  "captureNoteShort": {
+    "message": "Failita videote jaoks (blob:). Rakendub pärast lehe uuesti laadimist."
+  },
+  "settingsA11y": {
+    "message": "Ligipääsetavus"
+  },
+  "a11yScaleLabel": {
+    "message": "Liidese suurus"
+  },
+  "a11yContrastLabel": {
+    "message": "Suur kontrastsus"
+  },
+  "a11yContrastDesc": {
+    "message": "Selgem tekst ja piirjooned."
+  },
+  "a11yMotionLabel": {
+    "message": "Vähenda liikumist"
+  },
+  "a11yMotionDesc": {
+    "message": "Ilma animatsioonide ja sujuva kerimiseta."
+  },
+  "a11yTargetsLabel": {
+    "message": "Suuremad nupud ja read"
+  },
+  "a11yTargetsDesc": {
+    "message": "Hiire või sõrmega lihtsam tabada."
+  },
+  "tourAgainButton": {
+    "message": "Näita tutvustavat ringkäiku uuesti"
+  },
+  "closeTitle": {
+    "message": "Sule"
+  },
+  "welcomeTitle": {
+    "message": "Tere tulemast laiendusse Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Kõigepealt seadista aken endale mugavaks. Neid valikuid saab igal ajal seadetes muuta."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtreeri nähtavat"
+  },
+  "tourFiltersText": {
+    "message": "Vaheta kogu meedia, piltide ja videote vahel. Allpool saad suuruse järgi peita liiga väikesed või liiga suured."
+  },
+  "tourTableTitle": {
+    "message": "Vali, mida salvestada"
+  },
+  "tourTableText": {
+    "message": "Real klõpsamine märgib selle või tühistab märke, Shift+klõps valib vahemiku, üle ridade lohistamine valib mitu. Topeltklõps avab eelvaate, paremklõps näitab rohkem toiminguid. Kursori real hoidmisel raamitakse üksus lehel."
+  },
+  "tourDownloadTitle": {
+    "message": "Laadi alla"
+  },
+  "tourDownloadText": {
+    "message": "Salvestab kõik märgitud üksused. Kiirklahv teeb sama ilma seda akent avamata."
+  },
+  "tourToolbarTitle": {
+    "message": "Tööriistariba"
+  },
+  "tourToolbarText": {
+    "message": "Ava külgpaneelil, vaheta teemat, ava seaded (failide salvestuskoht, voogvideo lindistamine, ligipääsetavus) ja skanni leht uuesti."
+  },
+  "tourNext": {
+    "message": "Edasi"
+  },
+  "tourBack": {
+    "message": "Tagasi"
+  },
+  "tourDone": {
+    "message": "Valmis"
+  },
+  "tourSkip": {
+    "message": "Jäta ringkäik vahele"
+  },
+  "tourStart": {
+    "message": "Jätka"
+  },
+  "tourStep": {
+    "message": "$N$/$TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

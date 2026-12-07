@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — desa imatges i vídeos"
+  },
+  "appDesc": {
+    "message": "Troba totes les imatges i els vídeos de la pàgina i et permet baixar els que triïs."
+  },
+  "tabAll": {
+    "message": "Tot"
+  },
+  "tabImages": {
+    "message": "Imatges"
+  },
+  "tabVideos": {
+    "message": "Vídeos"
+  },
+  "refreshTitle": {
+    "message": "Torna a analitzar la pàgina"
+  },
+  "themeToggleTitle": {
+    "message": "Canvia el tema"
+  },
+  "selectAllTitle": {
+    "message": "Selecciona/desselecciona-ho tot"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+clic o arrossega per seleccionar-ne diversos"
+  },
+  "colPicture": {
+    "message": "Imatge"
+  },
+  "colSize": {
+    "message": "Mida"
+  },
+  "colFormat": {
+    "message": "Format"
+  },
+  "selectedLabel": {
+    "message": "Seleccionats: $SELECTED$ de $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "S'està analitzant la pàgina…"
+  },
+  "emptyDefault": {
+    "message": "No s'han trobat imatges ni vídeos en aquesta pàgina."
+  },
+  "emptyUnavailable": {
+    "message": "Aquesta pàgina no es pot analitzar."
+  },
+  "scanFailed": {
+    "message": "No s'ha pogut analitzar la pàgina."
+  },
+  "scanErrorPrefix": {
+    "message": "Error d'anàlisi: "
+  },
+  "noActiveTab": {
+    "message": "No s'ha pogut detectar la pestanya activa."
+  },
+  "askSaveLocation": {
+    "message": "Pregunta on desar cada fitxer"
+  },
+  "downloadButton": {
+    "message": "Baixa la selecció ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "S'estan baixant $COUNT$ fitxer(s)…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "No s'ha pogut iniciar la baixada."
+  },
+  "statusSuccess": {
+    "message": "Fet: s'han desat $COUNT$ fitxer(s) a Downloads/MediaGrabber.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Desats: $OK$; amb errors: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Error: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Obre al tauler lateral"
+  },
+  "openSettingsTitle": {
+    "message": "Configuració"
+  },
+  "sizeFrom": {
+    "message": "Des de, px"
+  },
+  "sizeTo": {
+    "message": "Fins a, px"
+  },
+  "sizeFilterClear": {
+    "message": "Restableix"
+  },
+  "expandTitle": {
+    "message": "Amplia"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Baixa de seguida tots els fitxers trobats/seleccionats"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — Configuració"
+  },
+  "settingsLanguage": {
+    "message": "Idioma"
+  },
+  "langAuto": {
+    "message": "Sistema (idioma del navegador)"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Sistema (per defecte)"
+  },
+  "themeLight": {
+    "message": "Clar"
+  },
+  "themeDark": {
+    "message": "Fosc"
+  },
+  "settingsDownload": {
+    "message": "On es desen els fitxers"
+  },
+  "modeDownloadsTitle": {
+    "message": "Carpeta de baixades"
+  },
+  "modeDownloadsDesc": {
+    "message": "Cada fitxer es desa a Downloads/<carpeta>/<lloc>/… No es mostra mai cap quadre de diàleg."
+  },
+  "subfolderLabel": {
+    "message": "Nom de la subcarpeta:"
+  },
+  "modeZipTitle": {
+    "message": "Un únic arxiu .zip"
+  },
+  "modeZipDesc": {
+    "message": "Tots els fitxers seleccionats es comprimeixen en un sol .zip i es baixen d'un sol cop."
+  },
+  "modeDirTitle": {
+    "message": "Una carpeta que trio jo (es pregunta una vegada)"
+  },
+  "modeDirDesc": {
+    "message": "Tria una carpeta una sola vegada: a partir d'aleshores, totes les baixades s'hi desen directament, sense més quadres de diàleg."
+  },
+  "pickDirButton": {
+    "message": "Tria una carpeta…"
+  },
+  "clearDirButton": {
+    "message": "Oblida la carpeta"
+  },
+  "dirUnsupportedNote": {
+    "message": "Aquest mode requereix un navegador basat en Chromium (Chrome/Edge); aquí no està disponible."
+  },
+  "noFolderChosen": {
+    "message": "Encara no s'ha triat cap carpeta"
+  },
+  "settingsHotkey": {
+    "message": "Drecera de teclat"
+  },
+  "changeHotkeyButton": {
+    "message": "Canvia…"
+  },
+  "hotkeyNotSet": {
+    "message": "sense assignar"
+  },
+  "hotkeyNote": {
+    "message": "Baixa tot el que hi hagi seleccionat (o tot el que s'ha trobat en la primera anàlisi) sense obrir la finestra emergent, tret que el mode de triar carpeta estigui actiu."
+  },
+  "settingsCache": {
+    "message": "Memòria de selecció per pàgina"
+  },
+  "clearCacheButton": {
+    "message": "Esborra les seleccions desades"
+  },
+  "cacheNote": {
+    "message": "Media Grabber recorda quines caselles has deixat marcades o desmarcades a cada URL exacte i les restaura la pròxima vegada que obris la pàgina."
+  },
+  "savedText": {
+    "message": "S'ha desat"
+  },
+  "ctxSaveThis": {
+    "message": "Desa aquest element"
+  },
+  "ctxSelectOnly": {
+    "message": "Selecciona només aquest"
+  },
+  "ctxOpenLarge": {
+    "message": "Amplia"
+  },
+  "ctxOpenTab": {
+    "message": "Obre en una pestanya nova"
+  },
+  "ctxCopyLink": {
+    "message": "Copia l'enllaç"
+  },
+  "ctxLinkCopied": {
+    "message": "S'ha copiat l'enllaç"
+  },
+  "statusStreamWarning": {
+    "message": "Desats: $OK$; vídeos en streaming sense res enregistrat: $STREAMFAILED$. El vídeo en streaming s'enregistra mentre es reprodueix: torna a carregar la pàgina, reprodueix el vídeo i torna a baixar.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Vídeo en streaming del qual encara no s'ha enregistrat res. Torna a carregar la pàgina i reprodueix el vídeo: es desa el que carrega el reproductor."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Sense previsualització: el vídeo en streaming no s'ha enregistrat o el fitxer és massa gran per mostrar-lo aquí. Es mostra l'últim fotograma capturat."
+  },
+  "ctrlHint": {
+    "message": "Clic: selecciona/desselecciona; Shift+clic: interval; arrossegar: diversos"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Sense cap quadre de diàleg."
+  },
+  "modeZipDescShort": {
+    "message": "Un arxiu, una baixada."
+  },
+  "modeDirDescShort": {
+    "message": "Pregunta una vegada i prou."
+  },
+  "permNeeded": {
+    "message": "El Firefox encara no ha donat a Media Grabber accés als llocs web; sense aquest accés no es poden llegir els fitxers CSS externs ni el contingut multimèdia d'altres llocs."
+  },
+  "permGrant": {
+    "message": "Permet"
+  },
+  "captureHint": {
+    "message": "Enregistrat: $DONE$ de $TOTAL$. Només es desa la part que ha carregat el reproductor: reprodueix el vídeo o avança fins al final i prem ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Enregistrat fins ara: $DONE$ (emissió en directe o durada desconeguda). Prem ⟳ per actualitzar.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "L'enregistrament s'ha aturat: s'ha arribat al límit de memòria per pestanya (2 GB)."
+  },
+  "drmHint": {
+    "message": "Vídeo protegit amb DRM: no es pot desar."
+  },
+  "settingsCapture": {
+    "message": "Vídeo en streaming"
+  },
+  "captureToggleLabel": {
+    "message": "Enregistra el vídeo en streaming"
+  },
+  "captureNote": {
+    "message": "Alguns llocs no ofereixen mai el vídeo com a fitxer (la seva adreça comença per blob:): el reproductor el rep a trossos. Media Grabber conserva aquests trossos mentre es reprodueix el vídeo i els uneix, amb so, en baixar-lo. Per fer-ho, s'afegeix un petit script a cada pàgina mentre es carrega i l'enregistrament es conserva a la memòria de la pestanya. Té efecte després de tornar a carregar la pàgina."
+  },
+  "captureNoteShort": {
+    "message": "Per a vídeos sense fitxer (blob:). S'aplica després de tornar a carregar la pàgina."
+  },
+  "settingsA11y": {
+    "message": "Accessibilitat"
+  },
+  "a11yScaleLabel": {
+    "message": "Mida de la interfície"
+  },
+  "a11yContrastLabel": {
+    "message": "Contrast alt"
+  },
+  "a11yContrastDesc": {
+    "message": "Text i vores més marcats."
+  },
+  "a11yMotionLabel": {
+    "message": "Redueix el moviment"
+  },
+  "a11yMotionDesc": {
+    "message": "Sense animacions ni desplaçament suau."
+  },
+  "a11yTargetsLabel": {
+    "message": "Botons i files més grans"
+  },
+  "a11yTargetsDesc": {
+    "message": "Més fàcils d'encertar amb el ratolí o amb el dit."
+  },
+  "tourAgainButton": {
+    "message": "Torna a mostrar la visita guiada"
+  },
+  "closeTitle": {
+    "message": "Tanca"
+  },
+  "welcomeTitle": {
+    "message": "Et donem la benvinguda a Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Primer, ajusta'l perquè et sigui còmode d'utilitzar. Pots canviar aquestes opcions en qualsevol moment a Configuració."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtra el que veus"
+  },
+  "tourFiltersText": {
+    "message": "Canvia entre tot el contingut, imatges i vídeos. A sota, amaga per mida el que sigui massa petit o massa gran."
+  },
+  "tourTableTitle": {
+    "message": "Tria què vols desar"
+  },
+  "tourTableText": {
+    "message": "Fes clic en una fila per marcar-la o desmarcar-la, Shift+clic per a un interval o arrossega per les files per marcar-ne diverses. El doble clic obre una previsualització i el clic dret mostra més accions. En passar el cursor per una fila, l'element es ressalta a la pàgina."
+  },
+  "tourDownloadTitle": {
+    "message": "Baixa"
+  },
+  "tourDownloadText": {
+    "message": "Desa tot el que estigui marcat. La drecera de teclat fa el mateix sense obrir aquesta finestra."
+  },
+  "tourToolbarTitle": {
+    "message": "Barra d'eines"
+  },
+  "tourToolbarText": {
+    "message": "Obre al tauler lateral, canvia el tema, obre Configuració (on es desen els fitxers, enregistrament de vídeo en streaming, accessibilitat) i torna a analitzar la pàgina."
+  },
+  "tourNext": {
+    "message": "Següent"
+  },
+  "tourBack": {
+    "message": "Enrere"
+  },
+  "tourDone": {
+    "message": "Fet"
+  },
+  "tourSkip": {
+    "message": "Omet la visita"
+  },
+  "tourStart": {
+    "message": "Continua"
+  },
+  "tourStep": {
+    "message": "$N$ de $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

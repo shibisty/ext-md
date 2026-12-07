@@ -3,16 +3,20 @@
 // and had already drifted apart.
 
 import { loadCatalog, localizeDom, t } from '../shared/i18n';
+import { LOCALES, toLangTag } from '../shared/locales';
 import { clearAllSelections } from '../shared/selection-cache';
 import { saveSetting } from '../shared/settings';
 import type { DownloadMode, LangSetting, Settings, ThemeSetting } from '../shared/types';
 import { clearDirHandle, isDirectoryModeSupported, loadDirHandle, pickDirectory } from './fs-handle';
+import { renderA11yControls } from './a11y';
 import { applyTheme } from './theme';
 import { IS_FIREFOX } from '../shared/env';
 
 export interface SettingsFormHooks {
   /** Called after the UI language changed and static text was re-localized. */
   onLanguageChanged?: () => void;
+  /** "Show the welcome tour again" was pressed. */
+  onTourRequested?: () => void;
   /** Called with the new settings object after any change is saved. */
   onChanged?: (settings: Settings) => void;
 }
@@ -35,6 +39,14 @@ export function shortcutsPageUrl(): string {
 export function initSettingsForm(root: ParentNode, initial: Settings, hooks: SettingsFormHooks = {}): SettingsForm {
   let settings = { ...initial };
   const langSelect = byId<HTMLSelectElement>(root, 'langSelect');
+  // "System" comes from the markup; the languages come from the table.
+  for (const locale of LOCALES) {
+    const option = document.createElement('option');
+    option.value = locale.code;
+    option.textContent = locale.name;
+    option.lang = toLangTag(locale.code);
+    langSelect.appendChild(option);
+  }
   const themeSelect = byId<HTMLSelectElement>(root, 'themeSelect');
   const subfolderInput = byId<HTMLInputElement>(root, 'subfolderInput');
   const pickDirBtn = byId<HTMLButtonElement>(root, 'pickDirBtn');
@@ -46,6 +58,10 @@ export function initSettingsForm(root: ParentNode, initial: Settings, hooks: Set
   const changeHotkeyBtn = byId<HTMLButtonElement>(root, 'changeHotkeyBtn');
   const clearCacheBtn = byId<HTMLButtonElement>(root, 'clearCacheBtn');
   const captureToggle = byId<HTMLInputElement>(root, 'captureToggle');
+  const a11y = renderA11yControls(byId<HTMLElement>(root, 'a11yControls'), settings, (key, value) => void save(key, value as Settings[typeof key]));
+  // Only the popup / side panel have a window to tour.
+  const tourBtn = root.querySelector<HTMLButtonElement>('#tourBtn');
+  tourBtn?.addEventListener('click', () => hooks.onTourRequested?.());
   const savedNote = byId<HTMLElement>(root, 'savedNote');
   const radios = () => Array.from(root.querySelectorAll<HTMLInputElement>('input[name="dlmode"]'));
 
@@ -158,6 +174,7 @@ export function initSettingsForm(root: ParentNode, initial: Settings, hooks: Set
       themeSelect.value = settings.mg_theme;
       subfolderInput.value = settings.mg_subfolder;
       captureToggle.checked = settings.mg_capture;
+      a11y.fill(settings);
       for (const r of radios()) r.checked = r.value === settings.mg_download_mode;
       // Best effort: these must never block the view from showing.
       await Promise.allSettled([refreshDirStatus(), refreshHotkey()]);

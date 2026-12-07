@@ -145,7 +145,7 @@ interface Fixtures {
   context: BrowserContext;
   extensionId: string;
   worker: () => Promise<Worker>;
-  openPopup: (page: Page, file?: string) => Promise<Page>;
+  openPopup: (page: Page, file?: string, options?: { welcome?: boolean }) => Promise<Page>;
 }
 
 export const test = base.extend<Fixtures>({
@@ -184,8 +184,11 @@ export const test = base.extend<Fixtures>({
     await use(new URL(w.url()).host);
   },
   openPopup: async ({ context, extensionId, worker }, use) => {
-    await use(async (page, file = 'popup.html') => {
+    await use(async (page, file = 'popup.html', { welcome = false }: { welcome?: boolean } = {}) => {
       const sw = await worker();
+      // A fresh profile counts as a first install; only the tests about the
+      // welcome screen want to see it.
+      if (!welcome) await sw.evaluate(() => chrome.storage.local.remove('mg_onboarding_pending'));
       const tabId = await sw.evaluate(async (url) => (await chrome.tabs.query({ url }))[0]?.id, page.url());
       if (tabId === undefined) throw new Error(`tab not found for ${page.url()}`);
       const popup = await context.newPage();

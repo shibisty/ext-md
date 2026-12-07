@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — resim ve videoları kaydedin"
+  },
+  "appDesc": {
+    "message": "Sayfadaki tüm resim ve videoları bulur, seçtiklerinizi indirmenizi sağlar."
+  },
+  "tabAll": {
+    "message": "Tümü"
+  },
+  "tabImages": {
+    "message": "Resimler"
+  },
+  "tabVideos": {
+    "message": "Videolar"
+  },
+  "refreshTitle": {
+    "message": "Sayfayı yeniden tara"
+  },
+  "themeToggleTitle": {
+    "message": "Temayı değiştir"
+  },
+  "selectAllTitle": {
+    "message": "Tümünü seç/seçimi kaldır"
+  },
+  "shiftHint": {
+    "message": "Birden fazla seçmek için Shift/Ctrl+tıklayın veya sürükleyin"
+  },
+  "colPicture": {
+    "message": "Resim"
+  },
+  "colSize": {
+    "message": "Boyut"
+  },
+  "colFormat": {
+    "message": "Biçim"
+  },
+  "selectedLabel": {
+    "message": "Seçilen: $SELECTED$/$TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Sayfa taranıyor…"
+  },
+  "emptyDefault": {
+    "message": "Bu sayfada resim veya video bulunamadı."
+  },
+  "emptyUnavailable": {
+    "message": "Bu sayfa taranamıyor."
+  },
+  "scanFailed": {
+    "message": "Sayfa taranamadı."
+  },
+  "scanErrorPrefix": {
+    "message": "Tarama hatası: "
+  },
+  "noActiveTab": {
+    "message": "Etkin sekme belirlenemedi."
+  },
+  "askSaveLocation": {
+    "message": "Her dosyanın nereye kaydedileceğini sor"
+  },
+  "downloadButton": {
+    "message": "Seçilenleri indir ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "$COUNT$ dosya indiriliyor…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "İndirme başlatılamadı."
+  },
+  "statusSuccess": {
+    "message": "Tamamlandı: $COUNT$ dosya Downloads/MediaGrabber klasörüne kaydedildi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Kaydedilen: $OK$, başarısız: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Hata: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Yan panelde aç"
+  },
+  "openSettingsTitle": {
+    "message": "Ayarlar"
+  },
+  "sizeFrom": {
+    "message": "En az, px"
+  },
+  "sizeTo": {
+    "message": "En çok, px"
+  },
+  "sizeFilterClear": {
+    "message": "Sıfırla"
+  },
+  "expandTitle": {
+    "message": "Daha büyük aç"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Bulunan/seçilen tüm dosyaları hemen indir"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — Ayarlar"
+  },
+  "settingsLanguage": {
+    "message": "Dil"
+  },
+  "langAuto": {
+    "message": "Sistem (tarayıcı dili)"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Sistem (varsayılan)"
+  },
+  "themeLight": {
+    "message": "Açık"
+  },
+  "themeDark": {
+    "message": "Koyu"
+  },
+  "settingsDownload": {
+    "message": "Dosyaların kaydedileceği yer"
+  },
+  "modeDownloadsTitle": {
+    "message": "İndirilenler klasörü"
+  },
+  "modeDownloadsDesc": {
+    "message": "Her dosya Downloads/<klasör>/<site>/… konumuna kaydedilir. Hiçbir zaman iletişim kutusu gösterilmez."
+  },
+  "subfolderLabel": {
+    "message": "Alt klasör adı:"
+  },
+  "modeZipTitle": {
+    "message": "Tek bir .zip arşivi"
+  },
+  "modeZipDesc": {
+    "message": "Seçilen tüm dosyalar tek bir .zip içinde toplanır ve tek seferde indirilir."
+  },
+  "modeDirTitle": {
+    "message": "Seçtiğim klasör (bir kez sorulur)"
+  },
+  "modeDirDesc": {
+    "message": "Klasörü bir kez seçin; sonraki tüm indirmeler, tekrar iletişim kutusu gösterilmeden doğrudan oraya kaydedilir."
+  },
+  "pickDirButton": {
+    "message": "Klasör seç…"
+  },
+  "clearDirButton": {
+    "message": "Klasörü unut"
+  },
+  "dirUnsupportedNote": {
+    "message": "Bu mod Chromium tabanlı bir tarayıcı (Chrome/Edge) gerektirir; burada kullanılamaz."
+  },
+  "noFolderChosen": {
+    "message": "Henüz klasör seçilmedi"
+  },
+  "settingsHotkey": {
+    "message": "Klavye kısayolu"
+  },
+  "changeHotkeyButton": {
+    "message": "Değiştir…"
+  },
+  "hotkeyNotSet": {
+    "message": "ayarlanmadı"
+  },
+  "hotkeyNote": {
+    "message": "Klasör seçme modu etkin değilse, açılır pencereyi açmadan o anda seçili olan her şeyi (ilk taramada ise bulunan tüm öğeleri) indirir."
+  },
+  "settingsCache": {
+    "message": "Sayfa bazında seçim belleği"
+  },
+  "clearCacheButton": {
+    "message": "Kayıtlı seçimleri temizle"
+  },
+  "cacheNote": {
+    "message": "Media Grabber, her sayfanın tam URL’si için hangi onay kutularını işaretli veya işaretsiz bıraktığınızı hatırlar ve o sayfayı bir sonraki açışınızda bunları geri yükler."
+  },
+  "savedText": {
+    "message": "Kaydedildi"
+  },
+  "ctxSaveThis": {
+    "message": "Bunu kaydet"
+  },
+  "ctxSelectOnly": {
+    "message": "Yalnızca bunu seç"
+  },
+  "ctxOpenLarge": {
+    "message": "Daha büyük aç"
+  },
+  "ctxOpenTab": {
+    "message": "Yeni sekmede aç"
+  },
+  "ctxCopyLink": {
+    "message": "Bağlantıyı kopyala"
+  },
+  "ctxLinkCopied": {
+    "message": "Bağlantı kopyalandı"
+  },
+  "statusStreamWarning": {
+    "message": "Kaydedilen: $OK$, kaydı alınmamış akış: $STREAMFAILED$. Akış videosu oynatılırken kayda alınır; sayfayı yeniden yükleyin, videoyu oynatın ve tekrar indirin.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Henüz kaydı alınmamış akış videosu. Sayfayı yeniden yükleyip videoyu oynatın; oynatıcının yüklediği kısım kaydedilir."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Önizleme yok: Akış kayda alınmadı veya dosya burada gösterilemeyecek kadar büyük. Yakalanan son kare gösteriliyor."
+  },
+  "ctrlHint": {
+    "message": "Tıklama — seç/seçimi kaldır, Shift+tıklama — aralık, sürükleme — birden fazla"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Hiç iletişim kutusu yok."
+  },
+  "modeZipDescShort": {
+    "message": "Tek arşiv, tek indirme."
+  },
+  "modeDirDescShort": {
+    "message": "Bir kez sorar, sonra sormaz."
+  },
+  "permNeeded": {
+    "message": "Firefox, Media Grabber’a henüz web sitelerine erişim izni vermedi; bu izin olmadan harici CSS dosyaları ve siteler arası medya okunamaz."
+  },
+  "permGrant": {
+    "message": "İzin ver"
+  },
+  "captureHint": {
+    "message": "$TOTAL$ içinden $DONE$ kayda alındı. Yalnızca oynatıcının yüklediği kısım kaydedilir; videoyu sonuna kadar oynatın veya ileri sarın, ardından ⟳ düğmesine basın.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Şu ana kadar $DONE$ kayda alındı (canlı yayın veya süre bilinmiyor). Güncellemek için ⟳ düğmesine basın.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Kayıt durduruldu: Tek sekme için bellek sınırına (2 GB) ulaşıldı."
+  },
+  "drmHint": {
+    "message": "DRM korumalı video; kaydedilemez."
+  },
+  "settingsCapture": {
+    "message": "Akış videosu"
+  },
+  "captureToggleLabel": {
+    "message": "Akış videosunu kayda al"
+  },
+  "captureNote": {
+    "message": "Bazı siteler videoyu dosya olarak sunmaz (adresi blob: ile başlar); oynatıcı videoyu parçalar hâlinde alır. Media Grabber, video oynatılırken bu parçaları saklar ve indirme sırasında sesle birlikte birleştirir. Bunun için her sayfaya yüklenirken küçük bir komut dosyası eklenir ve kayıt sekmenin belleğinde tutulur. Değişiklik, sayfa yeniden yüklendikten sonra geçerli olur."
+  },
+  "captureNoteShort": {
+    "message": "Dosyası olmayan videolar (blob:) için. Sayfa yeniden yüklendikten sonra geçerli olur."
+  },
+  "settingsA11y": {
+    "message": "Erişilebilirlik"
+  },
+  "a11yScaleLabel": {
+    "message": "Arayüz boyutu"
+  },
+  "a11yContrastLabel": {
+    "message": "Yüksek kontrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Daha belirgin metin ve kenarlıklar."
+  },
+  "a11yMotionLabel": {
+    "message": "Hareketi azalt"
+  },
+  "a11yMotionDesc": {
+    "message": "Animasyon ve yumuşak kaydırma yok."
+  },
+  "a11yTargetsLabel": {
+    "message": "Daha büyük düğmeler ve satırlar"
+  },
+  "a11yTargetsDesc": {
+    "message": "Fareyle veya parmakla tıklamak daha kolay."
+  },
+  "tourAgainButton": {
+    "message": "Karşılama turunu yeniden göster"
+  },
+  "closeTitle": {
+    "message": "Kapat"
+  },
+  "welcomeTitle": {
+    "message": "Media Grabber’a hoş geldiniz"
+  },
+  "welcomeText": {
+    "message": "Önce kullanımı sizin için rahat hâle getirin. Bunları istediğiniz zaman Ayarlar’dan değiştirebilirsiniz."
+  },
+  "tourFiltersTitle": {
+    "message": "Gördüklerinizi filtreleyin"
+  },
+  "tourFiltersText": {
+    "message": "Tüm medya, resimler ve videolar arasında geçiş yapın. Aşağıda, çok küçük veya çok büyük olanları boyuta göre gizleyin."
+  },
+  "tourTableTitle": {
+    "message": "Kaydedilecekleri seçin"
+  },
+  "tourTableText": {
+    "message": "İşaretlemek veya işareti kaldırmak için bir satıra tıklayın, aralık seçmek için Shift+tıklayın, birden fazla seçmek için satırlar üzerinde sürükleyin. Çift tıklama önizlemeyi açar, sağ tıklama diğer işlemleri gösterir. Fareyi bir satırın üzerine getirdiğinizde öğe sayfada çerçeve içine alınır."
+  },
+  "tourDownloadTitle": {
+    "message": "İndirme"
+  },
+  "tourDownloadText": {
+    "message": "İşaretli olan her şeyi kaydeder. Klavye kısayolu aynı işlemi bu pencereyi açmadan yapar."
+  },
+  "tourToolbarTitle": {
+    "message": "Araç çubuğu"
+  },
+  "tourToolbarText": {
+    "message": "Yan panelde açın, temayı değiştirin, Ayarlar’ı açın (dosyaların kaydedileceği yer, akış videosu kaydı, erişilebilirlik) ve sayfayı yeniden tarayın."
+  },
+  "tourNext": {
+    "message": "İleri"
+  },
+  "tourBack": {
+    "message": "Geri"
+  },
+  "tourDone": {
+    "message": "Bitti"
+  },
+  "tourSkip": {
+    "message": "Turu atla"
+  },
+  "tourStart": {
+    "message": "Devam"
+  },
+  "tourStep": {
+    "message": "$N$/$TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

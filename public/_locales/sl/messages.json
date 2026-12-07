@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – shranjevanje slik in videoposnetkov"
+  },
+  "appDesc": {
+    "message": "Poišče vse slike in videoposnetke na strani in omogoča prenos tistih, ki jih izberete."
+  },
+  "tabAll": {
+    "message": "Vse"
+  },
+  "tabImages": {
+    "message": "Slike"
+  },
+  "tabVideos": {
+    "message": "Videoposnetki"
+  },
+  "refreshTitle": {
+    "message": "Znova preglej stran"
+  },
+  "themeToggleTitle": {
+    "message": "Preklopi temo"
+  },
+  "selectAllTitle": {
+    "message": "Izberi/odznači vse"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+klik ali vlečenje – izbira več elementov"
+  },
+  "colPicture": {
+    "message": "Slika"
+  },
+  "colSize": {
+    "message": "Velikost"
+  },
+  "colFormat": {
+    "message": "Format"
+  },
+  "selectedLabel": {
+    "message": "Izbrano: $SELECTED$ od $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Pregledovanje strani …"
+  },
+  "emptyDefault": {
+    "message": "Na tej strani ni bilo najdenih slik ali videoposnetkov."
+  },
+  "emptyUnavailable": {
+    "message": "Te strani ni mogoče pregledati."
+  },
+  "scanFailed": {
+    "message": "Strani ni bilo mogoče pregledati."
+  },
+  "scanErrorPrefix": {
+    "message": "Napaka pri pregledu: "
+  },
+  "noActiveTab": {
+    "message": "Dejavnega zavihka ni bilo mogoče zaznati."
+  },
+  "askSaveLocation": {
+    "message": "Vprašaj, kam shraniti posamezno datoteko"
+  },
+  "downloadButton": {
+    "message": "Prenesi izbrano ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Prenašanje datotek: $COUNT$ …",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Prenosa ni bilo mogoče začeti."
+  },
+  "statusSuccess": {
+    "message": "Končano. Število datotek, shranjenih v Downloads/MediaGrabber: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Shranjeno: $OK$, neuspelo: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Napaka: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Odpri v stranski plošči"
+  },
+  "openSettingsTitle": {
+    "message": "Nastavitve"
+  },
+  "sizeFrom": {
+    "message": "Od, px"
+  },
+  "sizeTo": {
+    "message": "Do, px"
+  },
+  "sizeFilterClear": {
+    "message": "Ponastavi"
+  },
+  "expandTitle": {
+    "message": "Odpri povečano"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Takoj prenesi vse najdene/izbrane datoteke"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – nastavitve"
+  },
+  "settingsLanguage": {
+    "message": "Jezik"
+  },
+  "langAuto": {
+    "message": "Sistemski (jezik brskalnika)"
+  },
+  "settingsTheme": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Sistemska (privzeto)"
+  },
+  "themeLight": {
+    "message": "Svetla"
+  },
+  "themeDark": {
+    "message": "Temna"
+  },
+  "settingsDownload": {
+    "message": "Kam se shranjujejo datoteke"
+  },
+  "modeDownloadsTitle": {
+    "message": "Mapa Prenosi"
+  },
+  "modeDownloadsDesc": {
+    "message": "Vsaka datoteka se shrani v Downloads/<mapa>/<spletno mesto>/… Pogovorno okno se nikoli ne prikaže."
+  },
+  "subfolderLabel": {
+    "message": "Ime podmape:"
+  },
+  "modeZipTitle": {
+    "message": "En arhiv .zip"
+  },
+  "modeZipDesc": {
+    "message": "Vse izbrane datoteke se zapakirajo v en arhiv .zip in prenesejo naenkrat."
+  },
+  "modeDirTitle": {
+    "message": "Mapa po moji izbiri (vpraša enkrat)"
+  },
+  "modeDirDesc": {
+    "message": "Mapo izberete enkrat – vsi nadaljnji prenosi se shranijo neposredno vanjo, brez ponovnih pogovornih oken."
+  },
+  "pickDirButton": {
+    "message": "Izberi mapo …"
+  },
+  "clearDirButton": {
+    "message": "Pozabi mapo"
+  },
+  "dirUnsupportedNote": {
+    "message": "Ta način zahteva brskalnik, ki temelji na platformi Chromium (Chrome/Edge) – tukaj ni na voljo."
+  },
+  "noFolderChosen": {
+    "message": "Mapa še ni izbrana"
+  },
+  "settingsHotkey": {
+    "message": "Bližnjica na tipkovnici"
+  },
+  "changeHotkeyButton": {
+    "message": "Spremeni …"
+  },
+  "hotkeyNotSet": {
+    "message": "ni nastavljena"
+  },
+  "hotkeyNote": {
+    "message": "Prenese vse, kar je trenutno izbrano (ali vse najdeno ob prvem pregledu), ne da bi se odprlo pojavno okno – razen kadar je vključen način z izbiro mape."
+  },
+  "settingsCache": {
+    "message": "Pomnjenje izbire po straneh"
+  },
+  "clearCacheButton": {
+    "message": "Počisti shranjene izbire"
+  },
+  "cacheNote": {
+    "message": "Media Grabber si za vsak natančen URL strani zapomni, katera potrditvena polja ste pustili označena ali neoznačena, in jih obnovi, ko stran naslednjič odprete."
+  },
+  "savedText": {
+    "message": "Shranjeno"
+  },
+  "ctxSaveThis": {
+    "message": "Shrani to"
+  },
+  "ctxSelectOnly": {
+    "message": "Izberi samo to"
+  },
+  "ctxOpenLarge": {
+    "message": "Odpri povečano"
+  },
+  "ctxOpenTab": {
+    "message": "Odpri v novem zavihku"
+  },
+  "ctxCopyLink": {
+    "message": "Kopiraj povezavo"
+  },
+  "ctxLinkCopied": {
+    "message": "Povezava je kopirana"
+  },
+  "statusStreamWarning": {
+    "message": "Shranjeno: $OK$, tokovi brez posnetka: $STREAMFAILED$. Pretočni video se snema med predvajanjem – znova naložite stran, predvajajte videoposnetek in ga prenesite še enkrat.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Pretočni video, za katerega še ni posnetka. Znova naložite stran in predvajajte videoposnetek – shrani se tisto, kar naloži predvajalnik."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Predogled ni na voljo: tok ni bil posnet ali pa je datoteka prevelika za prikaz. Prikazana je zadnja zajeta sličica."
+  },
+  "ctrlHint": {
+    "message": "Klik – izberi/odznači, Shift+klik – obseg, vlečenje – več elementov"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Povsem brez pogovornih oken."
+  },
+  "modeZipDescShort": {
+    "message": "En arhiv, en prenos."
+  },
+  "modeDirDescShort": {
+    "message": "Vpraša enkrat, nato nič več."
+  },
+  "permNeeded": {
+    "message": "Firefox razširitvi Media Grabber še ni dovolil dostopa do spletnih mest – brez tega ni mogoče brati zunanjih datotek CSS in predstavnosti z drugih spletnih mest."
+  },
+  "permGrant": {
+    "message": "Dovoli"
+  },
+  "captureHint": {
+    "message": "Posneto: $DONE$ od $TOTAL$. Shrani se samo del, ki ga je naložil predvajalnik – videoposnetek predvajajte ali previjte do konca, nato pritisnite ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Doslej posneto: $DONE$ (prenos v živo ali neznana dolžina). Za posodobitev pritisnite ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Snemanje je ustavljeno: dosežena je omejitev pomnilnika za en zavihek (2 GB)."
+  },
+  "drmHint": {
+    "message": "Videoposnetek z zaščito DRM – ni ga mogoče shraniti."
+  },
+  "settingsCapture": {
+    "message": "Pretočni video"
+  },
+  "captureToggleLabel": {
+    "message": "Snemaj pretočni video"
+  },
+  "captureNote": {
+    "message": "Nekatera spletna mesta videoposnetka nikoli ne ponudijo kot datoteko (njegov naslov se začne z blob:) – predvajalnik ga prejema po delih. Media Grabber te dele med predvajanjem hrani in jih ob prenosu združi skupaj z zvokom. Zato se vsaki strani ob nalaganju doda majhen skript, posnetek pa se hrani v pomnilniku zavihka. Sprememba začne veljati po ponovnem nalaganju strani."
+  },
+  "captureNoteShort": {
+    "message": "Za videoposnetke brez datoteke (blob:). Velja po ponovnem nalaganju strani."
+  },
+  "settingsA11y": {
+    "message": "Dostopnost"
+  },
+  "a11yScaleLabel": {
+    "message": "Velikost vmesnika"
+  },
+  "a11yContrastLabel": {
+    "message": "Visok kontrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Izrazitejše besedilo in obrobe."
+  },
+  "a11yMotionLabel": {
+    "message": "Zmanjšaj gibanje"
+  },
+  "a11yMotionDesc": {
+    "message": "Brez animacij in gladkega drsenja."
+  },
+  "a11yTargetsLabel": {
+    "message": "Večji gumbi in vrstice"
+  },
+  "a11yTargetsDesc": {
+    "message": "Lažje jih je zadeti z miško ali prstom."
+  },
+  "tourAgainButton": {
+    "message": "Znova prikaži uvodni vodič"
+  },
+  "closeTitle": {
+    "message": "Zapri"
+  },
+  "welcomeTitle": {
+    "message": "Dobrodošli v razširitvi Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Najprej si vse prilagodite, da bo uporaba udobna. To lahko kadar koli spremenite v nastavitvah."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtrirajte prikaz"
+  },
+  "tourFiltersText": {
+    "message": "Preklapljajte med vso predstavnostjo, slikami in videoposnetki. Spodaj lahko po velikosti skrijete, kar je premajhno ali preveliko."
+  },
+  "tourTableTitle": {
+    "message": "Izberite, kaj želite shraniti"
+  },
+  "tourTableText": {
+    "message": "Kliknite vrstico, da jo označite ali odznačite, s Shift+klik izberete obseg, z vlečenjem čez vrstice pa več hkrati. Dvoklik odpre predogled, desni klik prikaže več dejanj. Ko se s kazalcem pomaknete na vrstico, se element na strani obrobi."
+  },
+  "tourDownloadTitle": {
+    "message": "Prenos"
+  },
+  "tourDownloadText": {
+    "message": "Shrani vse, kar je označeno. Bližnjica na tipkovnici naredi enako, ne da bi odprli to okno."
+  },
+  "tourToolbarTitle": {
+    "message": "Orodna vrstica"
+  },
+  "tourToolbarText": {
+    "message": "Odpiranje v stranski plošči, preklop teme, odpiranje nastavitev (kam se shranjujejo datoteke, snemanje pretočnega videa, dostopnost) in ponoven pregled strani."
+  },
+  "tourNext": {
+    "message": "Naprej"
+  },
+  "tourBack": {
+    "message": "Nazaj"
+  },
+  "tourDone": {
+    "message": "Končano"
+  },
+  "tourSkip": {
+    "message": "Preskoči vodič"
+  },
+  "tourStart": {
+    "message": "Nadaljuj"
+  },
+  "tourStep": {
+    "message": "$N$ od $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

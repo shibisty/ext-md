@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — 儲存圖片和影片"
+  },
+  "appDesc": {
+    "message": "找出網頁上的所有圖片和影片，並下載你選取的項目。"
+  },
+  "tabAll": {
+    "message": "全部"
+  },
+  "tabImages": {
+    "message": "圖片"
+  },
+  "tabVideos": {
+    "message": "影片"
+  },
+  "refreshTitle": {
+    "message": "重新掃描網頁"
+  },
+  "themeToggleTitle": {
+    "message": "切換主題"
+  },
+  "selectAllTitle": {
+    "message": "全選/取消全選"
+  },
+  "shiftHint": {
+    "message": "按住 Shift/Ctrl 並按一下，或拖曳以選取多個項目"
+  },
+  "colPicture": {
+    "message": "圖片"
+  },
+  "colSize": {
+    "message": "尺寸"
+  },
+  "colFormat": {
+    "message": "格式"
+  },
+  "selectedLabel": {
+    "message": "已選取：$SELECTED$ / $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "正在掃描網頁…"
+  },
+  "emptyDefault": {
+    "message": "在這個網頁上找不到圖片或影片。"
+  },
+  "emptyUnavailable": {
+    "message": "這個網頁不支援掃描。"
+  },
+  "scanFailed": {
+    "message": "無法掃描網頁。"
+  },
+  "scanErrorPrefix": {
+    "message": "掃描錯誤："
+  },
+  "noActiveTab": {
+    "message": "無法偵測使用中的分頁。"
+  },
+  "askSaveLocation": {
+    "message": "詢問每個檔案的儲存位置"
+  },
+  "downloadButton": {
+    "message": "下載所選項目（$COUNT$）",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "正在下載 $COUNT$ 個檔案…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "無法開始下載。"
+  },
+  "statusSuccess": {
+    "message": "完成：已將 $COUNT$ 個檔案儲存至 Downloads/MediaGrabber。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "已儲存 $OK$ 個，失敗 $FAIL$ 個。",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "錯誤：$MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "在側邊面板中開啟"
+  },
+  "openSettingsTitle": {
+    "message": "設定"
+  },
+  "sizeFrom": {
+    "message": "最小（px）"
+  },
+  "sizeTo": {
+    "message": "最大（px）"
+  },
+  "sizeFilterClear": {
+    "message": "重設"
+  },
+  "expandTitle": {
+    "message": "放大檢視"
+  },
+  "commandDownloadAllDesc": {
+    "message": "立即下載所有找到/選取的檔案"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — 設定"
+  },
+  "settingsLanguage": {
+    "message": "語言"
+  },
+  "langAuto": {
+    "message": "系統（瀏覽器語言）"
+  },
+  "settingsTheme": {
+    "message": "主題"
+  },
+  "themeSystem": {
+    "message": "系統（預設）"
+  },
+  "themeLight": {
+    "message": "淺色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "settingsDownload": {
+    "message": "檔案儲存位置"
+  },
+  "modeDownloadsTitle": {
+    "message": "下載資料夾"
+  },
+  "modeDownloadsDesc": {
+    "message": "所有檔案都會儲存至 Downloads/<資料夾>/<網站>/…，不會顯示任何對話方塊。"
+  },
+  "subfolderLabel": {
+    "message": "子資料夾名稱："
+  },
+  "modeZipTitle": {
+    "message": "單一 .zip 壓縮檔"
+  },
+  "modeZipDesc": {
+    "message": "所有選取的檔案會封裝成一個 .zip，一次下載完成。"
+  },
+  "modeDirTitle": {
+    "message": "我選擇的資料夾（只詢問一次）"
+  },
+  "modeDirDesc": {
+    "message": "只要選擇一次資料夾，之後每次下載都會直接寫入該資料夾，不會再重複顯示對話方塊。"
+  },
+  "pickDirButton": {
+    "message": "選擇資料夾…"
+  },
+  "clearDirButton": {
+    "message": "清除資料夾"
+  },
+  "dirUnsupportedNote": {
+    "message": "這個模式需要以 Chromium 為基礎的瀏覽器（Chrome/Edge），目前的瀏覽器不支援。"
+  },
+  "noFolderChosen": {
+    "message": "尚未選擇資料夾"
+  },
+  "settingsHotkey": {
+    "message": "鍵盤快速鍵"
+  },
+  "changeHotkeyButton": {
+    "message": "變更…"
+  },
+  "hotkeyNotSet": {
+    "message": "未設定"
+  },
+  "hotkeyNote": {
+    "message": "不必開啟彈出式視窗，就能下載目前選取的所有項目（首次掃描時為找到的所有項目）；啟用資料夾選擇模式時除外。"
+  },
+  "settingsCache": {
+    "message": "依網頁記住選取項目"
+  },
+  "clearCacheButton": {
+    "message": "清除已儲存的選取項目"
+  },
+  "cacheNote": {
+    "message": "Media Grabber 會依每個網頁的完整網址，記住你勾選和取消勾選的核取方塊，並在你下次開啟該網頁時還原。"
+  },
+  "savedText": {
+    "message": "已儲存"
+  },
+  "ctxSaveThis": {
+    "message": "儲存這個項目"
+  },
+  "ctxSelectOnly": {
+    "message": "只選取這個項目"
+  },
+  "ctxOpenLarge": {
+    "message": "放大檢視"
+  },
+  "ctxOpenTab": {
+    "message": "在新分頁中開啟"
+  },
+  "ctxCopyLink": {
+    "message": "複製連結"
+  },
+  "ctxLinkCopied": {
+    "message": "已複製連結"
+  },
+  "statusStreamWarning": {
+    "message": "已儲存 $OK$ 個，未錄到內容的串流：$STREAMFAILED$ 個。串流影片只會在播放時錄製，請重新載入網頁、播放影片，然後再下載一次。",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "串流影片，尚未錄到任何內容。請重新載入網頁並播放影片，播放器載入多少就會儲存多少。"
+  },
+  "streamPreviewUnavailable": {
+    "message": "無法預覽：串流尚未錄製，或檔案太大而無法在這裡顯示。目前顯示的是最後擷取的影格。"
+  },
+  "ctrlHint": {
+    "message": "按一下：選取/取消選取，Shift+按一下：選取範圍，拖曳：選取多個項目"
+  },
+  "modeDownloadsDescShort": {
+    "message": "完全不顯示對話方塊。"
+  },
+  "modeZipDescShort": {
+    "message": "一個壓縮檔，一次下載。"
+  },
+  "modeDirDescShort": {
+    "message": "只詢問一次，之後不再打擾。"
+  },
+  "permNeeded": {
+    "message": "Firefox 尚未授予 Media Grabber 存取網站的權限。沒有這項權限，就無法讀取外部 CSS 檔案和跨網站的媒體。"
+  },
+  "permGrant": {
+    "message": "允許"
+  },
+  "captureHint": {
+    "message": "已錄製 $DONE$，共 $TOTAL$。只會儲存播放器已載入的部分，請播放或快轉到結尾，然後按 ⟳。",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "目前已錄製 $DONE$（直播或長度不明）。按 ⟳ 即可更新。",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "錄製已停止：已達單一分頁的記憶體上限（2 GB）。"
+  },
+  "drmHint": {
+    "message": "受 DRM 保護的影片，無法儲存。"
+  },
+  "settingsCapture": {
+    "message": "串流影片"
+  },
+  "captureToggleLabel": {
+    "message": "錄製串流影片"
+  },
+  "captureNote": {
+    "message": "有些網站不會以檔案形式提供影片（其網址以 blob: 開頭），播放器是分段接收的。Media Grabber 會在影片播放時保留這些片段，並在你下載時連同聲音一併合併。為此，每個網頁載入時都會加入一小段指令碼，錄製內容則保留在分頁的記憶體中。重新載入網頁後生效。"
+  },
+  "captureNoteShort": {
+    "message": "適用於沒有檔案的影片（blob:）。重新載入網頁後生效。"
+  },
+  "settingsA11y": {
+    "message": "無障礙功能"
+  },
+  "a11yScaleLabel": {
+    "message": "介面大小"
+  },
+  "a11yContrastLabel": {
+    "message": "高對比"
+  },
+  "a11yContrastDesc": {
+    "message": "文字和邊框更清晰。"
+  },
+  "a11yMotionLabel": {
+    "message": "減少動態效果"
+  },
+  "a11yMotionDesc": {
+    "message": "不使用動畫和平滑捲動。"
+  },
+  "a11yTargetsLabel": {
+    "message": "較大的按鈕和列"
+  },
+  "a11yTargetsDesc": {
+    "message": "用滑鼠或手指更容易點選。"
+  },
+  "tourAgainButton": {
+    "message": "再次顯示歡迎導覽"
+  },
+  "closeTitle": {
+    "message": "關閉"
+  },
+  "welcomeTitle": {
+    "message": "歡迎使用 Media Grabber"
+  },
+  "welcomeText": {
+    "message": "首先，調整成你用起來舒適的狀態。你隨時可以在「設定」中變更這些選項。"
+  },
+  "tourFiltersTitle": {
+    "message": "篩選顯示內容"
+  },
+  "tourFiltersText": {
+    "message": "在所有媒體、圖片和影片之間切換。在下方可依尺寸隱藏太小或太大的項目。"
+  },
+  "tourTableTitle": {
+    "message": "選擇要儲存的內容"
+  },
+  "tourTableText": {
+    "message": "按一下某一列即可勾選或取消勾選，Shift+按一下可選取範圍，在多列上拖曳可選取多個項目。按兩下可開啟預覽，按一下滑鼠右鍵可顯示更多動作。將游標懸停在某一列上，網頁中的對應內容會以外框標示。"
+  },
+  "tourDownloadTitle": {
+    "message": "下載"
+  },
+  "tourDownloadText": {
+    "message": "儲存所有已勾選的項目。使用鍵盤快速鍵不必開啟這個視窗，也能執行相同的動作。"
+  },
+  "tourToolbarTitle": {
+    "message": "工具列"
+  },
+  "tourToolbarText": {
+    "message": "在側邊面板中開啟、切換主題、開啟「設定」（檔案儲存位置、串流影片錄製、無障礙功能），以及重新掃描網頁。"
+  },
+  "tourNext": {
+    "message": "下一步"
+  },
+  "tourBack": {
+    "message": "上一步"
+  },
+  "tourDone": {
+    "message": "完成"
+  },
+  "tourSkip": {
+    "message": "略過導覽"
+  },
+  "tourStart": {
+    "message": "繼續"
+  },
+  "tourStep": {
+    "message": "第 $N$ 步，共 $TOTAL$ 步",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

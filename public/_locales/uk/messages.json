@@ -310,5 +310,91 @@
   },
   "captureNoteShort": {
     "message": "Для відео без файлу (blob:). Діє після оновлення сторінки."
+  },
+  "settingsA11y": {
+    "message": "Доступність"
+  },
+  "a11yScaleLabel": {
+    "message": "Розмір інтерфейсу"
+  },
+  "a11yContrastLabel": {
+    "message": "Високий контраст"
+  },
+  "a11yContrastDesc": {
+    "message": "Чіткіші текст і межі."
+  },
+  "a11yMotionLabel": {
+    "message": "Менше руху"
+  },
+  "a11yMotionDesc": {
+    "message": "Без анімацій і плавного прокручування."
+  },
+  "a11yTargetsLabel": {
+    "message": "Великі кнопки та рядки"
+  },
+  "a11yTargetsDesc": {
+    "message": "Легше влучити мишею або пальцем."
+  },
+  "tourAgainButton": {
+    "message": "Показати привітання ще раз"
+  },
+  "closeTitle": {
+    "message": "Закрити"
+  },
+  "welcomeTitle": {
+    "message": "Ласкаво просимо до Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Спершу налаштуйте вікно так, щоб ним було зручно користуватися. Змінити це можна будь-коли в Налаштуваннях."
+  },
+  "tourFiltersTitle": {
+    "message": "Фільтри"
+  },
+  "tourFiltersText": {
+    "message": "Перемикайтеся між усіма медіа, зображеннями та відео. Нижче можна сховати замале або завелике за розміром."
+  },
+  "tourTableTitle": {
+    "message": "Вибір файлів"
+  },
+  "tourTableText": {
+    "message": "Клік по рядку ставить або знімає позначку, Shift+клік вибирає діапазон, протягування по рядках — одразу декілька. Подвійний клік відкриває перегляд, правий клік — інші дії. При наведенні рядок підсвічується на сторінці."
+  },
+  "tourDownloadTitle": {
+    "message": "Завантаження"
+  },
+  "tourDownloadText": {
+    "message": "Зберігає все позначене. Гаряча клавіша робить те саме, не відкриваючи це вікно."
+  },
+  "tourToolbarTitle": {
+    "message": "Панель кнопок"
+  },
+  "tourToolbarText": {
+    "message": "Відкрити в бічній панелі, змінити тему, відкрити Налаштування (куди зберігати, запис потокового відео, доступність) і пересканувати сторінку."
+  },
+  "tourNext": {
+    "message": "Далі"
+  },
+  "tourBack": {
+    "message": "Назад"
+  },
+  "tourDone": {
+    "message": "Готово"
+  },
+  "tourSkip": {
+    "message": "Пропустити"
+  },
+  "tourStart": {
+    "message": "Продовжити"
+  },
+  "tourStep": {
+    "message": "$N$ з $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
   }
 }

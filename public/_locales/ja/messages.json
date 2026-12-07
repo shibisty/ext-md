@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber — 画像と動画を保存"
+  },
+  "appDesc": {
+    "message": "ページ上の画像と動画をすべて検出し、選択したものをダウンロードできます。"
+  },
+  "tabAll": {
+    "message": "すべて"
+  },
+  "tabImages": {
+    "message": "画像"
+  },
+  "tabVideos": {
+    "message": "動画"
+  },
+  "refreshTitle": {
+    "message": "ページを再スキャン"
+  },
+  "themeToggleTitle": {
+    "message": "テーマを切り替え"
+  },
+  "selectAllTitle": {
+    "message": "すべて選択/解除"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+クリックまたはドラッグで複数選択"
+  },
+  "colPicture": {
+    "message": "画像"
+  },
+  "colSize": {
+    "message": "サイズ"
+  },
+  "colFormat": {
+    "message": "形式"
+  },
+  "selectedLabel": {
+    "message": "選択中：$SELECTED$ / $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "ページをスキャン中…"
+  },
+  "emptyDefault": {
+    "message": "このページには画像も動画も見つかりませんでした。"
+  },
+  "emptyUnavailable": {
+    "message": "このページはスキャンできません。"
+  },
+  "scanFailed": {
+    "message": "ページをスキャンできませんでした。"
+  },
+  "scanErrorPrefix": {
+    "message": "スキャンエラー："
+  },
+  "noActiveTab": {
+    "message": "アクティブなタブを検出できませんでした。"
+  },
+  "askSaveLocation": {
+    "message": "ファイルごとに保存先を確認する"
+  },
+  "downloadButton": {
+    "message": "選択項目をダウンロード（$COUNT$）",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "$COUNT$ 件のファイルをダウンロード中…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "ダウンロードを開始できませんでした。"
+  },
+  "statusSuccess": {
+    "message": "完了：$COUNT$ 件のファイルを Downloads/MediaGrabber に保存しました。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "保存：$OK$ 件、失敗：$FAIL$ 件。",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "エラー：$MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "サイドパネルで開く"
+  },
+  "openSettingsTitle": {
+    "message": "設定"
+  },
+  "sizeFrom": {
+    "message": "下限（px）"
+  },
+  "sizeTo": {
+    "message": "上限（px）"
+  },
+  "sizeFilterClear": {
+    "message": "リセット"
+  },
+  "expandTitle": {
+    "message": "拡大表示"
+  },
+  "commandDownloadAllDesc": {
+    "message": "検出/選択したファイルをすぐにすべてダウンロード"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber — 設定"
+  },
+  "settingsLanguage": {
+    "message": "言語"
+  },
+  "langAuto": {
+    "message": "システム（ブラウザの言語）"
+  },
+  "settingsTheme": {
+    "message": "テーマ"
+  },
+  "themeSystem": {
+    "message": "システム（デフォルト）"
+  },
+  "themeLight": {
+    "message": "ライト"
+  },
+  "themeDark": {
+    "message": "ダーク"
+  },
+  "settingsDownload": {
+    "message": "ファイルの保存先"
+  },
+  "modeDownloadsTitle": {
+    "message": "ダウンロードフォルダ"
+  },
+  "modeDownloadsDesc": {
+    "message": "すべてのファイルを Downloads/<フォルダ>/<サイト>/… に保存します。ダイアログは一切表示されません。"
+  },
+  "subfolderLabel": {
+    "message": "サブフォルダ名："
+  },
+  "modeZipTitle": {
+    "message": "1 つの .zip アーカイブ"
+  },
+  "modeZipDesc": {
+    "message": "選択したファイルをすべて 1 つの .zip にまとめ、一度にダウンロードします。"
+  },
+  "modeDirTitle": {
+    "message": "自分で選んだフォルダ（確認は初回のみ）"
+  },
+  "modeDirDesc": {
+    "message": "フォルダを一度選ぶだけで、以降のダウンロードはすべてそこに直接保存されます。ダイアログは繰り返し表示されません。"
+  },
+  "pickDirButton": {
+    "message": "フォルダを選択…"
+  },
+  "clearDirButton": {
+    "message": "フォルダの選択を解除"
+  },
+  "dirUnsupportedNote": {
+    "message": "このモードには Chromium ベースのブラウザ（Chrome/Edge）が必要です。このブラウザでは利用できません。"
+  },
+  "noFolderChosen": {
+    "message": "フォルダが選択されていません"
+  },
+  "settingsHotkey": {
+    "message": "キーボードショートカット"
+  },
+  "changeHotkeyButton": {
+    "message": "変更…"
+  },
+  "hotkeyNotSet": {
+    "message": "未設定"
+  },
+  "hotkeyNote": {
+    "message": "ポップアップを開かずに、現在選択中のもの（初回スキャン時は検出したものすべて）をダウンロードします。フォルダ選択モードが有効な場合を除きます。"
+  },
+  "settingsCache": {
+    "message": "ページごとの選択の記憶"
+  },
+  "clearCacheButton": {
+    "message": "保存した選択を消去"
+  },
+  "cacheNote": {
+    "message": "Media Grabber は、ページの URL ごとにチェックボックスのオン/オフを記憶し、次にそのページを開いたときに復元します。"
+  },
+  "savedText": {
+    "message": "保存しました"
+  },
+  "ctxSaveThis": {
+    "message": "これを保存"
+  },
+  "ctxSelectOnly": {
+    "message": "これだけを選択"
+  },
+  "ctxOpenLarge": {
+    "message": "拡大表示"
+  },
+  "ctxOpenTab": {
+    "message": "新しいタブで開く"
+  },
+  "ctxCopyLink": {
+    "message": "リンクをコピー"
+  },
+  "ctxLinkCopied": {
+    "message": "リンクをコピーしました"
+  },
+  "statusStreamWarning": {
+    "message": "保存：$OK$ 件、未録画のストリーム：$STREAMFAILED$ 件。ストリーミング動画は再生中に録画されます。ページを再読み込みして動画を再生してから、もう一度ダウンロードしてください。",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "まだ何も録画されていないストリーミング動画です。ページを再読み込みして動画を再生してください。プレーヤーが読み込んだ分が保存されます。"
+  },
+  "streamPreviewUnavailable": {
+    "message": "プレビューなし：ストリームが録画されていないか、ファイルが大きすぎてここに表示できません。最後にキャプチャしたフレームを表示しています。"
+  },
+  "ctrlHint": {
+    "message": "クリック：選択/解除、Shift+クリック：範囲選択、ドラッグ：複数選択"
+  },
+  "modeDownloadsDescShort": {
+    "message": "ダイアログは一切なし。"
+  },
+  "modeZipDescShort": {
+    "message": "アーカイブ 1 つ、ダウンロード 1 回。"
+  },
+  "modeDirDescShort": {
+    "message": "確認は一度だけ、以降は表示なし。"
+  },
+  "permNeeded": {
+    "message": "Firefox がまだ Media Grabber にウェブサイトへのアクセスを許可していません。許可がないと、外部 CSS ファイルや他サイトのメディアを読み取れません。"
+  },
+  "permGrant": {
+    "message": "許可"
+  },
+  "captureHint": {
+    "message": "$TOTAL$ 中 $DONE$ を録画済み。保存されるのはプレーヤーが読み込んだ部分だけです。最後まで再生するかスキップしてから ⟳ を押してください。",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "現在 $DONE$ を録画済み（ライブ配信または長さ不明）。⟳ を押すと更新されます。",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "録画を停止しました：1 つのタブのメモリ上限（2 GB）に達しました。"
+  },
+  "drmHint": {
+    "message": "DRM で保護された動画のため、保存できません。"
+  },
+  "settingsCapture": {
+    "message": "ストリーミング動画"
+  },
+  "captureToggleLabel": {
+    "message": "ストリーミング動画を録画する"
+  },
+  "captureNote": {
+    "message": "一部のサイトでは動画がファイルとして提供されず（アドレスが blob: で始まる）、プレーヤーが断片ごとに受け取ります。Media Grabber は動画の再生中にその断片を保持し、ダウンロード時に音声付きで結合します。そのため、すべてのページの読み込み時に小さなスクリプトが追加され、録画データはタブのメモリに保持されます。ページの再読み込み後に有効になります。"
+  },
+  "captureNoteShort": {
+    "message": "ファイルのない動画（blob:）向け。ページの再読み込み後に適用されます。"
+  },
+  "settingsA11y": {
+    "message": "ユーザー補助機能"
+  },
+  "a11yScaleLabel": {
+    "message": "インターフェースのサイズ"
+  },
+  "a11yContrastLabel": {
+    "message": "ハイコントラスト"
+  },
+  "a11yContrastDesc": {
+    "message": "文字と枠線をよりくっきり表示します。"
+  },
+  "a11yMotionLabel": {
+    "message": "動きを減らす"
+  },
+  "a11yMotionDesc": {
+    "message": "アニメーションやスムーズスクロールを使用しません。"
+  },
+  "a11yTargetsLabel": {
+    "message": "ボタンと行を大きくする"
+  },
+  "a11yTargetsDesc": {
+    "message": "マウスや指で操作しやすくなります。"
+  },
+  "tourAgainButton": {
+    "message": "ウェルカムツアーをもう一度表示"
+  },
+  "closeTitle": {
+    "message": "閉じる"
+  },
+  "welcomeTitle": {
+    "message": "Media Grabber へようこそ"
+  },
+  "welcomeText": {
+    "message": "まずは使いやすいように調整しましょう。これらは「設定」でいつでも変更できます。"
+  },
+  "tourFiltersTitle": {
+    "message": "表示を絞り込む"
+  },
+  "tourFiltersText": {
+    "message": "すべてのメディア、画像、動画を切り替えられます。その下では、小さすぎるものや大きすぎるものをサイズで非表示にできます。"
+  },
+  "tourTableTitle": {
+    "message": "保存するものを選ぶ"
+  },
+  "tourTableText": {
+    "message": "行をクリックするとチェックのオン/オフ、Shift+クリックで範囲選択、行をドラッグで複数選択できます。ダブルクリックでプレビュー、右クリックでその他の操作を表示します。行にカーソルを合わせると、ページ上で該当箇所が枠で示されます。"
+  },
+  "tourDownloadTitle": {
+    "message": "ダウンロード"
+  },
+  "tourDownloadText": {
+    "message": "チェックを入れたものをすべて保存します。キーボードショートカットを使えば、このウィンドウを開かずに同じ操作ができます。"
+  },
+  "tourToolbarTitle": {
+    "message": "ツールバー"
+  },
+  "tourToolbarText": {
+    "message": "サイドパネルで開く、テーマの切り替え、設定を開く（ファイルの保存先、ストリーミング動画の録画、ユーザー補助機能）、ページの再スキャンができます。"
+  },
+  "tourNext": {
+    "message": "次へ"
+  },
+  "tourBack": {
+    "message": "戻る"
+  },
+  "tourDone": {
+    "message": "完了"
+  },
+  "tourSkip": {
+    "message": "ツアーをスキップ"
+  },
+  "tourStart": {
+    "message": "続行"
+  },
+  "tourStep": {
+    "message": "$N$ / $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}

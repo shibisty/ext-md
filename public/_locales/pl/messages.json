@@ -1,0 +1,400 @@
+{
+  "appName": {
+    "message": "Media Grabber – zapisywanie obrazów i filmów"
+  },
+  "appDesc": {
+    "message": "Znajduje wszystkie obrazy i filmy na stronie i pozwala pobrać te, które wybierzesz."
+  },
+  "tabAll": {
+    "message": "Wszystko"
+  },
+  "tabImages": {
+    "message": "Obrazy"
+  },
+  "tabVideos": {
+    "message": "Filmy"
+  },
+  "refreshTitle": {
+    "message": "Skanuj stronę ponownie"
+  },
+  "themeToggleTitle": {
+    "message": "Przełącz motyw"
+  },
+  "selectAllTitle": {
+    "message": "Zaznacz/odznacz wszystko"
+  },
+  "shiftHint": {
+    "message": "Shift/Ctrl+kliknięcie lub przeciągnięcie – zaznaczanie wielu"
+  },
+  "colPicture": {
+    "message": "Obraz"
+  },
+  "colSize": {
+    "message": "Rozmiar"
+  },
+  "colFormat": {
+    "message": "Format"
+  },
+  "selectedLabel": {
+    "message": "Zaznaczono: $SELECTED$ z $TOTAL$",
+    "placeholders": {
+      "selected": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "loadingText": {
+    "message": "Skanowanie strony…"
+  },
+  "emptyDefault": {
+    "message": "Na tej stronie nie znaleziono obrazów ani filmów."
+  },
+  "emptyUnavailable": {
+    "message": "Tej strony nie można przeskanować."
+  },
+  "scanFailed": {
+    "message": "Nie udało się przeskanować strony."
+  },
+  "scanErrorPrefix": {
+    "message": "Błąd skanowania: "
+  },
+  "noActiveTab": {
+    "message": "Nie udało się wykryć aktywnej karty."
+  },
+  "askSaveLocation": {
+    "message": "Pytaj, gdzie zapisać każdy plik"
+  },
+  "downloadButton": {
+    "message": "Pobierz zaznaczone ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusDownloading": {
+    "message": "Pobieranie plików: $COUNT$…",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNoStart": {
+    "message": "Nie udało się rozpocząć pobierania."
+  },
+  "statusSuccess": {
+    "message": "Gotowe. Liczba plików zapisanych w Downloads/MediaGrabber: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusPartial": {
+    "message": "Zapisano: $OK$, niepowodzenia: $FAIL$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "fail": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusError": {
+    "message": "Błąd: $MSG$",
+    "placeholders": {
+      "msg": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgeImageDefault": {
+    "message": "img"
+  },
+  "badgeVideoDefault": {
+    "message": "video"
+  },
+  "openSidePanelTitle": {
+    "message": "Otwórz w panelu bocznym"
+  },
+  "openSettingsTitle": {
+    "message": "Ustawienia"
+  },
+  "sizeFrom": {
+    "message": "Od, px"
+  },
+  "sizeTo": {
+    "message": "Do, px"
+  },
+  "sizeFilterClear": {
+    "message": "Resetuj"
+  },
+  "expandTitle": {
+    "message": "Otwórz w powiększeniu"
+  },
+  "commandDownloadAllDesc": {
+    "message": "Pobierz od razu wszystkie znalezione/zaznaczone pliki"
+  },
+  "settingsTitle": {
+    "message": "Media Grabber – ustawienia"
+  },
+  "settingsLanguage": {
+    "message": "Język"
+  },
+  "langAuto": {
+    "message": "Systemowy (język przeglądarki)"
+  },
+  "settingsTheme": {
+    "message": "Motyw"
+  },
+  "themeSystem": {
+    "message": "Systemowy (domyślny)"
+  },
+  "themeLight": {
+    "message": "Jasny"
+  },
+  "themeDark": {
+    "message": "Ciemny"
+  },
+  "settingsDownload": {
+    "message": "Miejsce zapisywania plików"
+  },
+  "modeDownloadsTitle": {
+    "message": "Folder Pobrane"
+  },
+  "modeDownloadsDesc": {
+    "message": "Każdy plik trafia do Downloads/<folder>/<witryna>/… Żadne okno dialogowe nigdy się nie pojawia."
+  },
+  "subfolderLabel": {
+    "message": "Nazwa podfolderu:"
+  },
+  "modeZipTitle": {
+    "message": "Jedno archiwum .zip"
+  },
+  "modeZipDesc": {
+    "message": "Wszystkie zaznaczone pliki są pakowane do jednego archiwum .zip i pobierane za jednym razem."
+  },
+  "modeDirTitle": {
+    "message": "Wybrany przeze mnie folder (jedno pytanie)"
+  },
+  "modeDirDesc": {
+    "message": "Wybierz folder jeden raz – każde kolejne pobieranie trafi prosto do niego, bez ponownych okien dialogowych."
+  },
+  "pickDirButton": {
+    "message": "Wybierz folder…"
+  },
+  "clearDirButton": {
+    "message": "Zapomnij folder"
+  },
+  "dirUnsupportedNote": {
+    "message": "Ten tryb wymaga przeglądarki opartej na Chromium (Chrome/Edge) – tutaj jest niedostępny."
+  },
+  "noFolderChosen": {
+    "message": "Nie wybrano jeszcze folderu"
+  },
+  "settingsHotkey": {
+    "message": "Skrót klawiszowy"
+  },
+  "changeHotkeyButton": {
+    "message": "Zmień…"
+  },
+  "hotkeyNotSet": {
+    "message": "nie ustawiono"
+  },
+  "hotkeyNote": {
+    "message": "Pobiera wszystko, co jest obecnie zaznaczone (lub wszystko, co znaleziono przy pierwszym skanowaniu), bez otwierania wyskakującego okna – chyba że włączony jest tryb z wyborem folderu."
+  },
+  "settingsCache": {
+    "message": "Pamięć zaznaczenia dla stron"
+  },
+  "clearCacheButton": {
+    "message": "Wyczyść zapamiętane zaznaczenia"
+  },
+  "cacheNote": {
+    "message": "Media Grabber zapamiętuje dla każdego dokładnego adresu URL strony, które pola wyboru pozostały zaznaczone lub odznaczone, i przywraca je przy następnym otwarciu tej strony."
+  },
+  "savedText": {
+    "message": "Zapisano"
+  },
+  "ctxSaveThis": {
+    "message": "Zapisz to"
+  },
+  "ctxSelectOnly": {
+    "message": "Zaznacz tylko to"
+  },
+  "ctxOpenLarge": {
+    "message": "Otwórz w powiększeniu"
+  },
+  "ctxOpenTab": {
+    "message": "Otwórz w nowej karcie"
+  },
+  "ctxCopyLink": {
+    "message": "Kopiuj link"
+  },
+  "ctxLinkCopied": {
+    "message": "Skopiowano link"
+  },
+  "statusStreamWarning": {
+    "message": "Zapisano: $OK$, strumienie bez nagrania: $STREAMFAILED$. Wideo strumieniowe jest nagrywane podczas odtwarzania – odśwież stronę, odtwórz film i pobierz ponownie.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "streamfailed": {
+        "content": "$2"
+      }
+    }
+  },
+  "streamFormatHint": {
+    "message": "Wideo strumieniowe, z którego nic jeszcze nie nagrano. Odśwież stronę i odtwórz film – zapisywane jest to, co wczyta odtwarzacz."
+  },
+  "streamPreviewUnavailable": {
+    "message": "Brak podglądu: strumień nie został nagrany albo plik jest zbyt duży, aby go tu pokazać. Wyświetlana jest ostatnia przechwycona klatka."
+  },
+  "ctrlHint": {
+    "message": "Kliknięcie – zaznacz/odznacz, Shift+kliknięcie – zakres, przeciągnięcie – wiele"
+  },
+  "modeDownloadsDescShort": {
+    "message": "Bez żadnych okien dialogowych."
+  },
+  "modeZipDescShort": {
+    "message": "Jedno archiwum, jedno pobieranie."
+  },
+  "modeDirDescShort": {
+    "message": "Pyta raz, potem już nie."
+  },
+  "permNeeded": {
+    "message": "Firefox nie przyznał jeszcze rozszerzeniu Media Grabber dostępu do witryn – bez niego nie da się odczytać zewnętrznych plików CSS ani multimediów z innych witryn."
+  },
+  "permGrant": {
+    "message": "Zezwól"
+  },
+  "captureHint": {
+    "message": "Nagrano: $DONE$ z $TOTAL$. Zapisywana jest tylko część wczytana przez odtwarzacz – odtwórz lub przewiń film do końca, a następnie naciśnij ⟳.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "captureHintLive": {
+    "message": "Nagrano dotąd: $DONE$ (transmisja na żywo lub nieznana długość). Naciśnij ⟳, aby odświeżyć.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureTruncatedHint": {
+    "message": "Nagrywanie zatrzymane: osiągnięto limit pamięci dla jednej karty (2 GB)."
+  },
+  "drmHint": {
+    "message": "Film chroniony przez DRM – nie można go zapisać."
+  },
+  "settingsCapture": {
+    "message": "Wideo strumieniowe"
+  },
+  "captureToggleLabel": {
+    "message": "Nagrywaj wideo strumieniowe"
+  },
+  "captureNote": {
+    "message": "Niektóre witryny nigdy nie udostępniają filmu jako pliku (jego adres zaczyna się od blob:) – odtwarzacz otrzymuje go we fragmentach. Media Grabber przechowuje te fragmenty podczas odtwarzania i przy pobieraniu łączy je razem z dźwiękiem. W tym celu do każdej wczytywanej strony dodawany jest mały skrypt, a nagranie jest przechowywane w pamięci karty. Zmiana zacznie działać po odświeżeniu strony."
+  },
+  "captureNoteShort": {
+    "message": "Dla filmów bez pliku (blob:). Działa po odświeżeniu strony."
+  },
+  "settingsA11y": {
+    "message": "Ułatwienia dostępu"
+  },
+  "a11yScaleLabel": {
+    "message": "Rozmiar interfejsu"
+  },
+  "a11yContrastLabel": {
+    "message": "Wysoki kontrast"
+  },
+  "a11yContrastDesc": {
+    "message": "Wyraźniejszy tekst i obramowania."
+  },
+  "a11yMotionLabel": {
+    "message": "Ogranicz ruch"
+  },
+  "a11yMotionDesc": {
+    "message": "Bez animacji i płynnego przewijania."
+  },
+  "a11yTargetsLabel": {
+    "message": "Większe przyciski i wiersze"
+  },
+  "a11yTargetsDesc": {
+    "message": "Łatwiej w nie trafić myszą lub palcem."
+  },
+  "tourAgainButton": {
+    "message": "Pokaż ponownie przewodnik powitalny"
+  },
+  "closeTitle": {
+    "message": "Zamknij"
+  },
+  "welcomeTitle": {
+    "message": "Witamy w Media Grabber"
+  },
+  "welcomeText": {
+    "message": "Najpierw dostosuj wszystko tak, aby korzystało się wygodnie. Możesz to zmienić w dowolnej chwili w Ustawieniach."
+  },
+  "tourFiltersTitle": {
+    "message": "Filtruj widok"
+  },
+  "tourFiltersText": {
+    "message": "Przełączaj między wszystkimi multimediami, obrazami i filmami. Poniżej możesz ukryć według rozmiaru to, co jest za małe lub za duże."
+  },
+  "tourTableTitle": {
+    "message": "Zaznacz, co chcesz zapisać"
+  },
+  "tourTableText": {
+    "message": "Kliknij wiersz, aby go zaznaczyć lub odznaczyć, Shift+kliknięcie zaznacza zakres, a przeciągnięcie po wierszach – kilka naraz. Dwukrotne kliknięcie otwiera podgląd, a kliknięcie prawym przyciskiem pokazuje więcej działań. Po najechaniu na wiersz element zostaje obrysowany na stronie."
+  },
+  "tourDownloadTitle": {
+    "message": "Pobieranie"
+  },
+  "tourDownloadText": {
+    "message": "Zapisuje wszystko, co jest zaznaczone. Skrót klawiszowy robi to samo bez otwierania tego okna."
+  },
+  "tourToolbarTitle": {
+    "message": "Pasek narzędzi"
+  },
+  "tourToolbarText": {
+    "message": "Otwieranie w panelu bocznym, przełączanie motywu, otwieranie Ustawień (miejsce zapisywania plików, nagrywanie wideo strumieniowego, ułatwienia dostępu) i ponowne skanowanie strony."
+  },
+  "tourNext": {
+    "message": "Dalej"
+  },
+  "tourBack": {
+    "message": "Wstecz"
+  },
+  "tourDone": {
+    "message": "Gotowe"
+  },
+  "tourSkip": {
+    "message": "Pomiń przewodnik"
+  },
+  "tourStart": {
+    "message": "Kontynuuj"
+  },
+  "tourStep": {
+    "message": "$N$ z $TOTAL$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}
